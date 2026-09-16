@@ -41,14 +41,17 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: Tree_Trunk
-    uniqueID: 939753877
+  - name: Colliders
+    uniqueID: 570929621
+    locked: 0
+  - name: Background
+    uniqueID: 36389251
+    locked: 0
+  - name: Details
+    uniqueID: 2510797877
     locked: 0
   - name: Player
-    uniqueID: 3502184187
-    locked: 0
-  - name: Leaves
-    uniqueID: 721632455
+    uniqueID: 3938571937
     locked: 0
   m_RenderingLayers:
   - Default

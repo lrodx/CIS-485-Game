@@ -1435,6 +1435,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50389a52c5f19d549ba1a0b96c7737b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TitleScreen
+  sceneToLoad: Pond
 --- !u!4 &2032777429
 Transform:
   m_ObjectHideFlags: 0

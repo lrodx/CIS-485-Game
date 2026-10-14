@@ -3,7 +3,9 @@ using UnityEngine.SceneManagement;
 
 public class TitleScreen : MonoBehaviour
 {
-    public void OnPlay() => SceneManager.LoadScene("Game");
+    public string sceneToLoad;
+
+    public void OnPlay() => SceneManager.LoadScene(sceneToLoad);
     public void OnOptions() => Debug.Log("Options clicked");
 
     public void OnQuit()

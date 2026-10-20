@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Test_Scene_1.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/TitleScreen3.unity
+    guid: 24130d6f185132c49a77e711a45443ba
   - enabled: 1
     path: Assets/Scenes/pond.unity
     guid: 281a37e7794cfb24b8a00ccae4060ab4
@@ -20,6 +20,16 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Title_Screen.unity
     guid: 13e91eddcc3e4204fa1e99813f427be7
+  - enabled: 1
+    path: Assets/Scenes/Inn.unity
+    guid: 5e4d19f4ac648c840be4ca3c8505997b
+  - enabled: 1
+    path: Assets/Scenes/West_Shop.unity
+    guid: 139be33ee86e06a49953ec51213ee598
+  - enabled: 1
+    path: Assets/Scenes/Beach.unity
+    guid: 49e876a61f8bd864db7e426df8b4e0e9
+  - enabled: 1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

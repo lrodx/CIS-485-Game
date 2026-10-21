@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -6,8 +5,8 @@ public class PauseMenu : MonoBehaviour
 {
     public void ResumeGame()
     {
-        PondPauseController controller =
-            FindFirstObjectByType<PondPauseController>();
+        Pause_Controller controller =
+            FindFirstObjectByType<Pause_Controller>();
 
         if (controller != null)
         {
@@ -15,7 +14,7 @@ public class PauseMenu : MonoBehaviour
         }
         else
         {
-            Debug.LogError("PondPauseController not found!");
+            Debug.LogError("Pause_Controller not found!");
         }
     }
 

@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/TitleScreen.unity
+    path: Assets/Scenes/Title_Screen.unity
     guid: 24130d6f185132c49a77e711a45443ba
   - enabled: 1
     path: Assets/Scenes/Pond.unity
@@ -17,7 +17,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Pause_Scene.unity
     guid: 46e8bb32d759d4d4b917bb9979b4d87a
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Title_Screen.unity
     guid: 13e91eddcc3e4204fa1e99813f427be7
   - enabled: 1

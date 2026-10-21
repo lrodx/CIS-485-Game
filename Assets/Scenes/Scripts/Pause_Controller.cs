@@ -3,7 +3,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
-public class PondPauseController : MonoBehaviour
+public class Pause_Controller : MonoBehaviour
 {
     private bool isPaused = false;
     private bool isLoading = false;

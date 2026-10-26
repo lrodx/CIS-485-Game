@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c8257282ed7c30847a40433d29f32f20
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - rod: {instanceID: 0}
+  - bobber: {instanceID: 0}
+  - audioSource: {fileID: 9149275635285703762, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+  - castSound: {fileID: 8300000, guid: 203f3ff34e3d15245bbe338854cdb432, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

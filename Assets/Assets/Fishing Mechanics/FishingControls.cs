@@ -10,7 +10,7 @@ public class FishingControls : MonoBehaviour
 
     void Update()
     {
-        if (Keyboard.current.eKey.wasPressedThisFrame)
+        if (Mouse.current.rightButton.wasPressedThisFrame)
         {
             bool fishing = !rod.activeSelf;
             if (fishing) audioSource.PlayOneShot(castSound);

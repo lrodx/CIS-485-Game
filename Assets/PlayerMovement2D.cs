@@ -25,12 +25,28 @@ public class PlayerMovement2D : MonoBehaviour
     private void FixedUpdate()
     {
         // Apply directional velocity change based on fixed physics cycles
-        rb.linearVelocity = moveInput * moveSpeed;
         clicked = clickAction.IsPressed();
         if (clicked)
         {
+            rb.linearVelocity = new Vector2(0, 0);
             Debug.Log("Clicked");
         }
+        else
+        {
+            rb.linearVelocity = moveInput * moveSpeed;
+            AnimController();
+        }
+    }
+
+    // This callback function runs automatically whenever a move event is fired
+    public void OnMoveInput(InputAction.CallbackContext context)
+    {
+        // Read the absolute directional vector context data (ranging between -1 and 1)
+        moveInput = context.ReadValue<Vector2>();
+    }
+
+    public void AnimController()
+    {
         animator.SetFloat("Horizontal", (1/rb.linearVelocity.x));
         animator.SetFloat("Vertical", (1/rb.linearVelocity.y));
         if (rb.linearVelocity.x != 0 || (rb.linearVelocity.x != 0 & rb.linearVelocity.y != 0))
@@ -64,12 +80,5 @@ public class PlayerMovement2D : MonoBehaviour
             animator.SetBool("Moving_H", false);
             animator.SetBool("Moving_V", false);
         }
-    }
-
-    // This callback function runs automatically whenever a move event is fired
-    public void OnMoveInput(InputAction.CallbackContext context)
-    {
-        // Read the absolute directional vector context data (ranging between -1 and 1)
-        moveInput = context.ReadValue<Vector2>();
     }
 }

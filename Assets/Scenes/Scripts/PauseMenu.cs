@@ -1,8 +1,11 @@
 using UnityEngine;
+using UnityEditor.SceneManagement;
 using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
+    private GameObject player;
+
     public void ResumeGame()
     {
         Pause_Controller controller =
@@ -26,6 +29,11 @@ public class PauseMenu : MonoBehaviour
     public void QuitGame()
     {
         Time.timeScale = 1f;
+        Player_Stats.scene = SceneManager.GetActiveScene().name;
+        player = GameObject.Find("Player");
+        Player_Stats.location = new Vector2 (player.GetComponent<Transform>().position.x, player.GetComponent<Transform>().position.y);
+        Scene_Change_Data.new_position = new Vector2(player.GetComponent<Transform>().position.x, player.GetComponent<Transform>().position.y);
+        Scene_Change_Data.has_position = true;
         SceneManager.LoadScene("Title_Screen");
     }
 }

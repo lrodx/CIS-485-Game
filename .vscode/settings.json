@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "CIS-485-Game-fresh.slnx"
+    "dotnet.defaultSolution": "CIS-485-Game.slnx"
 }

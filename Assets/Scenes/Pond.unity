@@ -7370,6 +7370,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1549802468444512606, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 5043699130454803129, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: m_ActionEvents.Array.size
       value: 2
@@ -7449,6 +7453,22 @@ PrefabInstance:
     - target: {fileID: 6126463840214057432, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6408052450687790897, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8411724726588994067, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8411724726588994067, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8411724726588994067, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -356395359
       objectReference: {fileID: 0}
     - target: {fileID: 8649505087783688232, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: m_Name

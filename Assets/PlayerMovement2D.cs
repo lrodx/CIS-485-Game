@@ -9,18 +9,28 @@ public class PlayerMovement2D : MonoBehaviour
     private Rigidbody2D rb;
     private Vector2 moveInput;
     private Animator animator;
+    private PlayerInput playerInput;
+    private InputAction clickAction;
+    private bool clicked;
 
     private void Start()
     {
         // Cache the reference to the local physics body component
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        playerInput = GetComponent<PlayerInput>();
+        clickAction = playerInput.actions["Click"];
     }
 
     private void FixedUpdate()
     {
         // Apply directional velocity change based on fixed physics cycles
         rb.linearVelocity = moveInput * moveSpeed;
+        clicked = clickAction.IsPressed();
+        if (clicked)
+        {
+            Debug.Log("Clicked");
+        }
         animator.SetFloat("Horizontal", (1/rb.linearVelocity.x));
         animator.SetFloat("Vertical", (1/rb.linearVelocity.y));
         if (rb.linearVelocity.x != 0 || (rb.linearVelocity.x != 0 & rb.linearVelocity.y != 0))

@@ -19,11 +19,11 @@
                 {
                     "name": "Click",
                     "type": "Button",
-                    "id": "b360e809-2960-45e0-8e26-91715b4bdf66",
+                    "id": "b34105d9-96fb-4a1a-88e4-fa9a68a45d25",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false,
+                    "initialStateCheck": true,
                     "priority": 0
                 }
             ],
@@ -85,7 +85,7 @@
                 },
                 {
                     "name": "",
-                    "id": "455a6c60-7828-4125-90eb-e97f76896e1c",
+                    "id": "c3b82084-d3cc-41fa-9690-7552158f34e5",
                     "path": "<Mouse>/rightButton",
                     "interactions": "",
                     "processors": "",

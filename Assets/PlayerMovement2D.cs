@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem; // Required namespace for Unity 6 Input APIs
 
@@ -7,17 +8,35 @@ public class PlayerMovement2D : MonoBehaviour
     
     private Rigidbody2D rb;
     private Vector2 moveInput;
+    private Animator animator;
 
     private void Start()
     {
         // Cache the reference to the local physics body component
         rb = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
     }
 
     private void FixedUpdate()
     {
         // Apply directional velocity change based on fixed physics cycles
         rb.linearVelocity = moveInput * moveSpeed;
+        animator.SetFloat("Horizontal", (1/rb.linearVelocity.x));
+        animator.SetFloat("Vertical", (1/rb.linearVelocity.y));
+        if (rb.linearVelocity.x != 0 || (rb.linearVelocity.x != 0 & rb.linearVelocity.y != 0))
+        {
+            animator.SetBool("Moving_H", true);
+        }
+        else if (rb.linearVelocity.y != 0)
+        {
+            animator.SetBool("Moving_V", true);
+        }
+        else
+        {
+            animator.SetBool("Moving_H", false);
+            animator.SetBool("Moving_V", false);
+        }
+
     }
 
     // This callback function runs automatically whenever a move event is fired

@@ -26,17 +26,34 @@ public class PlayerMovement2D : MonoBehaviour
         if (rb.linearVelocity.x != 0 || (rb.linearVelocity.x != 0 & rb.linearVelocity.y != 0))
         {
             animator.SetBool("Moving_H", true);
+            animator.SetBool("Moving_V", false);
+            if (rb.linearVelocity.x > 0)
+            {
+                animator.SetFloat("Last_Dir", 4);
+            }
+            else if (rb.linearVelocity.x < 0) 
+            {
+                animator.SetFloat("Last_Dir", 3);
+            }
         }
         else if (rb.linearVelocity.y != 0)
         {
             animator.SetBool("Moving_V", true);
+            animator.SetBool("Moving_H", false);
+            if (rb.linearVelocity.y > 0)
+            {
+                animator.SetFloat("Last_Dir", 2);
+            }
+            else if (rb.linearVelocity.y < 0)
+            {
+                animator.SetFloat("Last_Dir", 1);
+            }
         }
         else
         {
             animator.SetBool("Moving_H", false);
             animator.SetBool("Moving_V", false);
         }
-
     }
 
     // This callback function runs automatically whenever a move event is fired

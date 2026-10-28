@@ -8,11 +8,14 @@ public class PauseMenu : MonoBehaviour
 
     public void ResumeGame()
     {
+        Debug.Log("RESUME BUTTON CLICKED!");
+
         Pause_Controller controller =
             FindFirstObjectByType<Pause_Controller>();
 
         if (controller != null)
         {
+            Debug.Log("Pond controller found. Resuming...");
             controller.StartCoroutine(controller.ResumeGame());
         }
         else
@@ -37,3 +40,4 @@ public class PauseMenu : MonoBehaviour
         SceneManager.LoadScene("Title_Screen");
     }
 }
+

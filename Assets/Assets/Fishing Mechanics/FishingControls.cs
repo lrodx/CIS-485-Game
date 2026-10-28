@@ -13,11 +13,11 @@ public class FishingControls : MonoBehaviour
     public float minWaitTime = 2f;
     public float maxWaitTime = 8f;
     public float reactionTime =1.5f;
-    public float timer;
-    public float reactionTimer;
+    public float timer; //timer before the indicator appears
+    public float reactionTimer; //timer for the reation time
     public GameObject hookedFish;
     public Sprite[] pondFish;
-    public SpriteRenderer hookedFishSprite;
+    public SpriteRenderer hookedFishSprite; //shows the hooked fish
 
     void Update()
     {
@@ -41,7 +41,7 @@ public class FishingControls : MonoBehaviour
             alertIndication.SetActive(false);
         }
 
-        if(rod.activeSelf && timer > 0)
+        if(rod.activeSelf && timer > 0) //timer until the fish bites
         {
             timer -= Time.deltaTime;
             if(timer <= 0)
@@ -51,7 +51,7 @@ public class FishingControls : MonoBehaviour
             }
         }
 
-         if(rod.activeSelf && timer <= 0 && reactionTimer > 0)
+         if(rod.activeSelf && timer <= 0 && reactionTimer > 0) //timer the player has to reel in the fish
         {
             reactionTimer -= Time.deltaTime;
             if(reactionTimer <= 0)

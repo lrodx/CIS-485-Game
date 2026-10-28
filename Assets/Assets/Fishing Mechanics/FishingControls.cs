@@ -7,6 +7,7 @@ public class FishingControls : MonoBehaviour
     public GameObject bobber;
     public AudioSource audioSource;
     public AudioClip castSound;
+    public AudioClip reelSound;
     public GameObject alertIndication;
     public bool IsFishing => rod.activeSelf;
     public float minWaitTime = 2f;
@@ -15,6 +16,8 @@ public class FishingControls : MonoBehaviour
     public float timer;
     public float reactionTimer;
     public GameObject hookedFish;
+    public Sprite[] pondFish;
+    public SpriteRenderer hookedFishSprite;
 
     void Update()
     {
@@ -26,6 +29,12 @@ public class FishingControls : MonoBehaviour
                 audioSource.PlayOneShot(castSound);
                 timer = Random.Range(2f, 8f);
             }
+            else
+            {
+                audioSource.PlayOneShot(reelSound);
+            }
+            int randomPondFish = Random.Range(0, pondFish.Length);
+            hookedFishSprite.sprite = pondFish[randomPondFish];
             rod.SetActive(fishing);
             bobber.SetActive(fishing);
             hookedFish.SetActive(!fishing && timer <= 0);

@@ -40,5 +40,4 @@ public class PauseMenu : MonoBehaviour
         SceneManager.LoadScene("Title_Screen");
     }
 }
-}
 

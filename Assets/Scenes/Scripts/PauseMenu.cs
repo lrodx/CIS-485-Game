@@ -6,11 +6,14 @@ public class PauseMenu : MonoBehaviour
 {
     public void ResumeGame()
     {
+        Debug.Log("RESUME BUTTON CLICKED!");
+
         PondPauseController controller =
             FindFirstObjectByType<PondPauseController>();
 
         if (controller != null)
         {
+            Debug.Log("Pond controller found. Resuming...");
             controller.StartCoroutine(controller.ResumeGame());
         }
         else
@@ -25,8 +28,9 @@ public class PauseMenu : MonoBehaviour
     }
 
     public void QuitGame()
-    {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene("Title_Screen");
-    }
+{
+    Time.timeScale = 1f;
+    SceneManager.LoadScene("TitleScreen3");
 }
+}
+

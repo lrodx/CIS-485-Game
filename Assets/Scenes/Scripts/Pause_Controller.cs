@@ -12,6 +12,9 @@ public class Pause_Controller : MonoBehaviour
     {
         if (isLoading)
             return;
+        if (SceneManager.GetSceneByName("Settings_Scene").isLoaded)
+
+            return;    
 
         if (Keyboard.current != null &&
     Keyboard.current.escapeKey.wasPressedThisFrame)

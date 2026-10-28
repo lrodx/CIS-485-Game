@@ -1,15 +1,17 @@
-
 using UnityEngine;
+using UnityEditor.SceneManagement;
 using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
 {
+    private GameObject player;
+
     public void ResumeGame()
     {
         Debug.Log("RESUME BUTTON CLICKED!");
 
-        PondPauseController controller =
-            FindFirstObjectByType<PondPauseController>();
+        Pause_Controller controller =
+            FindFirstObjectByType<Pause_Controller>();
 
         if (controller != null)
         {
@@ -18,7 +20,7 @@ public class PauseMenu : MonoBehaviour
         }
         else
         {
-            Debug.LogError("PondPauseController not found!");
+            Debug.LogError("Pause_Controller not found!");
         }
     }
 
@@ -28,9 +30,15 @@ public class PauseMenu : MonoBehaviour
     }
 
     public void QuitGame()
-{
-    Time.timeScale = 1f;
-    SceneManager.LoadScene("TitleScreen3");
+    {
+        Time.timeScale = 1f;
+        Player_Stats.scene = SceneManager.GetActiveScene().name;
+        player = GameObject.Find("Player");
+        Player_Stats.location = new Vector2 (player.GetComponent<Transform>().position.x, player.GetComponent<Transform>().position.y);
+        Scene_Change_Data.new_position = new Vector2(player.GetComponent<Transform>().position.x, player.GetComponent<Transform>().position.y);
+        Scene_Change_Data.has_position = true;
+        SceneManager.LoadScene("Title_Screen");
+    }
 }
 }
 

@@ -1,0 +1,5109 @@
+fileFormatVersion: 2
+guid: e2a237c1a69400141a3e0d4f38748249
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8257266811947303161
+    second: CLOTHED_fbas_01body_human_00_0
+  - first:
+      213: 1125771753062198376
+    second: CLOTHED_fbas_01body_human_00_1
+  - first:
+      213: -5772934854434159984
+    second: CLOTHED_fbas_01body_human_00_2
+  - first:
+      213: 4870764132192533793
+    second: CLOTHED_fbas_01body_human_00_3
+  - first:
+      213: -2739682450837681155
+    second: CLOTHED_fbas_01body_human_00_4
+  - first:
+      213: -3478034931488823308
+    second: CLOTHED_fbas_01body_human_00_5
+  - first:
+      213: 9038759601468665368
+    second: CLOTHED_fbas_01body_human_00_6
+  - first:
+      213: -7498447282690748441
+    second: CLOTHED_fbas_01body_human_00_7
+  - first:
+      213: -5196509603356597742
+    second: CLOTHED_fbas_01body_human_00_8
+  - first:
+      213: 2234745344819623410
+    second: CLOTHED_fbas_01body_human_00_9
+  - first:
+      213: -7054860861174453989
+    second: CLOTHED_fbas_01body_human_00_10
+  - first:
+      213: 7728520280089375988
+    second: CLOTHED_fbas_01body_human_00_11
+  - first:
+      213: -3045069321895244141
+    second: CLOTHED_fbas_01body_human_00_12
+  - first:
+      213: 2701211224885790218
+    second: CLOTHED_fbas_01body_human_00_13
+  - first:
+      213: -7793928051877485462
+    second: CLOTHED_fbas_01body_human_00_14
+  - first:
+      213: -395377151266688645
+    second: CLOTHED_fbas_01body_human_00_15
+  - first:
+      213: 5697200876471714355
+    second: CLOTHED_fbas_01body_human_00_16
+  - first:
+      213: 7915680496949501121
+    second: CLOTHED_fbas_01body_human_00_17
+  - first:
+      213: -942501034075908497
+    second: CLOTHED_fbas_01body_human_00_18
+  - first:
+      213: 2090027256381589673
+    second: CLOTHED_fbas_01body_human_00_19
+  - first:
+      213: -8697390419196414454
+    second: CLOTHED_fbas_01body_human_00_20
+  - first:
+      213: -6247906071023588323
+    second: CLOTHED_fbas_01body_human_00_21
+  - first:
+      213: -2986709569686318905
+    second: CLOTHED_fbas_01body_human_00_22
+  - first:
+      213: -5682509257225419474
+    second: CLOTHED_fbas_01body_human_00_23
+  - first:
+      213: -395225996121932450
+    second: CLOTHED_fbas_01body_human_00_24
+  - first:
+      213: -6694783935780239085
+    second: CLOTHED_fbas_01body_human_00_25
+  - first:
+      213: 4297309049956871529
+    second: CLOTHED_fbas_01body_human_00_26
+  - first:
+      213: 7807746200529968589
+    second: CLOTHED_fbas_01body_human_00_27
+  - first:
+      213: 4835240105618793918
+    second: CLOTHED_fbas_01body_human_00_28
+  - first:
+      213: -4498617557159008722
+    second: CLOTHED_fbas_01body_human_00_29
+  - first:
+      213: 4286748671476927714
+    second: CLOTHED_fbas_01body_human_00_30
+  - first:
+      213: 2748491691558301635
+    second: CLOTHED_fbas_01body_human_00_31
+  - first:
+      213: 7194308152650597263
+    second: CLOTHED_fbas_01body_human_00_32
+  - first:
+      213: 5048392775710730706
+    second: CLOTHED_fbas_01body_human_00_33
+  - first:
+      213: -164168173058913927
+    second: CLOTHED_fbas_01body_human_00_34
+  - first:
+      213: -305903274865799552
+    second: CLOTHED_fbas_01body_human_00_35
+  - first:
+      213: -4117065415510246618
+    second: CLOTHED_fbas_01body_human_00_36
+  - first:
+      213: 8014423956925187243
+    second: CLOTHED_fbas_01body_human_00_37
+  - first:
+      213: 9043117696133762500
+    second: CLOTHED_fbas_01body_human_00_38
+  - first:
+      213: -7699965440693726060
+    second: CLOTHED_fbas_01body_human_00_39
+  - first:
+      213: -7856730510039200912
+    second: CLOTHED_fbas_01body_human_00_40
+  - first:
+      213: -265217191638154572
+    second: CLOTHED_fbas_01body_human_00_41
+  - first:
+      213: -6110773799777970771
+    second: CLOTHED_fbas_01body_human_00_42
+  - first:
+      213: 6902391534477961792
+    second: CLOTHED_fbas_01body_human_00_43
+  - first:
+      213: 8830516244473527544
+    second: CLOTHED_fbas_01body_human_00_44
+  - first:
+      213: 7049592599352350184
+    second: CLOTHED_fbas_01body_human_00_45
+  - first:
+      213: 558052553602749070
+    second: CLOTHED_fbas_01body_human_00_46
+  - first:
+      213: -7577641581525162774
+    second: CLOTHED_fbas_01body_human_00_47
+  - first:
+      213: 8491519633963793809
+    second: CLOTHED_fbas_01body_human_00_48
+  - first:
+      213: 5689937633798122270
+    second: CLOTHED_fbas_01body_human_00_49
+  - first:
+      213: 6234281214055515266
+    second: CLOTHED_fbas_01body_human_00_50
+  - first:
+      213: 322786384606182218
+    second: CLOTHED_fbas_01body_human_00_51
+  - first:
+      213: -5790427928347200402
+    second: CLOTHED_fbas_01body_human_00_52
+  - first:
+      213: -8801946249512058189
+    second: CLOTHED_fbas_01body_human_00_53
+  - first:
+      213: 6458227552575594130
+    second: CLOTHED_fbas_01body_human_00_54
+  - first:
+      213: 3853523398840376571
+    second: CLOTHED_fbas_01body_human_00_55
+  - first:
+      213: 2555003990102258728
+    second: CLOTHED_fbas_01body_human_00_56
+  - first:
+      213: -8109823342387817098
+    second: CLOTHED_fbas_01body_human_00_57
+  - first:
+      213: -4117494225058163183
+    second: CLOTHED_fbas_01body_human_00_58
+  - first:
+      213: -7824392057098408298
+    second: CLOTHED_fbas_01body_human_00_59
+  - first:
+      213: 7467865074070756864
+    second: CLOTHED_fbas_01body_human_00_60
+  - first:
+      213: 6032593566835778286
+    second: CLOTHED_fbas_01body_human_00_61
+  - first:
+      213: 9081793306631847454
+    second: CLOTHED_fbas_01body_human_00_62
+  - first:
+      213: -4689806023861825679
+    second: CLOTHED_fbas_01body_human_00_63
+  - first:
+      213: -441693082831349448
+    second: CLOTHED_fbas_01body_human_00_64
+  - first:
+      213: 3391796066393455089
+    second: CLOTHED_fbas_01body_human_00_65
+  - first:
+      213: 8322252884055573986
+    second: CLOTHED_fbas_01body_human_00_66
+  - first:
+      213: 5639725065510200917
+    second: CLOTHED_fbas_01body_human_00_67
+  - first:
+      213: -6105336061737452362
+    second: CLOTHED_fbas_01body_human_00_68
+  - first:
+      213: 2215010208626300509
+    second: CLOTHED_fbas_01body_human_00_69
+  - first:
+      213: 1151937960873290222
+    second: CLOTHED_fbas_01body_human_00_70
+  - first:
+      213: 6189559132093980931
+    second: CLOTHED_fbas_01body_human_00_71
+  - first:
+      213: 5330874409906347135
+    second: CLOTHED_fbas_01body_human_00_72
+  - first:
+      213: 4388710379518168290
+    second: CLOTHED_fbas_01body_human_00_73
+  - first:
+      213: 8245226203895110742
+    second: CLOTHED_fbas_01body_human_00_74
+  - first:
+      213: 7934684178985153723
+    second: CLOTHED_fbas_01body_human_00_75
+  - first:
+      213: -3560728231914520726
+    second: CLOTHED_fbas_01body_human_00_76
+  - first:
+      213: 5010450296862815255
+    second: CLOTHED_fbas_01body_human_00_77
+  - first:
+      213: 6988491081946762687
+    second: CLOTHED_fbas_01body_human_00_78
+  - first:
+      213: 528986648690769839
+    second: CLOTHED_fbas_01body_human_00_79
+  - first:
+      213: 7077218774927266353
+    second: CLOTHED_fbas_01body_human_00_80
+  - first:
+      213: -3029396376227764196
+    second: CLOTHED_fbas_01body_human_00_81
+  - first:
+      213: 3092726902697882687
+    second: CLOTHED_fbas_01body_human_00_82
+  - first:
+      213: 3729928341380538934
+    second: CLOTHED_fbas_01body_human_00_83
+  - first:
+      213: 3663843136095306304
+    second: CLOTHED_fbas_01body_human_00_84
+  - first:
+      213: 2201076421346249284
+    second: CLOTHED_fbas_01body_human_00_85
+  - first:
+      213: -1027661602742173084
+    second: CLOTHED_fbas_01body_human_00_86
+  - first:
+      213: -5538395313106647740
+    second: CLOTHED_fbas_01body_human_00_87
+  - first:
+      213: 8867832250766901624
+    second: CLOTHED_fbas_01body_human_00_88
+  - first:
+      213: -9205757101192357480
+    second: CLOTHED_fbas_01body_human_00_89
+  - first:
+      213: -5169091460973264677
+    second: CLOTHED_fbas_01body_human_00_90
+  - first:
+      213: -7529706554838096271
+    second: CLOTHED_fbas_01body_human_00_91
+  - first:
+      213: 5378693550714977208
+    second: CLOTHED_fbas_01body_human_00_92
+  - first:
+      213: 1962938690040618792
+    second: CLOTHED_fbas_01body_human_00_93
+  - first:
+      213: 8580640110134091916
+    second: CLOTHED_fbas_01body_human_00_94
+  - first:
+      213: -8904700550740469755
+    second: CLOTHED_fbas_01body_human_00_95
+  - first:
+      213: 2285203076178531530
+    second: CLOTHED_fbas_01body_human_00_96
+  - first:
+      213: -4718949178892491182
+    second: CLOTHED_fbas_01body_human_00_97
+  - first:
+      213: 4848204897454402620
+    second: CLOTHED_fbas_01body_human_00_98
+  - first:
+      213: -5801250315881360889
+    second: CLOTHED_fbas_01body_human_00_99
+  - first:
+      213: -5145922441944704239
+    second: CLOTHED_fbas_01body_human_00_100
+  - first:
+      213: -4701820002574341885
+    second: CLOTHED_fbas_01body_human_00_101
+  - first:
+      213: 6248844357860316670
+    second: CLOTHED_fbas_01body_human_00_102
+  - first:
+      213: -4681544915974439377
+    second: CLOTHED_fbas_01body_human_00_103
+  - first:
+      213: -758106367935394806
+    second: CLOTHED_fbas_01body_human_00_104
+  - first:
+      213: -6702809356780312583
+    second: CLOTHED_fbas_01body_human_00_105
+  - first:
+      213: 766516922511014840
+    second: CLOTHED_fbas_01body_human_00_106
+  - first:
+      213: -8591394608468940322
+    second: CLOTHED_fbas_01body_human_00_107
+  - first:
+      213: -7020944288965467652
+    second: CLOTHED_fbas_01body_human_00_108
+  - first:
+      213: 4469576254172837857
+    second: CLOTHED_fbas_01body_human_00_109
+  - first:
+      213: -7563641203876030990
+    second: CLOTHED_fbas_01body_human_00_110
+  - first:
+      213: 2663785123521572569
+    second: CLOTHED_fbas_01body_human_00_111
+  - first:
+      213: -4671600158943945889
+    second: CLOTHED_fbas_01body_human_00_112
+  - first:
+      213: 3333737932746018019
+    second: CLOTHED_fbas_01body_human_00_113
+  - first:
+      213: 5997828389817013474
+    second: CLOTHED_fbas_01body_human_00_114
+  - first:
+      213: -5413260355492041340
+    second: CLOTHED_fbas_01body_human_00_115
+  - first:
+      213: 456347385477704017
+    second: CLOTHED_fbas_01body_human_00_116
+  - first:
+      213: 8574335903041197242
+    second: CLOTHED_fbas_01body_human_00_117
+  - first:
+      213: 535118609581813503
+    second: CLOTHED_fbas_01body_human_00_118
+  - first:
+      213: 8494046278221682823
+    second: CLOTHED_fbas_01body_human_00_119
+  - first:
+      213: 1798724684961696673
+    second: CLOTHED_fbas_01body_human_00_120
+  - first:
+      213: -640988032304537136
+    second: CLOTHED_fbas_01body_human_00_121
+  - first:
+      213: 5934716918159086991
+    second: CLOTHED_fbas_01body_human_00_122
+  - first:
+      213: 987673747550195716
+    second: CLOTHED_fbas_01body_human_00_123
+  - first:
+      213: -3192144500922633500
+    second: CLOTHED_fbas_01body_human_00_124
+  - first:
+      213: 2600767955766771275
+    second: CLOTHED_fbas_01body_human_00_125
+  - first:
+      213: 306079867917666684
+    second: CLOTHED_fbas_01body_human_00_126
+  - first:
+      213: -8335581293698384430
+    second: CLOTHED_fbas_01body_human_00_127
+  - first:
+      213: 7524339749002719479
+    second: CLOTHED_fbas_01body_human_00_128
+  - first:
+      213: -6287081227245826434
+    second: CLOTHED_fbas_01body_human_00_129
+  - first:
+      213: -7076133923405802559
+    second: CLOTHED_fbas_01body_human_00_130
+  - first:
+      213: 841285333349901006
+    second: CLOTHED_fbas_01body_human_00_131
+  - first:
+      213: -7714926975283517722
+    second: CLOTHED_fbas_01body_human_00_132
+  - first:
+      213: -2426350552352552074
+    second: CLOTHED_fbas_01body_human_00_133
+  - first:
+      213: -2257756051820649296
+    second: CLOTHED_fbas_01body_human_00_134
+  - first:
+      213: 435205413140044404
+    second: CLOTHED_fbas_01body_human_00_135
+  - first:
+      213: 5393492382832580457
+    second: CLOTHED_fbas_01body_human_00_136
+  - first:
+      213: 2254738377765756250
+    second: CLOTHED_fbas_01body_human_00_137
+  - first:
+      213: 6548885420992896360
+    second: CLOTHED_fbas_01body_human_00_138
+  - first:
+      213: 5228345019897135036
+    second: CLOTHED_fbas_01body_human_00_139
+  - first:
+      213: 4586942161075246433
+    second: CLOTHED_fbas_01body_human_00_140
+  - first:
+      213: -5311665022358465838
+    second: CLOTHED_fbas_01body_human_00_141
+  - first:
+      213: 2643388757246994358
+    second: CLOTHED_fbas_01body_human_00_142
+  - first:
+      213: 465414189022632605
+    second: CLOTHED_fbas_01body_human_00_143
+  - first:
+      213: -2425693337882454696
+    second: CLOTHED_fbas_01body_human_00_144
+  - first:
+      213: 1425563029754134936
+    second: CLOTHED_fbas_01body_human_00_145
+  - first:
+      213: -7941124753404664705
+    second: CLOTHED_fbas_01body_human_00_146
+  - first:
+      213: 3952241764747003600
+    second: CLOTHED_fbas_01body_human_00_147
+  - first:
+      213: 3332922840840747435
+    second: CLOTHED_fbas_01body_human_00_148
+  - first:
+      213: -6140916302529830462
+    second: CLOTHED_fbas_01body_human_00_149
+  - first:
+      213: 4371843418239991927
+    second: CLOTHED_fbas_01body_human_00_150
+  - first:
+      213: 4644271443063235331
+    second: CLOTHED_fbas_01body_human_00_151
+  - first:
+      213: -15795674874308621
+    second: CLOTHED_fbas_01body_human_00_152
+  - first:
+      213: -954213669508833790
+    second: CLOTHED_fbas_01body_human_00_153
+  - first:
+      213: 3796969690212637544
+    second: CLOTHED_fbas_01body_human_00_154
+  - first:
+      213: 6384335036126126628
+    second: CLOTHED_fbas_01body_human_00_155
+  - first:
+      213: -6846573898225482551
+    second: CLOTHED_fbas_01body_human_00_156
+  - first:
+      213: -2781581665138345033
+    second: CLOTHED_fbas_01body_human_00_157
+  - first:
+      213: 1227436705444076474
+    second: CLOTHED_fbas_01body_human_00_158
+  - first:
+      213: 7143178808614641120
+    second: CLOTHED_fbas_01body_human_00_159
+  - first:
+      213: 8057808942165886069
+    second: CLOTHED_fbas_01body_human_00_160
+  - first:
+      213: -5624143456118040685
+    second: CLOTHED_fbas_01body_human_00_161
+  - first:
+      213: 3840450166588821954
+    second: CLOTHED_fbas_01body_human_00_162
+  - first:
+      213: -5226626926760595765
+    second: CLOTHED_fbas_01body_human_00_163
+  - first:
+      213: -4308255010155069627
+    second: CLOTHED_fbas_01body_human_00_164
+  - first:
+      213: 7791069635919538826
+    second: CLOTHED_fbas_01body_human_00_165
+  - first:
+      213: 6214243204340176730
+    second: CLOTHED_fbas_01body_human_00_166
+  - first:
+      213: -2428187092620454434
+    second: CLOTHED_fbas_01body_human_00_167
+  - first:
+      213: -8298491986874227740
+    second: CLOTHED_fbas_01body_human_00_168
+  - first:
+      213: -7812478556243561136
+    second: CLOTHED_fbas_01body_human_00_169
+  - first:
+      213: 5859128669157957394
+    second: CLOTHED_fbas_01body_human_00_170
+  - first:
+      213: -4235344322659686900
+    second: CLOTHED_fbas_01body_human_00_171
+  - first:
+      213: -8572797393784782104
+    second: CLOTHED_fbas_01body_human_00_172
+  - first:
+      213: 2584522648016772523
+    second: CLOTHED_fbas_01body_human_00_173
+  - first:
+      213: -1656100567438417401
+    second: CLOTHED_fbas_01body_human_00_174
+  - first:
+      213: -8257663335649967579
+    second: CLOTHED_fbas_01body_human_00_175
+  - first:
+      213: -5883083756394724763
+    second: CLOTHED_fbas_01body_human_00_176
+  - first:
+      213: 4434746590924069562
+    second: CLOTHED_fbas_01body_human_00_177
+  - first:
+      213: -610283190426435780
+    second: CLOTHED_fbas_01body_human_00_178
+  - first:
+      213: -3682063946436610298
+    second: CLOTHED_fbas_01body_human_00_179
+  - first:
+      213: 8238689257463855124
+    second: CLOTHED_fbas_01body_human_00_180
+  - first:
+      213: 7550720579477587742
+    second: CLOTHED_fbas_01body_human_00_181
+  - first:
+      213: -7070719093303062881
+    second: CLOTHED_fbas_01body_human_00_182
+  - first:
+      213: 1689341251295802378
+    second: CLOTHED_fbas_01body_human_00_183
+  - first:
+      213: -8485595800373673133
+    second: CLOTHED_fbas_01body_human_00_184
+  - first:
+      213: 4069293085547601445
+    second: CLOTHED_fbas_01body_human_00_185
+  - first:
+      213: 1177165490604807566
+    second: CLOTHED_fbas_01body_human_00_186
+  - first:
+      213: 8704566409456926221
+    second: CLOTHED_fbas_01body_human_00_187
+  - first:
+      213: -6455403625080727328
+    second: CLOTHED_fbas_01body_human_00_188
+  - first:
+      213: -429973950235297653
+    second: CLOTHED_fbas_01body_human_00_189
+  - first:
+      213: 3524556496744307560
+    second: CLOTHED_fbas_01body_human_00_190
+  - first:
+      213: -8759734076413013196
+    second: CLOTHED_fbas_01body_human_00_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 979
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f324a559b486d80800000000000000
+      internalID: -8257266811947303161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 979
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ce07fd17b8f9f00800000000000000
+      internalID: 1125771753062198376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_2
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 984
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0920bf1165a62efa0800000000000000
+      internalID: -5772934854434159984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 979
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12dbc0cfb2e689340800000000000000
+      internalID: 4870764132192533793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_4
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 979
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbc2709351baf9d0800000000000000
+      internalID: -2739682450837681155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_5
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 984
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7653048a98bbfc0800000000000000
+      internalID: -3478034931488823308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_6
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 979
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ee0b7d7ff107d70800000000000000
+      internalID: 9038759601468665368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 977
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef8934cce920f790800000000000000
+      internalID: -7498447282690748441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_8
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 977
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212260c4c0a42e7b0800000000000000
+      internalID: -5196509603356597742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_9
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 978
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f57e690d09630f10800000000000000
+      internalID: 2234745344819623410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_10
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 977
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19e3edcc69181e90800000000000000
+      internalID: -7054860861174453989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_11
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 980
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4312e4f38314b60800000000000000
+      internalID: 7728520280089375988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_12
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 979
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e8effc59dbdb5d0800000000000000
+      internalID: -3045069321895244141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_13
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 979
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a068d922c41ac7520800000000000000
+      internalID: 2701211224885790218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_14
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 979
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64e3e61bb766d390800000000000000
+      internalID: -7793928051877485462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_15
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 976
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7171726396538af0800000000000000
+      internalID: -395377151266688645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_16
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 915
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33204281306801f40800000000000000
+      internalID: 5697200876471714355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_17
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 915
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc992019752add60800000000000000
+      internalID: 7915680496949501121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_18
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 920
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6697779d409be2f0800000000000000
+      internalID: -942501034075908497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_19
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 915
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8428b57b4410d10800000000000000
+      internalID: 2090027256381589673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_20
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 915
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0679e69e79ac4780800000000000000
+      internalID: -8697390419196414454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_21
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 920
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ce1aef78afa49a0800000000000000
+      internalID: -6247906071023588323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_22
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 915
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0569b78731d86d0800000000000000
+      internalID: -2986709569686318905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_23
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 915
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25c53210fba321b0800000000000000
+      internalID: -5682509257225419474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_24
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 914
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5df62fec00e38af0800000000000000
+      internalID: -395225996121932450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_25
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 915
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319c3db1b795713a0800000000000000
+      internalID: -6694783935780239085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_26
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 915
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d20c410db13ab30800000000000000
+      internalID: 4297309049956871529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_27
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 914
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd9efa5dcfaa5c60800000000000000
+      internalID: 7807746200529968589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_28
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 914
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5612302493a1340800000000000000
+      internalID: 4835240105618793918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_29
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 915
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26a33d9a23b191c0800000000000000
+      internalID: -4498617557159008722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_30
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 914
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec82cc54379d7b30800000000000000
+      internalID: 4286748671476927714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_31
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 914
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfe17f91aa942620800000000000000
+      internalID: 2748491691558301635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_32
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 851
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f838f63d52157d360800000000000000
+      internalID: 7194308152650597263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_33
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 851
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9e2e26b7e7f0640800000000000000
+      internalID: 5048392775710730706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_34
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 856
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97906699ae1c8bdf0800000000000000
+      internalID: -164168173058913927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_35
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 851
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ecefd979631cbf0800000000000000
+      internalID: -305903274865799552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_36
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 851
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b377751de3dd6c0800000000000000
+      internalID: -4117065415510246618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_37
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 856
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba408e76024f83f60800000000000000
+      internalID: 8014423956925187243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_38
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 851
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd0a14d1ab9f7d70800000000000000
+      internalID: 9043117696133762500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_39
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 851
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4949aa45a3a342590800000000000000
+      internalID: -7699965440693726060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_40
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 851
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bc3255a3947f290800000000000000
+      internalID: -7856730510039200912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_41
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 851
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2c4109e52c15cf0800000000000000
+      internalID: -265217191638154572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_42
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 851
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da55879fa9b223ba0800000000000000
+      internalID: -6110773799777970771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_43
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 851
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ae839b7883acf50800000000000000
+      internalID: 6902391534477961792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_44
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 851
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc392ffcbb4c8a70800000000000000
+      internalID: 8830516244473527544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_45
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 851
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e59e976e1f25d160800000000000000
+      internalID: 7049592599352350184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_46
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 851
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82dd7f37d99eb700800000000000000
+      internalID: 558052553602749070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_47
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 849
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4a6f1312fc6d690800000000000000
+      internalID: -7577641581525162774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_48
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 786
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dbaa9fd10f7d570800000000000000
+      internalID: 8491519633963793809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_49
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 786
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1be9a0a128b6fe40800000000000000
+      internalID: 5689937633798122270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_50
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 787
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2848ba9cbbd948650800000000000000
+      internalID: 6234281214055515266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_51
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 792
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4bb8c0b184ca7400800000000000000
+      internalID: 322786384606182218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_52
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 786
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e643d596a7444afa0800000000000000
+      internalID: -5790427928347200402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_53
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 787
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b280c1558439d580800000000000000
+      internalID: -8801946249512058189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_54
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 787
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e98ededbb30a950800000000000000
+      internalID: 6458227552575594130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_55
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 791
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc59894d177a7530800000000000000
+      internalID: 3853523398840376571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_56
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 794
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82430cd8792357320800000000000000
+      internalID: 2555003990102258728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_57
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 797
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6759dc543ae147f80800000000000000
+      internalID: -8109823342387817098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_58
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 794
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1169fa651d8bbd6c0800000000000000
+      internalID: -4117494225058163183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_59
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 793
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ee24521ec2a6390800000000000000
+      internalID: -7824392057098408298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_60
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 787
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e988ae7bf23a760800000000000000
+      internalID: 7467865074070756864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_61
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 787
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2ad8113e318b350800000000000000
+      internalID: 6032593566835778286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_62
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 787
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ebf4d15e2090e70800000000000000
+      internalID: 9081793306631847454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_63
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 787
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f8a3ad4467aeeb0800000000000000
+      internalID: -4689806023861825679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_64
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 723
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839171a3b7aced9f0800000000000000
+      internalID: -441693082831349448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_65
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 723
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9f2f74d84121f20800000000000000
+      internalID: 3391796066393455089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_66
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 723
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e54a15a7e49e7370800000000000000
+      internalID: 8322252884055573986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_67
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 723
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5562a980114544e40800000000000000
+      internalID: 5639725065510200917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_68
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 723
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bcb1c5033d754ba0800000000000000
+      internalID: -6105336061737452362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_69
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 723
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56d8039c0c4dbe10800000000000000
+      internalID: 2215010208626300509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_70
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 730
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9e321e8718cff00800000000000000
+      internalID: 1151937960873290222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_71
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 729
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301acb8ac3bb5e550800000000000000
+      internalID: 6189559132093980931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_72
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 730
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c10b818021bf940800000000000000
+      internalID: 5330874409906347135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_73
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 733
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec004976d4d7ec30800000000000000
+      internalID: 4388710379518168290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_74
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 729
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c19ef1c8dec6270800000000000000
+      internalID: 8245226203895110742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_75
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 728
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb472559839ad1e60800000000000000
+      internalID: 7934684178985153723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_76
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 723
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fb703e980c59ec0800000000000000
+      internalID: -3560728231914520726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_77
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 723
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714324d9ff1b88540800000000000000
+      internalID: 5010450296862815255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_78
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 720
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd0c67cc9b1cf060800000000000000
+      internalID: 6988491081946762687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_79
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 720
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf3326ed86575700800000000000000
+      internalID: 528986648690769839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_80
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 658
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132d345aaf4573260800000000000000
+      internalID: 7077218774927266353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_81
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 658
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18a617db0c65f5d0800000000000000
+      internalID: -3029396376227764196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_82
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 659
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34f9966bb29bea20800000000000000
+      internalID: 3092726902697882687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_83
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 664
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63226a1801e53c330800000000000000
+      internalID: 3729928341380538934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_84
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 658
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042c6bf9be598d230800000000000000
+      internalID: 3663843136095306304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_85
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 659
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ac4d9e75bcb8e10800000000000000
+      internalID: 2201076421346249284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_86
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 659
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4628e3397330db1f0800000000000000
+      internalID: -1027661602742173084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_87
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 663
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44507907ecaa323b0800000000000000
+      internalID: -5538395313106647740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_88
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 664
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871c6b2c27ed01b70800000000000000
+      internalID: 8867832250766901624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_89
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 666
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89956eec0b49e3080800000000000000
+      internalID: -9205757101192357480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_90
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 664
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd00f2904b2b348b0800000000000000
+      internalID: -5169091460973264677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_91
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 664
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176e1ff48cb118790800000000000000
+      internalID: -7529706554838096271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_92
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 659
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbfc0e6945f4aa40800000000000000
+      internalID: 5378693550714977208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_93
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 659
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fddb7a652cd3b10800000000000000
+      internalID: 1962938690040618792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_94
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 655
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80e20ec7be841770800000000000000
+      internalID: 8580640110134091916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_95
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 655
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50893e937062c6480800000000000000
+      internalID: -8904700550740469755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_96
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 595
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4504b171ca6bf10800000000000000
+      internalID: 2285203076178531530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_97
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 595
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256edfe49bce28eb0800000000000000
+      internalID: -4718949178892491182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_98
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 595
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c2417daa8484340800000000000000
+      internalID: 4848204897454402620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_99
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 595
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702d4c4f291dd7fa0800000000000000
+      internalID: -5801250315881360889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_100
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 595
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bdc26adc20698b0800000000000000
+      internalID: -5145922441944704239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_101
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 595
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309eab47e97cfbeb0800000000000000
+      internalID: -4701820002574341885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_102
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 602
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5d7fee5da58b650800000000000000
+      internalID: 6248844357860316670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_103
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 601
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ebe4be3bfc70fb0800000000000000
+      internalID: -4681544915974439377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_104
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 586
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ccf35664aaa75f0800000000000000
+      internalID: -758106367935394806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_105
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 595
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7e1fb2766daf2a0800000000000000
+      internalID: -6702809356780312583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_106
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 595
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb3890741733aa00800000000000000
+      internalID: 766516922511014840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_107
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 595
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9a00d6f1c35c880800000000000000
+      internalID: -8591394608468940322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_108
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 595
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1e7642e58909e90800000000000000
+      internalID: -7020944288965467652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_109
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 595
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e73e7e1cef170e30800000000000000
+      internalID: 4469576254172837857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_110
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 595
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f51672266c880790800000000000000
+      internalID: -7563641203876030990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_111
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 595
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de297dd47aa7f420800000000000000
+      internalID: 2663785123521572569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_112
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 531
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bdc7918642b2fb0800000000000000
+      internalID: -4671600158943945889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_113
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 531
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec4297acf0d34e20800000000000000
+      internalID: 3333737932746018019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_114
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 531
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4dbc684219c3350800000000000000
+      internalID: 5997828389817013474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_115
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 531
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d213a236c30e4b0800000000000000
+      internalID: -5413260355492041340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_116
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 528
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159a39d7785455600800000000000000
+      internalID: 456347385477704017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_117
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 531
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab416a533192ef670800000000000000
+      internalID: 8574335903041197242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_118
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 532
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe23dc4a8f1d6700800000000000000
+      internalID: 535118609581813503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_119
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 531
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788d12f261ae0e570800000000000000
+      internalID: 8494046278221682823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_120
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 531
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab4ed7229a56f810800000000000000
+      internalID: 1798724684961696673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_121
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 533
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1263dd7c0ca17f0800000000000000
+      internalID: -640988032304537136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_122
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 531
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f859f55f7995c5250800000000000000
+      internalID: 5934716918159086991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_123
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 531
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40055bc5a0ce4bd00800000000000000
+      internalID: 987673747550195716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_124
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 531
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e23ac63d7933b3d0800000000000000
+      internalID: -3192144500922633500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_125
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 531
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e72b22da8c71420800000000000000
+      internalID: 2600767955766771275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_126
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 531
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c798128a40a6f3400800000000000000
+      internalID: 306079867917666684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_127
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 531
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd77b82af0125c80800000000000000
+      internalID: -8335581293698384430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_128
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 468
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0b8a4d223db6860800000000000000
+      internalID: 7524339749002719479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_129
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 468
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e4cf72feccfb8a0800000000000000
+      internalID: -6287081227245826434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_130
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 465
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c35e4800b58ccd90800000000000000
+      internalID: -7076133923405802559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_131
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 467
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec22119ad88dcab00800000000000000
+      internalID: 841285333349901006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_132
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 467
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6a52a9ac21fe490800000000000000
+      internalID: -7714926975283517722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_133
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 467
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b047a270fd35ed0800000000000000
+      internalID: -2426350552352552074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_134
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 467
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4edbd35d6daa0e0800000000000000
+      internalID: -2257756051820649296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_135
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 467
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a1a8674092a0600800000000000000
+      internalID: 435205413140044404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_136
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 403
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967d2890fb889da40800000000000000
+      internalID: 5393492382832580457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_137
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 403
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d1b24cb907a4f10800000000000000
+      internalID: 2254738377765756250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_138
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 403
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d1409c79052ea50800000000000000
+      internalID: 6548885420992896360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_139
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 402
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfb62a3810de8840800000000000000
+      internalID: 5228345019897135036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_140
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 402
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1651724c79718af30800000000000000
+      internalID: 4586942161075246433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_141
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 402
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2d478fdcc2946b0800000000000000
+      internalID: -5311665022358465838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_142
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 402
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7e7f6c1143fa420800000000000000
+      internalID: 2643388757246994358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_143
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 401
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ade123dbb757600800000000000000
+      internalID: 465414189022632605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_144
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 339
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8551c75d2c4365ed0800000000000000
+      internalID: -2425693337882454696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_145
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 339
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891cc69c50e98c310800000000000000
+      internalID: 1425563029754134936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_146
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 339
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74e0445c157bc190800000000000000
+      internalID: -7941124753404664705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_147
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 339
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d64536f1fe29d630800000000000000
+      internalID: 3952241764747003600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_148
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 339
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba939184aabe04e20800000000000000
+      internalID: 3332922840840747435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_149
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 339
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1ed48a82517caa0800000000000000
+      internalID: -6140916302529830462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_150
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 339
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77003d50d68ebac30800000000000000
+      internalID: 4371843418239991927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_151
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 339
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30366446544c37040800000000000000
+      internalID: 4644271443063235331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_152
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 274
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7112adae1e7cff0800000000000000
+      internalID: -15795674874308621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_153
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 274
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e9a1529b3f1c2f0800000000000000
+      internalID: -954213669508833790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_154
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 276
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b9c08e0db81b430800000000000000
+      internalID: 3796969690212637544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_155
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 280
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422e063c3e6b99850800000000000000
+      internalID: 6384335036126126628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_156
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 272
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c40fc370551cf0a0800000000000000
+      internalID: -6846573898225482551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_157
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 275
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb70b78636d569d0800000000000000
+      internalID: -2781581665138345033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_158
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 279
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb154c2e2bb80110800000000000000
+      internalID: 1227436705444076474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_159
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 271
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0edd29eb74ba12360800000000000000
+      internalID: 7143178808614641120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_160
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 211
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57483c17a8613df60800000000000000
+      internalID: 8057808942165886069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_161
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 211
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3971f3c135703f1b0800000000000000
+      internalID: -5624143456118040685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_162
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 211
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1dd1534150c4530800000000000000
+      internalID: 3840450166588821954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_163
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 211
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce61f0808a4777b0800000000000000
+      internalID: -5226626926760595765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_164
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 212
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ff8e5f4e00634c0800000000000000
+      internalID: -4308255010155069627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_165
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 209
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ae0551e807f1c60800000000000000
+      internalID: 7791069635919538826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_166
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 210
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57d496154d6d3650800000000000000
+      internalID: 6214243204340176730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_167
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 209
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed55b2054b85d4ed0800000000000000
+      internalID: -2428187092620454434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_168
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 147
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3afe65185d5dc80800000000000000
+      internalID: -8298491986874227740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_169
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 147
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055feb73520849390800000000000000
+      internalID: -7812478556243561136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_170
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 147
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f977a4b7ecf4150800000000000000
+      internalID: 5859128669157957394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_171
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 149
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06e66247c80935c0800000000000000
+      internalID: -4235344322659686900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_172
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 149
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e24014e03e470980800000000000000
+      internalID: -8572797393784782104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_173
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 146
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badddfca7a11ed320800000000000000
+      internalID: 2584522648016772523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_174
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 145
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702a28dee495409e0800000000000000
+      internalID: -1656100567438417401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_175
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 146
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52201db72f2e66d80800000000000000
+      internalID: -8257663335649967579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_176
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 83
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562c8345e761b5ea0800000000000000
+      internalID: -5883083756394724763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_177
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 83
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba57e437826b8d30800000000000000
+      internalID: 4434746590924069562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_178
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 83
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f7d36fba6d787f0800000000000000
+      internalID: -610283190426435780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_179
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 83
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6077f50695ea6ecc0800000000000000
+      internalID: -3682063946436610298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_180
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 83
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418b5fdaa34b55270800000000000000
+      internalID: 8238689257463855124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_181
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 83
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e174ef19c5c89c860800000000000000
+      internalID: 7550720579477587742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_182
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 83
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e49196272cfdd90800000000000000
+      internalID: -7070719093303062881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_183
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 80
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0476e3eaeeb17710800000000000000
+      internalID: 1689341251295802378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_184
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 19
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3534e23049b1d3a80800000000000000
+      internalID: -8485595800373673133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_185
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 19
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e94035088097830800000000000000
+      internalID: 4069293085547601445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_186
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 19
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85195dd6c1265010800000000000000
+      internalID: 1177165490604807566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_187
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 19
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e3a77d705dcc870800000000000000
+      internalID: 8704566409456926221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_188
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 23
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e85b4dea9cc966a0800000000000000
+      internalID: -6455403625080727328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_189
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 19
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88bd8968fc680af0800000000000000
+      internalID: -429973950235297653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_190
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 19
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b5d3bb57db9e030800000000000000
+      internalID: 3524556496744307560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CLOTHED_fbas_01body_human_00_191
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 19
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4339480c44c2f6680800000000000000
+      internalID: -8759734076413013196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CLOTHED_fbas_01body_human_00_0: -8257266811947303161
+      CLOTHED_fbas_01body_human_00_1: 1125771753062198376
+      CLOTHED_fbas_01body_human_00_10: -7054860861174453989
+      CLOTHED_fbas_01body_human_00_100: -5145922441944704239
+      CLOTHED_fbas_01body_human_00_101: -4701820002574341885
+      CLOTHED_fbas_01body_human_00_102: 6248844357860316670
+      CLOTHED_fbas_01body_human_00_103: -4681544915974439377
+      CLOTHED_fbas_01body_human_00_104: -758106367935394806
+      CLOTHED_fbas_01body_human_00_105: -6702809356780312583
+      CLOTHED_fbas_01body_human_00_106: 766516922511014840
+      CLOTHED_fbas_01body_human_00_107: -8591394608468940322
+      CLOTHED_fbas_01body_human_00_108: -7020944288965467652
+      CLOTHED_fbas_01body_human_00_109: 4469576254172837857
+      CLOTHED_fbas_01body_human_00_11: 7728520280089375988
+      CLOTHED_fbas_01body_human_00_110: -7563641203876030990
+      CLOTHED_fbas_01body_human_00_111: 2663785123521572569
+      CLOTHED_fbas_01body_human_00_112: -4671600158943945889
+      CLOTHED_fbas_01body_human_00_113: 3333737932746018019
+      CLOTHED_fbas_01body_human_00_114: 5997828389817013474
+      CLOTHED_fbas_01body_human_00_115: -5413260355492041340
+      CLOTHED_fbas_01body_human_00_116: 456347385477704017
+      CLOTHED_fbas_01body_human_00_117: 8574335903041197242
+      CLOTHED_fbas_01body_human_00_118: 535118609581813503
+      CLOTHED_fbas_01body_human_00_119: 8494046278221682823
+      CLOTHED_fbas_01body_human_00_12: -3045069321895244141
+      CLOTHED_fbas_01body_human_00_120: 1798724684961696673
+      CLOTHED_fbas_01body_human_00_121: -640988032304537136
+      CLOTHED_fbas_01body_human_00_122: 5934716918159086991
+      CLOTHED_fbas_01body_human_00_123: 987673747550195716
+      CLOTHED_fbas_01body_human_00_124: -3192144500922633500
+      CLOTHED_fbas_01body_human_00_125: 2600767955766771275
+      CLOTHED_fbas_01body_human_00_126: 306079867917666684
+      CLOTHED_fbas_01body_human_00_127: -8335581293698384430
+      CLOTHED_fbas_01body_human_00_128: 7524339749002719479
+      CLOTHED_fbas_01body_human_00_129: -6287081227245826434
+      CLOTHED_fbas_01body_human_00_13: 2701211224885790218
+      CLOTHED_fbas_01body_human_00_130: -7076133923405802559
+      CLOTHED_fbas_01body_human_00_131: 841285333349901006
+      CLOTHED_fbas_01body_human_00_132: -7714926975283517722
+      CLOTHED_fbas_01body_human_00_133: -2426350552352552074
+      CLOTHED_fbas_01body_human_00_134: -2257756051820649296
+      CLOTHED_fbas_01body_human_00_135: 435205413140044404
+      CLOTHED_fbas_01body_human_00_136: 5393492382832580457
+      CLOTHED_fbas_01body_human_00_137: 2254738377765756250
+      CLOTHED_fbas_01body_human_00_138: 6548885420992896360
+      CLOTHED_fbas_01body_human_00_139: 5228345019897135036
+      CLOTHED_fbas_01body_human_00_14: -7793928051877485462
+      CLOTHED_fbas_01body_human_00_140: 4586942161075246433
+      CLOTHED_fbas_01body_human_00_141: -5311665022358465838
+      CLOTHED_fbas_01body_human_00_142: 2643388757246994358
+      CLOTHED_fbas_01body_human_00_143: 465414189022632605
+      CLOTHED_fbas_01body_human_00_144: -2425693337882454696
+      CLOTHED_fbas_01body_human_00_145: 1425563029754134936
+      CLOTHED_fbas_01body_human_00_146: -7941124753404664705
+      CLOTHED_fbas_01body_human_00_147: 3952241764747003600
+      CLOTHED_fbas_01body_human_00_148: 3332922840840747435
+      CLOTHED_fbas_01body_human_00_149: -6140916302529830462
+      CLOTHED_fbas_01body_human_00_15: -395377151266688645
+      CLOTHED_fbas_01body_human_00_150: 4371843418239991927
+      CLOTHED_fbas_01body_human_00_151: 4644271443063235331
+      CLOTHED_fbas_01body_human_00_152: -15795674874308621
+      CLOTHED_fbas_01body_human_00_153: -954213669508833790
+      CLOTHED_fbas_01body_human_00_154: 3796969690212637544
+      CLOTHED_fbas_01body_human_00_155: 6384335036126126628
+      CLOTHED_fbas_01body_human_00_156: -6846573898225482551
+      CLOTHED_fbas_01body_human_00_157: -2781581665138345033
+      CLOTHED_fbas_01body_human_00_158: 1227436705444076474
+      CLOTHED_fbas_01body_human_00_159: 7143178808614641120
+      CLOTHED_fbas_01body_human_00_16: 5697200876471714355
+      CLOTHED_fbas_01body_human_00_160: 8057808942165886069
+      CLOTHED_fbas_01body_human_00_161: -5624143456118040685
+      CLOTHED_fbas_01body_human_00_162: 3840450166588821954
+      CLOTHED_fbas_01body_human_00_163: -5226626926760595765
+      CLOTHED_fbas_01body_human_00_164: -4308255010155069627
+      CLOTHED_fbas_01body_human_00_165: 7791069635919538826
+      CLOTHED_fbas_01body_human_00_166: 6214243204340176730
+      CLOTHED_fbas_01body_human_00_167: -2428187092620454434
+      CLOTHED_fbas_01body_human_00_168: -8298491986874227740
+      CLOTHED_fbas_01body_human_00_169: -7812478556243561136
+      CLOTHED_fbas_01body_human_00_17: 7915680496949501121
+      CLOTHED_fbas_01body_human_00_170: 5859128669157957394
+      CLOTHED_fbas_01body_human_00_171: -4235344322659686900
+      CLOTHED_fbas_01body_human_00_172: -8572797393784782104
+      CLOTHED_fbas_01body_human_00_173: 2584522648016772523
+      CLOTHED_fbas_01body_human_00_174: -1656100567438417401
+      CLOTHED_fbas_01body_human_00_175: -8257663335649967579
+      CLOTHED_fbas_01body_human_00_176: -5883083756394724763
+      CLOTHED_fbas_01body_human_00_177: 4434746590924069562
+      CLOTHED_fbas_01body_human_00_178: -610283190426435780
+      CLOTHED_fbas_01body_human_00_179: -3682063946436610298
+      CLOTHED_fbas_01body_human_00_18: -942501034075908497
+      CLOTHED_fbas_01body_human_00_180: 8238689257463855124
+      CLOTHED_fbas_01body_human_00_181: 7550720579477587742
+      CLOTHED_fbas_01body_human_00_182: -7070719093303062881
+      CLOTHED_fbas_01body_human_00_183: 1689341251295802378
+      CLOTHED_fbas_01body_human_00_184: -8485595800373673133
+      CLOTHED_fbas_01body_human_00_185: 4069293085547601445
+      CLOTHED_fbas_01body_human_00_186: 1177165490604807566
+      CLOTHED_fbas_01body_human_00_187: 8704566409456926221
+      CLOTHED_fbas_01body_human_00_188: -6455403625080727328
+      CLOTHED_fbas_01body_human_00_189: -429973950235297653
+      CLOTHED_fbas_01body_human_00_19: 2090027256381589673
+      CLOTHED_fbas_01body_human_00_190: 3524556496744307560
+      CLOTHED_fbas_01body_human_00_191: -8759734076413013196
+      CLOTHED_fbas_01body_human_00_2: -5772934854434159984
+      CLOTHED_fbas_01body_human_00_20: -8697390419196414454
+      CLOTHED_fbas_01body_human_00_21: -6247906071023588323
+      CLOTHED_fbas_01body_human_00_22: -2986709569686318905
+      CLOTHED_fbas_01body_human_00_23: -5682509257225419474
+      CLOTHED_fbas_01body_human_00_24: -395225996121932450
+      CLOTHED_fbas_01body_human_00_25: -6694783935780239085
+      CLOTHED_fbas_01body_human_00_26: 4297309049956871529
+      CLOTHED_fbas_01body_human_00_27: 7807746200529968589
+      CLOTHED_fbas_01body_human_00_28: 4835240105618793918
+      CLOTHED_fbas_01body_human_00_29: -4498617557159008722
+      CLOTHED_fbas_01body_human_00_3: 4870764132192533793
+      CLOTHED_fbas_01body_human_00_30: 4286748671476927714
+      CLOTHED_fbas_01body_human_00_31: 2748491691558301635
+      CLOTHED_fbas_01body_human_00_32: 7194308152650597263
+      CLOTHED_fbas_01body_human_00_33: 5048392775710730706
+      CLOTHED_fbas_01body_human_00_34: -164168173058913927
+      CLOTHED_fbas_01body_human_00_35: -305903274865799552
+      CLOTHED_fbas_01body_human_00_36: -4117065415510246618
+      CLOTHED_fbas_01body_human_00_37: 8014423956925187243
+      CLOTHED_fbas_01body_human_00_38: 9043117696133762500
+      CLOTHED_fbas_01body_human_00_39: -7699965440693726060
+      CLOTHED_fbas_01body_human_00_4: -2739682450837681155
+      CLOTHED_fbas_01body_human_00_40: -7856730510039200912
+      CLOTHED_fbas_01body_human_00_41: -265217191638154572
+      CLOTHED_fbas_01body_human_00_42: -6110773799777970771
+      CLOTHED_fbas_01body_human_00_43: 6902391534477961792
+      CLOTHED_fbas_01body_human_00_44: 8830516244473527544
+      CLOTHED_fbas_01body_human_00_45: 7049592599352350184
+      CLOTHED_fbas_01body_human_00_46: 558052553602749070
+      CLOTHED_fbas_01body_human_00_47: -7577641581525162774
+      CLOTHED_fbas_01body_human_00_48: 8491519633963793809
+      CLOTHED_fbas_01body_human_00_49: 5689937633798122270
+      CLOTHED_fbas_01body_human_00_5: -3478034931488823308
+      CLOTHED_fbas_01body_human_00_50: 6234281214055515266
+      CLOTHED_fbas_01body_human_00_51: 322786384606182218
+      CLOTHED_fbas_01body_human_00_52: -5790427928347200402
+      CLOTHED_fbas_01body_human_00_53: -8801946249512058189
+      CLOTHED_fbas_01body_human_00_54: 6458227552575594130
+      CLOTHED_fbas_01body_human_00_55: 3853523398840376571
+      CLOTHED_fbas_01body_human_00_56: 2555003990102258728
+      CLOTHED_fbas_01body_human_00_57: -8109823342387817098
+      CLOTHED_fbas_01body_human_00_58: -4117494225058163183
+      CLOTHED_fbas_01body_human_00_59: -7824392057098408298
+      CLOTHED_fbas_01body_human_00_6: 9038759601468665368
+      CLOTHED_fbas_01body_human_00_60: 7467865074070756864
+      CLOTHED_fbas_01body_human_00_61: 6032593566835778286
+      CLOTHED_fbas_01body_human_00_62: 9081793306631847454
+      CLOTHED_fbas_01body_human_00_63: -4689806023861825679
+      CLOTHED_fbas_01body_human_00_64: -441693082831349448
+      CLOTHED_fbas_01body_human_00_65: 3391796066393455089
+      CLOTHED_fbas_01body_human_00_66: 8322252884055573986
+      CLOTHED_fbas_01body_human_00_67: 5639725065510200917
+      CLOTHED_fbas_01body_human_00_68: -6105336061737452362
+      CLOTHED_fbas_01body_human_00_69: 2215010208626300509
+      CLOTHED_fbas_01body_human_00_7: -7498447282690748441
+      CLOTHED_fbas_01body_human_00_70: 1151937960873290222
+      CLOTHED_fbas_01body_human_00_71: 6189559132093980931
+      CLOTHED_fbas_01body_human_00_72: 5330874409906347135
+      CLOTHED_fbas_01body_human_00_73: 4388710379518168290
+      CLOTHED_fbas_01body_human_00_74: 8245226203895110742
+      CLOTHED_fbas_01body_human_00_75: 7934684178985153723
+      CLOTHED_fbas_01body_human_00_76: -3560728231914520726
+      CLOTHED_fbas_01body_human_00_77: 5010450296862815255
+      CLOTHED_fbas_01body_human_00_78: 6988491081946762687
+      CLOTHED_fbas_01body_human_00_79: 528986648690769839
+      CLOTHED_fbas_01body_human_00_8: -5196509603356597742
+      CLOTHED_fbas_01body_human_00_80: 7077218774927266353
+      CLOTHED_fbas_01body_human_00_81: -3029396376227764196
+      CLOTHED_fbas_01body_human_00_82: 3092726902697882687
+      CLOTHED_fbas_01body_human_00_83: 3729928341380538934
+      CLOTHED_fbas_01body_human_00_84: 3663843136095306304
+      CLOTHED_fbas_01body_human_00_85: 2201076421346249284
+      CLOTHED_fbas_01body_human_00_86: -1027661602742173084
+      CLOTHED_fbas_01body_human_00_87: -5538395313106647740
+      CLOTHED_fbas_01body_human_00_88: 8867832250766901624
+      CLOTHED_fbas_01body_human_00_89: -9205757101192357480
+      CLOTHED_fbas_01body_human_00_9: 2234745344819623410
+      CLOTHED_fbas_01body_human_00_90: -5169091460973264677
+      CLOTHED_fbas_01body_human_00_91: -7529706554838096271
+      CLOTHED_fbas_01body_human_00_92: 5378693550714977208
+      CLOTHED_fbas_01body_human_00_93: 1962938690040618792
+      CLOTHED_fbas_01body_human_00_94: 8580640110134091916
+      CLOTHED_fbas_01body_human_00_95: -8904700550740469755
+      CLOTHED_fbas_01body_human_00_96: 2285203076178531530
+      CLOTHED_fbas_01body_human_00_97: -4718949178892491182
+      CLOTHED_fbas_01body_human_00_98: 4848204897454402620
+      CLOTHED_fbas_01body_human_00_99: -5801250315881360889
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

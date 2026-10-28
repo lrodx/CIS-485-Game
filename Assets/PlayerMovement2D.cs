@@ -12,6 +12,7 @@ public class PlayerMovement2D : MonoBehaviour
     private PlayerInput playerInput;
     private InputAction clickAction;
     private bool clicked;
+    private FishingControls fishingControls;
 
     private void Start()
     {
@@ -20,13 +21,14 @@ public class PlayerMovement2D : MonoBehaviour
         animator = GetComponent<Animator>();
         playerInput = GetComponent<PlayerInput>();
         clickAction = playerInput.actions["Click"];
+        fishingControls = GetComponent<FishingControls>();
     }
 
     private void FixedUpdate()
     {
         // Apply directional velocity change based on fixed physics cycles
         clicked = clickAction.IsPressed();
-        if (clicked)
+        if (clicked || fishingControls.IsFishing)
         {
             rb.linearVelocity = new Vector2(0, 0);
             Debug.Log("Clicked");

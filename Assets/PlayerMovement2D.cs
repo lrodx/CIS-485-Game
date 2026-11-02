@@ -11,7 +11,9 @@ public class PlayerMovement2D : MonoBehaviour
     private Animator animator;
     private PlayerInput playerInput;
     private InputAction clickAction;
+    private InputAction sprintAction;
     private bool clicked;
+    private bool sprinting;
     private FishingControls fishingControls;
 
     private void Start()
@@ -21,6 +23,7 @@ public class PlayerMovement2D : MonoBehaviour
         animator = GetComponent<Animator>();
         playerInput = GetComponent<PlayerInput>();
         clickAction = playerInput.actions["Click"];
+        sprintAction = playerInput.actions["Sprint"];
         fishingControls = GetComponent<FishingControls>();
     }
 
@@ -37,6 +40,15 @@ public class PlayerMovement2D : MonoBehaviour
         {
             rb.linearVelocity = moveInput * moveSpeed;
             AnimController();
+        }
+        sprinting = sprintAction.IsPressed();
+        if (sprinting)
+        {
+            moveSpeed = 10f;
+        }
+        else
+        {
+            moveSpeed = 5f;
         }
     }
 

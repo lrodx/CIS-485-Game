@@ -223,6 +223,7 @@ GameObject:
   - component: {fileID: 4303070311850355403}
   - component: {fileID: 8160554386333433752}
   - component: {fileID: 9149275635285703762}
+  - component: {fileID: 7015078753627542795}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -433,6 +434,10 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: ec4f9110-5f60-41d9-80f7-82d9873f6808
     m_ActionName: 'Player/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: b34105d9-96fb-4a1a-88e4-fa9a68a45d25
+    m_ActionName: 'Player/Click[/Mouse/rightButton]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -488,6 +493,16 @@ MonoBehaviour:
   bobber: {fileID: 6408052450687790897}
   audioSource: {fileID: 9149275635285703762}
   castSound: {fileID: 8300000, guid: 203f3ff34e3d15245bbe338854cdb432, type: 3}
+  reelSound: {fileID: 0}
+  alertIndication: {fileID: 0}
+  minWaitTime: 2
+  maxWaitTime: 8
+  reactionTime: 1.5
+  timer: 0
+  reactionTimer: 0
+  hookedFish: {fileID: 0}
+  pondFish: []
+  hookedFishSprite: {fileID: 0}
 --- !u!82 &9149275635285703762
 AudioSource:
   m_ObjectHideFlags: 0
@@ -585,3 +600,18 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &7015078753627542795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8649505087783688232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d11379eeb7cfa8944a87e815deb69402, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CastingDirection
+  Player_Animator: {fileID: 0}
+  bobber: {fileID: 0}
+  rod: {fileID: 0}

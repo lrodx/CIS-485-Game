@@ -14,7 +14,7 @@ public class FishingControls : MonoBehaviour
     public float maxWaitTime = 8f;
     public float reactionTime =1.5f;
     public float timer; //timer before the indicator appears
-    public float reactionTimer; //timer for the reation time
+    public float reactionTimer; //timer for the reaction time
     public GameObject hookedFish;
     public Sprite[] pondFish;
     public SpriteRenderer hookedFishSprite; //shows the hooked fish
@@ -24,21 +24,21 @@ public class FishingControls : MonoBehaviour
         if (Mouse.current.rightButton.wasPressedThisFrame)
         {
             bool fishing = !rod.activeSelf;
-            if (fishing) 
+            if (fishing)
             {
                 audioSource.PlayOneShot(castSound);
-                timer = Random.Range(2f, 8f);
+                timer = Random.Range(2f, 8f); //timer for fish to appear will be between 2-8 seconds
             }
             else
             {
                 audioSource.PlayOneShot(reelSound);
             }
-            int randomPondFish = Random.Range(0, pondFish.Length);
-            hookedFishSprite.sprite = pondFish[randomPondFish];
-            rod.SetActive(fishing);
-            bobber.SetActive(fishing);
-            hookedFish.SetActive(!fishing && timer <= 0);
-            alertIndication.SetActive(false);
+            int randomPondFish = Random.Range(0, pondFish.Length); 
+            hookedFishSprite.sprite = pondFish[randomPondFish]; //show the fish sprite based on the list of pondFishes and random #
+            rod.SetActive(fishing); //appear when casting, disappear when reeling in
+            bobber.SetActive(fishing); //appear when casting, disappear when reeling in
+            hookedFish.SetActive(!fishing && timer <= 0); //only occurs when reeling in
+            alertIndication.SetActive(false); //clears the indicator
         }
 
         if(rod.activeSelf && timer > 0) //timer until the fish bites

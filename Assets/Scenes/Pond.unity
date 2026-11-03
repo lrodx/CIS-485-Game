@@ -7471,6 +7471,11 @@ TilemapCollider2D:
   m_MaximumTileChangeCount: 1000
   m_ExtrusionFactor: 0
   m_UseDelaunayMesh: 0
+--- !u!4 &1397529788 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1549802468444512606, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+  m_PrefabInstance: {fileID: 1564817459}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1443415773 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6126463840214057432, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
@@ -7867,6 +7872,18 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7015078753627542795, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: rod
+      value: 
+      objectReference: {fileID: 1576166374}
+    - target: {fileID: 7015078753627542795, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: bobber
+      value: 
+      objectReference: {fileID: 1397529788}
+    - target: {fileID: 7015078753627542795, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: Player_Animator
+      value: 
+      objectReference: {fileID: 1564817464}
     - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: reelSound
       value: 
@@ -7950,6 +7967,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5ec85b017c78444c81deecd4de8fcd0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player_Scene_Placement
+--- !u!95 &1564817464 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 4303070311850355403, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+  m_PrefabInstance: {fileID: 1564817459}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1576166374 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1672051333016432887, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+  m_PrefabInstance: {fileID: 1564817459}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1610993124
 GameObject:
   m_ObjectHideFlags: 0

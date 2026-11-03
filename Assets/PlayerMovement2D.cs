@@ -34,6 +34,7 @@ public class PlayerMovement2D : MonoBehaviour
         if (clicked || fishingControls.IsFishing)
         {
             rb.linearVelocity = new Vector2(0, 0);
+            AnimController();
             Debug.Log("Clicked");
         }
         else

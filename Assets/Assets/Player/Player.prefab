@@ -438,6 +438,14 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: b34105d9-96fb-4a1a-88e4-fa9a68a45d25
     m_ActionName: 'Player/Click[/Mouse/rightButton]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: db785d5f-360d-4d56-b31a-3a642a038621
+    m_ActionName: 'Player/Sprint[/Keyboard/shift]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 767a0285-71f6-4a42-8730-e3dcbf3fad40
+    m_ActionName: 'Player/Interact[/Keyboard/f]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -503,6 +511,10 @@ MonoBehaviour:
   hookedFish: {fileID: 0}
   pondFish: []
   hookedFishSprite: {fileID: 0}
+  water: {fileID: 0}
+  castingDirection: {fileID: 0}
+  maxCastDistance: 10
+  bobberSprite: {fileID: 0}
 --- !u!82 &9149275635285703762
 AudioSource:
   m_ObjectHideFlags: 0
@@ -615,3 +627,4 @@ MonoBehaviour:
   Player_Animator: {fileID: 0}
   bobber: {fileID: 0}
   rod: {fileID: 0}
+  castDistance: 2

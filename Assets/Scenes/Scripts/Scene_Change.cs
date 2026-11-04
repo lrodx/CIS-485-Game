@@ -30,5 +30,4 @@ public class Scene_Change : MonoBehaviour
             SceneManager.LoadScene(sceneToLoad);
         }
     }
-
 }

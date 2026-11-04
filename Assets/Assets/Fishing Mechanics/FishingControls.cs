@@ -18,30 +18,59 @@ public class FishingControls : MonoBehaviour
     public GameObject hookedFish;
     public Sprite[] pondFish;
     public SpriteRenderer hookedFishSprite; //shows the hooked fish
+    public Collider2D water; //collider for water tiles
+    bool onWater;
+    public CastingDirection castingDirection; //how far the bobber is allowed to go
+    public float maxCastDistance = 10f;
+    public SpriteRenderer bobberSprite; //created to help make the bobber look transparent when charging
 
     void Update()
     {
-        if (Mouse.current.rightButton.wasPressedThisFrame)
+        if (!rod.activeSelf)
+        {
+            if(Mouse.current.rightButton.wasPressedThisFrame)
+            {
+                castingDirection.castDistance = 1f;
+            }
+            if (Mouse.current.rightButton.isPressed && castingDirection.castDistance < maxCastDistance)
+            {
+                castingDirection.castDistance += 3f * Time.deltaTime; //increases by 2 every second
+            }
+            bobber.SetActive(Mouse.current.rightButton.isPressed); //show the bobber while charging
+            bobberSprite.color = new Color(1, 1, 1, 0.5f); //gives the bobber transparent effect
+        }
+        
+        if (Mouse.current.rightButton.wasReleasedThisFrame)
         {
             bool fishing = !rod.activeSelf;
             if (fishing)
             {
-                audioSource.PlayOneShot(castSound);
                 timer = Random.Range(2f, 8f); //timer for fish to appear will be between 2-8 seconds
+                onWater = water.OverlapPoint(bobber.transform.position); //checks if the bobber is in water
+                if (!onWater) //if the bobber isnt in water reel back in
+                {
+                    fishing = false;
+                    audioSource.PlayOneShot(reelSound, 0.5f);
+                }
+                else
+                {
+                    audioSource.PlayOneShot(castSound);
+                }
             }
             else
             {
-                audioSource.PlayOneShot(reelSound);
+                audioSource.PlayOneShot(reelSound, 0.5f);
             }
             int randomPondFish = Random.Range(0, pondFish.Length); 
             hookedFishSprite.sprite = pondFish[randomPondFish]; //show the fish sprite based on the list of pondFishes and random #
+            bobberSprite.color = Color.white; //removes transparency for the bobber
             rod.SetActive(fishing); //appear when casting, disappear when reeling in
             bobber.SetActive(fishing); //appear when casting, disappear when reeling in
             hookedFish.SetActive(!fishing && timer <= 0); //only occurs when reeling in
             alertIndication.SetActive(false); //clears the indicator
         }
 
-        if(rod.activeSelf && timer > 0) //timer until the fish bites
+        if(rod.activeSelf && timer > 0 && onWater) //timer until the fish bites AND if the bobber is in water
         {
             timer -= Time.deltaTime;
             if(timer <= 0)

@@ -3068,6 +3068,162 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
+--- !u!1 &805324753
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 805324755}
+  - component: {fileID: 805324754}
+  m_Layer: 0
+  m_Name: WaterArea
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!60 &805324754
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805324753}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 10.490612, y: 12.24349}
+      - {x: 10.147893, y: 11.243199}
+      - {x: 5.5697365, y: 11.163581}
+      - {x: 5.219127, y: 10.149527}
+      - {x: 2.4895701, y: 10.162777}
+      - {x: 2.309526, y: 9.400782}
+      - {x: 1.5165071, y: 9.190635}
+      - {x: 1.3596473, y: 8.366882}
+      - {x: 0.5234513, y: 8.1107235}
+      - {x: 0.36482096, y: 5.342181}
+      - {x: -0.39883375, y: 4.9540596}
+      - {x: -0.75944185, y: 2.215107}
+      - {x: -1.6346009, y: 2.2620013}
+      - {x: -1.710751, y: -1.931983}
+      - {x: -0.52079034, y: -1.9506727}
+      - {x: -0.5795088, y: -4.890478}
+      - {x: -0.6232438, y: -5.8119698}
+      - {x: 0.18300581, y: -6.0068755}
+      - {x: 0.38589048, y: -7.2114177}
+      - {x: 0.6071758, y: -7.9236903}
+      - {x: 3.2824106, y: -7.9463415}
+      - {x: 3.3154335, y: -8.876372}
+      - {x: 5.8293276, y: -8.8181305}
+      - {x: 8.141449, y: -8.805059}
+      - {x: 8.176084, y: -7.9370613}
+      - {x: 9.241324, y: -7.9158397}
+      - {x: 10.92634, y: -7.827846}
+      - {x: 11.299007, y: -6.9005766}
+      - {x: 12.259919, y: -6.8895245}
+      - {x: 12.241365, y: -5.0220366}
+      - {x: 12.302531, y: -4.014409}
+      - {x: 12.265902, y: -2.8960238}
+      - {x: 16.124794, y: -2.7806149}
+      - {x: 16.313353, y: -6.1725335}
+      - {x: 16.589827, y: -6.762231}
+      - {x: 17.218143, y: -7.1652145}
+      - {x: 17.508932, y: -8.700123}
+      - {x: 17.929972, y: -8.930521}
+      - {x: 19.81763, y: -8.913106}
+      - {x: 20.317251, y: -9.146458}
+      - {x: 20.45855, y: -9.901562}
+      - {x: 21.697876, y: -9.9183}
+      - {x: 22.382042, y: -10.109764}
+      - {x: 22.52657, y: -10.747091}
+      - {x: 23.188608, y: -10.958137}
+      - {x: 24.787846, y: -10.892275}
+      - {x: 25.603527, y: -11.756939}
+      - {x: 27.040545, y: -11.848769}
+      - {x: 30.208168, y: -11.780089}
+      - {x: 30.418741, y: -11.014513}
+      - {x: 31.198458, y: -10.750964}
+      - {x: 31.293688, y: -10.183664}
+      - {x: 31.209494, y: -6.92441}
+      - {x: 31.394835, y: -6.0370483}
+      - {x: 32.183556, y: -5.86268}
+      - {x: 32.264595, y: -5.0544972}
+      - {x: 32.31292, y: -2.37042}
+      - {x: 32.09183, y: -1.9381044}
+      - {x: 31.319262, y: -1.7374634}
+      - {x: 31.133936, y: 3.4067721}
+      - {x: 31.18981, y: 4.473867}
+      - {x: 31.14802, y: 4.975984}
+      - {x: 30.305983, y: 5.4495993}
+      - {x: 29.994478, y: 6.157443}
+      - {x: 29.366293, y: 6.3833075}
+      - {x: 29.142488, y: 7.1371536}
+      - {x: 28.42246, y: 7.3709803}
+      - {x: 28.133795, y: 8.015041}
+      - {x: 27.270473, y: 8.416098}
+      - {x: 27.11092, y: 9.074515}
+      - {x: 25.78726, y: 9.260764}
+      - {x: 25.517673, y: 9.338134}
+      - {x: 25.01939, y: 10.183867}
+      - {x: 22.443644, y: 10.289434}
+      - {x: 22.139647, y: 11.128543}
+      - {x: 18.493492, y: 11.243921}
+      - {x: 18.13051, y: 12.019428}
+  m_UseDelaunayMesh: 1
+--- !u!4 &805324755
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 805324753}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.17, y: 2.33, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &908354393
 GameObject:
   m_ObjectHideFlags: 0
@@ -7885,6 +8041,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1564817464}
     - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: water
+      value: 
+      objectReference: {fileID: 805324754}
+    - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: reelSound
       value: 
       objectReference: {fileID: 8300000, guid: b1c8cb3296e90db4ebcbc3957456bbc0, type: 3}
@@ -7893,9 +8053,17 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1851807073}
     - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: bobberSprite
+      value: 
+      objectReference: {fileID: 1883223303}
+    - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: alertIndication
       value: 
       objectReference: {fileID: 1553716278}
+    - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: castingDirection
+      value: 
+      objectReference: {fileID: 1564817465}
     - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: hookedFishSprite
       value: 
@@ -7936,6 +8104,14 @@ PrefabInstance:
       propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 9149275635285703762, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: m_Volume
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 9149275635285703762, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -7972,6 +8148,17 @@ Animator:
   m_CorrespondingSourceObject: {fileID: 4303070311850355403, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
   m_PrefabInstance: {fileID: 1564817459}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1564817465 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7015078753627542795, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+  m_PrefabInstance: {fileID: 1564817459}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1564817460}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d11379eeb7cfa8944a87e815deb69402, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CastingDirection
 --- !u!4 &1576166374 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1672051333016432887, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
@@ -25629,6 +25816,11 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!212 &1883223303 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8411724726588994067, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+  m_PrefabInstance: {fileID: 1564817459}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2051414756
 GameObject:
   m_ObjectHideFlags: 0
@@ -25796,3 +25988,4 @@ SceneRoots:
   - {fileID: 1456717817}
   - {fileID: 1610993127}
   - {fileID: 1780210964}
+  - {fileID: 805324755}

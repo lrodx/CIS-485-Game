@@ -8261,6 +8261,23 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1672051333016432887, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
   m_PrefabInstance: {fileID: 1564817459}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1598042196 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6658514235743847359, guid: bae306613d449c149869a449f7ab434f, type: 3}
+  m_PrefabInstance: {fileID: 6755464566685595727}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1598042197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598042196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29d60bfecd9de5244be184afb1322fd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inventory_Controller
 --- !u!1 &1610993124
 GameObject:
   m_ObjectHideFlags: 0
@@ -26148,12 +26165,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6658514235743847359, guid: bae306613d449c149869a449f7ab434f, type: 3}
       propertyPath: m_Name
-      value: Pause_Manager
+      value: Menu_Manager
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6658514235743847359, guid: bae306613d449c149869a449f7ab434f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1598042197}
   m_SourcePrefab: {fileID: 100100000, guid: bae306613d449c149869a449f7ab434f, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

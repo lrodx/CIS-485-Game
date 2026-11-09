@@ -10,8 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1558580048621398192}
   - component: {fileID: 740941416424671623}
+  - component: {fileID: -2671372202242229914}
   m_Layer: 0
-  m_Name: Pause_Manager
+  m_Name: Menu_Manager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -44,3 +45,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 90beac353a8e3f14da01b4d9cbe6f543, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PondPauseController
+--- !u!114 &-2671372202242229914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6658514235743847359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29d60bfecd9de5244be184afb1322fd0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Inventory_Controller

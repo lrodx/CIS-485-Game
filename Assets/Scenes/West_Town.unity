@@ -60032,6 +60032,22 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: pondFish.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: 'pondFish.Array.data[0]'
+      value: 
+      objectReference: {fileID: -5245441276084060833, guid: e202d515a3773ae4fb5f46e0004f7f51, type: 3}
+    - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
+      propertyPath: 'pondFish.Array.data[1]'
+      value: 
+      objectReference: {fileID: 3170015599698449940, guid: e202d515a3773ae4fb5f46e0004f7f51, type: 3}
     - target: {fileID: 8649505087783688232, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: m_Name
       value: Player

@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.InputSystem; // Required namespace for Unity 6 Input APIs
 
 public class PlayerMovement2D : MonoBehaviour
@@ -35,7 +36,6 @@ public class PlayerMovement2D : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(0, 0);
             AnimController();
-            Debug.Log("Clicked");
         }
         else
         {
@@ -46,19 +46,6 @@ public class PlayerMovement2D : MonoBehaviour
         if (sprinting)
         {
             moveSpeed = 10f;
-            int test1 = UnityEngine.Random.Range(0, 2);
-            if (test1 == 0)
-            {
-                Debug.Log(Fishing_Pools.GetRandomFish("s"));
-                Debug.Log("saltwater");
-            } else if (test1 == 1)
-            {
-                Debug.Log(Fishing_Pools.GetRandomFish("f"));
-                Debug.Log("freshwater");
-            } else
-            {
-                Debug.Log("nothing");
-            }
         }
         else
         {

@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using System.Collections.Generic;
 
 public class FishingControls : MonoBehaviour
 {
@@ -17,16 +19,27 @@ public class FishingControls : MonoBehaviour
     public float timer; //timer before the indicator appears
     public float reactionTimer; //timer for the reaction time
     public GameObject hookedFish;
-    public Sprite[] pondFish;
     public SpriteRenderer hookedFishSprite; //shows the hooked fish
     public Collider2D water; //collider for water tiles
     bool onWater; //this is true when the player casts the bobber into the water
     public CastingDirection castingDirection; //references CastingDirection script allowing us to change the distance
     public float maxCastDistance = 10f; //how far the bobber is allowed to go
     public SpriteRenderer bobberSprite; //created to help make the bobber look transparent when charging
+
     public GameObject minigame;
     public FishingMinigame minigameScript; //to read whether the minigame was won or lost
     bool waitForRelease; //true right after the minigame, until right-click is let go
+    Dictionary<string, Sprite> spriteLookup;
+
+    void Start()
+    {
+        Sprite[] sprites = Resources.LoadAll<Sprite>("fishing icons 16x16");
+        spriteLookup = new Dictionary<string, Sprite>();
+        foreach (Sprite s in sprites)
+        {
+            spriteLookup[s.name] = s;
+        }
+    }
 
     void Update()
     {
@@ -92,8 +105,18 @@ public class FishingControls : MonoBehaviour
             {
                 audioSource.PlayOneShot(reelSound, 0.5f);
             }
-            int randomPondFish = Random.Range(0, pondFish.Length); 
-            hookedFishSprite.sprite = pondFish[randomPondFish]; //show the fish sprite based on the list of pondFishes and random #
+            // int randomPondFish = Random.Range(0, pondFish.Length); 
+            // hookedFishSprite.sprite = pondFish[randomPondFish]; //show the fish sprite based on the list of pondFishes and random #
+            string sceneName = SceneManager.GetActiveScene().name;
+            string spriteName = Fishing_Pools.GetRandomFish(sceneName);
+            if (spriteLookup.TryGetValue(spriteName, out Sprite fishSprite))
+            {
+                hookedFishSprite.sprite = fishSprite;
+            } else
+            {
+                Debug.LogWarning($"No sprite found for name: {spriteName}");
+                Debug.LogWarning($"Current scene: {sceneName}, Sprite name: {spriteName}");
+            }
             bobberSprite.color = Color.white; //removes transparency for the bobber
             rod.SetActive(fishing); //appear when casting, disappear when reeling in
             bobber.SetActive(fishing); //appear when casting, disappear when reeling in

@@ -15,9 +15,34 @@ using System.Collections.Generic;
 public class Fishing_Pools : MonoBehaviour
 {
 
-    public static readonly IReadOnlyList<int> Freshwater = new List<int>
+    public static readonly IReadOnlyList<int> Pond_Day = new List<int>
     {
-        0, 1, 3, 4, 10, 11, 12, 13, 16, 17, 18, 25, 26, 32, 33, 41
+        0, 1, 3, 10, 11, 12, 13, 16, 18, 25, 26, 33
+    };
+
+    public static readonly IReadOnlyList<int> Pond_Night = new List<int>
+    {
+        3, 4, 10, 26, 32, 33
+    };
+
+    public static readonly IReadOnlyList<int> River_Day = new List<int>
+    {
+        3, 10, 11, 12, 16, 26
+    };
+
+    public static readonly IReadOnlyList<int> River_Night = new List<int>
+    {
+        3, 4, 10, 16, 17, 26, 41
+    };
+
+    public static readonly IReadOnlyList<int> Beach_Day = new List<int>
+    {
+        2, 5, 7, 8, 9, 14, 15, 16, 19, 20, 21, 22, 23, 27, 30, 31, 35, 36, 37, 38, 39, 46
+    };
+
+    public static readonly IReadOnlyList<int> Beach_Night = new List<int>
+    {
+        5, 6, 16, 19, 21, 24, 28, 29, 31, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47
     };
 
     public static readonly IReadOnlyList<int> Saltwater = new List<int>
@@ -26,24 +51,61 @@ public class Fishing_Pools : MonoBehaviour
         29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47
     };
 
-     public static string SpriteName(int id) => $"Fishing icons 16x16_{id}";
+     public static string SpriteName(int id) => $"fishing icons 16x16_{id}";
 
-     public static string GetRandomFish(string type)
+     public static string GetRandomFish(string scene)
     {
-        if (type == "s")
+        if (scene == "Pond")
         {
-            int id = Fishing_Pools.Saltwater[Random.Range(0, Fishing_Pools.Saltwater.Count)];
-            string spriteName = Fishing_Pools.SpriteName(id);
-            return spriteName;
-        } else if (type == "f")
+            if (Scene_Change_Data.is_night == false)
+            {
+                int id = Fishing_Pools.Pond_Day[Random.Range(0, Fishing_Pools.Pond_Day.Count)];
+                string spriteName = Fishing_Pools.SpriteName(id);
+                return spriteName;
+            } else if (Scene_Change_Data.is_night == true)
+            {
+                int id = Fishing_Pools.Pond_Night[Random.Range(0, Fishing_Pools.Pond_Night.Count)];
+                string spriteName = Fishing_Pools.SpriteName(id);
+                return spriteName;
+            } else
+            {
+                return "Broken pond";
+            }
+        } else if (scene == "West_Town")
         {
-            int id = Fishing_Pools.Freshwater[Random.Range(0, Fishing_Pools.Freshwater.Count)];
-            string spriteName = Fishing_Pools.SpriteName(id);
-            return spriteName;
+            if (Scene_Change_Data.is_night == false)
+            {
+                int id = Fishing_Pools.River_Day[Random.Range(0, Fishing_Pools.River_Day.Count)];
+                string spriteName = Fishing_Pools.SpriteName(id);
+                return spriteName;
+            } else if (Scene_Change_Data.is_night == true)
+            {
+                int id = Fishing_Pools.River_Night[Random.Range(0, Fishing_Pools.River_Night.Count)];
+                string spriteName = Fishing_Pools.SpriteName(id);
+                return spriteName;
+            } else
+            {
+                return "Broken river";
+            }
+        } else if (scene == "Beach")
+        {
+            if (Scene_Change_Data.is_night == false)
+            {
+                int id = Fishing_Pools.Beach_Day[Random.Range(0, Fishing_Pools.Beach_Day.Count)];
+                string spriteName = Fishing_Pools.SpriteName(id);
+                return spriteName;
+            } else if (Scene_Change_Data.is_night == true)
+            {
+                int id = Fishing_Pools.Beach_Night[Random.Range(0, Fishing_Pools.Beach_Night.Count)];
+                string spriteName = Fishing_Pools.SpriteName(id);
+                return spriteName;
+            } else
+            {
+                return "Broken beach";
+            }
         } else
         {
-            return "No valid type";
+            return "Broken scene";
         }
     }
-
 }

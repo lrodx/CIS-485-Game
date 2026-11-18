@@ -51,7 +51,7 @@ public class Fishing_Pools : MonoBehaviour
         29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47
     };
 
-     public static string SpriteName(int id) => $"Fishing icons 16x16_{id}";
+     public static string SpriteName(int id) => $"fishing icons 16x16_{id}";
 
      public static string GetRandomFish(string scene)
     {

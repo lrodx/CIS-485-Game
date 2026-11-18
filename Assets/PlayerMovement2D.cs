@@ -36,8 +36,6 @@ public class PlayerMovement2D : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(0, 0);
             AnimController();
-            string sceneName = SceneManager.GetActiveScene().name;
-            Debug.Log(Fishing_Pools.GetRandomFish(sceneName));
         }
         else
         {

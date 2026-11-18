@@ -90,7 +90,8 @@ public class FishingControls : MonoBehaviour
             if (fishing)
             {
                 timer = Random.Range(2f, 8f); //timer for fish to appear will be between 2-8 seconds
-                onWater = water.OverlapPoint(bobber.transform.position); //checks if the bobber is in water
+                //onWater = water.OverlapPoint(bobber.transform.position); //checks if the bobber is in water
+                onWater = water != null && water.OverlapPoint(bobber.transform.position); //no water in this scene = can't fish
                 if (!onWater) //if the bobber isnt in water reel back in
                 {
                     fishing = false;

@@ -5,7 +5,7 @@ public class CastingDirection : MonoBehaviour
     public Animator Player_Animator;
     public Transform bobber;
     public Transform rod;
-    public float castDistance = 2f;
+    public float castDistance = 2f; //variable is needed as the charge up value changes over time
     void Update()
     {
         float direction = Player_Animator.GetFloat("Last_Dir"); //1 = Down, 2 = Up, 3 = Left, and 4 = Right

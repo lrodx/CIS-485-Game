@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using System.Collections;
 using UnityEngine.SceneManagement;
 using System.Collections.Generic;
 
@@ -32,6 +33,16 @@ public class FishingControls : MonoBehaviour
     Dictionary<string, Sprite> spriteLookup;
     int currentFishId = -1;
 
+    public float fishDisplayTime = 3f; // seconds the caught fish stays on screen
+    Coroutine hideFishRoutine;
+
+    IEnumerator HideFishAfterDelay()
+    {
+        yield return new WaitForSeconds(fishDisplayTime);
+        hookedFish.SetActive(false);
+        hideFishRoutine = null;
+    }
+
     void Start()
     {
         Sprite[] sprites = Resources.LoadAll<Sprite>("fishing icons 16x16");
@@ -54,8 +65,17 @@ public class FishingControls : MonoBehaviour
             rod.SetActive(false);
             bobber.SetActive(false);
             hookedFish.SetActive(minigameScript.won); //fish only shows if they won
+            if (minigameScript.won)
+            {
+                if (hideFishRoutine != null) StopCoroutine(hideFishRoutine);
+                hideFishRoutine = StartCoroutine(HideFishAfterDelay());
+            }
             audioSource.PlayOneShot(reelSound, 0.4f);
             waitForRelease = true;
+            if (minigameScript.won == true)
+            {
+                Player_Inventory.Items.Add(currentFishId);
+            }
         }
         return;
     }
@@ -126,15 +146,6 @@ public class FishingControls : MonoBehaviour
             bobberSprite.color = Color.white; //removes transparency for the bobber
             rod.SetActive(fishing); //appear when casting, disappear when reeling in
             bobber.SetActive(fishing); //appear when casting, disappear when reeling in
-            bool caught = true;
-            hookedFish.SetActive(caught);
-            if (caught && currentFishId >= 0)
-            {
-                Player_Inventory.Items.Add(currentFishId);
-            } else
-            {
-                Debug.Log($"No fish added to inventory. caught status: {caught}, currentFishID: {currentFishId}");
-            }
             alertIndication.SetActive(false); //clears the indicator
         }
 

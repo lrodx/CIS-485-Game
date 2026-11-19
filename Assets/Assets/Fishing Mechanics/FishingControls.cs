@@ -1,5 +1,8 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
+using System.Collections.Generic;
 
 public class FishingControls : MonoBehaviour
 {
@@ -16,25 +19,60 @@ public class FishingControls : MonoBehaviour
     public float timer; //timer before the indicator appears
     public float reactionTimer; //timer for the reaction time
     public GameObject hookedFish;
-    public Sprite[] pondFish;
     public SpriteRenderer hookedFishSprite; //shows the hooked fish
     public Collider2D water; //collider for water tiles
-    bool onWater;
-    public CastingDirection castingDirection; //how far the bobber is allowed to go
-    public float maxCastDistance = 10f;
+    bool onWater; //this is true when the player casts the bobber into the water
+    public CastingDirection castingDirection; //references CastingDirection script allowing us to change the distance
+    public float maxCastDistance = 10f; //how far the bobber is allowed to go
     public SpriteRenderer bobberSprite; //created to help make the bobber look transparent when charging
+
+    public GameObject minigame;
+    public FishingMinigame minigameScript; //to read whether the minigame was won or lost
+    bool waitForRelease; //true right after the minigame, until right-click is let go
+    Dictionary<string, Sprite> spriteLookup;
+
+    void Start()
+    {
+        Sprite[] sprites = Resources.LoadAll<Sprite>("fishing icons 16x16");
+        spriteLookup = new Dictionary<string, Sprite>();
+        foreach (Sprite s in sprites)
+        {
+            spriteLookup[s.name] = s;
+        }
+    }
 
     void Update()
     {
-        if (!rod.activeSelf)
+        if (Mouse.current.rightButton.wasPressedThisFrame) Debug.Log("slot holds: " + minigame.name + " | open: " + minigame.activeSelf + " | script is on: " + gameObject.name, minigame);
+
+    if (minigame.activeSelf)
+    {
+        if (minigameScript.won || minigameScript.lost)
+        {
+            minigame.SetActive(false);
+            rod.SetActive(false);
+            bobber.SetActive(false);
+            hookedFish.SetActive(minigameScript.won); //fish only shows if they won
+            audioSource.PlayOneShot(reelSound, 0.4f);
+            waitForRelease = true;
+        }
+        return;
+    }
+        if (waitForRelease) //ignore the mouse until right-click is let go, so the minigame doesn't start a new cast
+        {
+            if (!Mouse.current.rightButton.isPressed) waitForRelease = false;
+            return;
+        }
+        
+        if (!rod.activeSelf) //can only charge when the rod is put away
         {
             if(Mouse.current.rightButton.wasPressedThisFrame)
             {
-                castingDirection.castDistance = 1f;
+                castingDirection.castDistance = 1f; //starts with one unit to charge
             }
-            if (Mouse.current.rightButton.isPressed && castingDirection.castDistance < maxCastDistance)
+            if (Mouse.current.rightButton.isPressed && castingDirection.castDistance < maxCastDistance) //when right click is still held and the cast hasnt reached max distance
             {
-                castingDirection.castDistance += 3f * Time.deltaTime; //increases by 2 every second
+                castingDirection.castDistance += 3f * Time.deltaTime; //increases castingDirection length by 3 every second
             }
             bobber.SetActive(Mouse.current.rightButton.isPressed); //show the bobber while charging
             bobberSprite.color = new Color(1, 1, 1, 0.5f); //gives the bobber transparent effect
@@ -42,11 +80,18 @@ public class FishingControls : MonoBehaviour
         
         if (Mouse.current.rightButton.wasReleasedThisFrame)
         {
+            if(rod.activeSelf && timer <= 0 && onWater)
+            {
+                alertIndication.SetActive(false);
+                minigame.SetActive(true);
+                return;
+            }
             bool fishing = !rod.activeSelf;
             if (fishing)
             {
                 timer = Random.Range(2f, 8f); //timer for fish to appear will be between 2-8 seconds
-                onWater = water.OverlapPoint(bobber.transform.position); //checks if the bobber is in water
+                //onWater = water.OverlapPoint(bobber.transform.position); //checks if the bobber is in water
+                onWater = water != null && water.OverlapPoint(bobber.transform.position); //no water in this scene = can't fish
                 if (!onWater) //if the bobber isnt in water reel back in
                 {
                     fishing = false;
@@ -61,8 +106,18 @@ public class FishingControls : MonoBehaviour
             {
                 audioSource.PlayOneShot(reelSound, 0.5f);
             }
-            int randomPondFish = Random.Range(0, pondFish.Length); 
-            hookedFishSprite.sprite = pondFish[randomPondFish]; //show the fish sprite based on the list of pondFishes and random #
+            // int randomPondFish = Random.Range(0, pondFish.Length); 
+            // hookedFishSprite.sprite = pondFish[randomPondFish]; //show the fish sprite based on the list of pondFishes and random #
+            string sceneName = SceneManager.GetActiveScene().name;
+            string spriteName = Fishing_Pools.GetRandomFish(sceneName);
+            if (spriteLookup.TryGetValue(spriteName, out Sprite fishSprite))
+            {
+                hookedFishSprite.sprite = fishSprite;
+            } else
+            {
+                Debug.LogWarning($"No sprite found for name: {spriteName}");
+                Debug.LogWarning($"Current scene: {sceneName}, Sprite name: {spriteName}");
+            }
             bobberSprite.color = Color.white; //removes transparency for the bobber
             rod.SetActive(fishing); //appear when casting, disappear when reeling in
             bobber.SetActive(fishing); //appear when casting, disappear when reeling in
@@ -70,7 +125,7 @@ public class FishingControls : MonoBehaviour
             alertIndication.SetActive(false); //clears the indicator
         }
 
-        if(rod.activeSelf && timer > 0 && onWater) //timer until the fish bites AND if the bobber is in water
+        if(rod.activeSelf && timer > 0 && onWater) //timer until the fish bites AND if the bobber is in water (FISH SPAWN TIMER)
         {
             timer -= Time.deltaTime;
             if(timer <= 0)
@@ -80,7 +135,7 @@ public class FishingControls : MonoBehaviour
             }
         }
 
-         if(rod.activeSelf && timer <= 0 && reactionTimer > 0) //timer the player has to reel in the fish
+         if(rod.activeSelf && timer <= 0 && reactionTimer > 0) //timer the player has to reel in the fish (REEL IN TIMER)
         {
             reactionTimer -= Time.deltaTime;
             if(reactionTimer <= 0)

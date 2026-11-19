@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.InputSystem; // Required namespace for Unity 6 Input APIs
 
 public class PlayerMovement2D : MonoBehaviour
@@ -35,7 +36,6 @@ public class PlayerMovement2D : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(0, 0);
             AnimController();
-            Debug.Log("Clicked");
         }
         else
         {

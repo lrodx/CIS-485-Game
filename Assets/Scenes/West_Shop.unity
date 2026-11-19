@@ -22331,7 +22331,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6658514235743847359, guid: bae306613d449c149869a449f7ab434f, type: 3}
       propertyPath: m_Name
-      value: Pause_Manager
+      value: Menu_Manager
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

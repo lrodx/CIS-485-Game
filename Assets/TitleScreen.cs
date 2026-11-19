@@ -3,9 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class TitleScreen : MonoBehaviour
 {
-    public string sceneToLoad;
-
-    public void OnPlay() => SceneManager.LoadScene(sceneToLoad);
+    public void OnPlay() {
+        if (Player_Stats.scene != null)
+        {
+            SceneManager.LoadScene(Player_Stats.scene);
+        }
+        else
+        {
+            SceneManager.LoadScene("Pond");
+        }
+    }
 
     //public void OnSettings()
     //{

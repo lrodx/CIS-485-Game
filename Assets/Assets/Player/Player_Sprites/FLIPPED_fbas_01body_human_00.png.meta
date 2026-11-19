@@ -1,0 +1,5111 @@
+fileFormatVersion: 2
+guid: feee4859c1f68a445b89d1aab54d1e7f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4668598529402959191
+    second: FLIPPED_fbas_01body_human_00_0
+  - first:
+      213: 8186059883511561125
+    second: FLIPPED_fbas_01body_human_00_1
+  - first:
+      213: 3504448216849405512
+    second: FLIPPED_fbas_01body_human_00_2
+  - first:
+      213: 7107985619905836157
+    second: FLIPPED_fbas_01body_human_00_3
+  - first:
+      213: -817272522672617358
+    second: FLIPPED_fbas_01body_human_00_4
+  - first:
+      213: -5671778087464557805
+    second: FLIPPED_fbas_01body_human_00_5
+  - first:
+      213: -4936407641113266466
+    second: FLIPPED_fbas_01body_human_00_6
+  - first:
+      213: -3531783107021807790
+    second: FLIPPED_fbas_01body_human_00_7
+  - first:
+      213: 4293876534608932192
+    second: FLIPPED_fbas_01body_human_00_8
+  - first:
+      213: 3328684401407507168
+    second: FLIPPED_fbas_01body_human_00_9
+  - first:
+      213: -400336982265620204
+    second: FLIPPED_fbas_01body_human_00_10
+  - first:
+      213: 547129839644216437
+    second: FLIPPED_fbas_01body_human_00_11
+  - first:
+      213: 8214520302575789174
+    second: FLIPPED_fbas_01body_human_00_12
+  - first:
+      213: -4208330178603530208
+    second: FLIPPED_fbas_01body_human_00_13
+  - first:
+      213: 8910585653499531813
+    second: FLIPPED_fbas_01body_human_00_14
+  - first:
+      213: -1671719791383876758
+    second: FLIPPED_fbas_01body_human_00_15
+  - first:
+      213: -343707027724346366
+    second: FLIPPED_fbas_01body_human_00_16
+  - first:
+      213: 3386595489274639067
+    second: FLIPPED_fbas_01body_human_00_17
+  - first:
+      213: 4611368980072175612
+    second: FLIPPED_fbas_01body_human_00_18
+  - first:
+      213: 6075500240303190972
+    second: FLIPPED_fbas_01body_human_00_19
+  - first:
+      213: 8581034837561444693
+    second: FLIPPED_fbas_01body_human_00_20
+  - first:
+      213: -5402103853835699182
+    second: FLIPPED_fbas_01body_human_00_21
+  - first:
+      213: -4733997984925582578
+    second: FLIPPED_fbas_01body_human_00_22
+  - first:
+      213: -1773003840301094658
+    second: FLIPPED_fbas_01body_human_00_23
+  - first:
+      213: -4957506789634390733
+    second: FLIPPED_fbas_01body_human_00_24
+  - first:
+      213: -9131232648831683594
+    second: FLIPPED_fbas_01body_human_00_25
+  - first:
+      213: 6336728359595682058
+    second: FLIPPED_fbas_01body_human_00_26
+  - first:
+      213: -3650013236522770519
+    second: FLIPPED_fbas_01body_human_00_27
+  - first:
+      213: 3182570065514178283
+    second: FLIPPED_fbas_01body_human_00_28
+  - first:
+      213: -2484406370887972844
+    second: FLIPPED_fbas_01body_human_00_29
+  - first:
+      213: -6134695108354986299
+    second: FLIPPED_fbas_01body_human_00_30
+  - first:
+      213: -9211433482447017495
+    second: FLIPPED_fbas_01body_human_00_31
+  - first:
+      213: 7052905454091908153
+    second: FLIPPED_fbas_01body_human_00_32
+  - first:
+      213: -1641339318428881784
+    second: FLIPPED_fbas_01body_human_00_33
+  - first:
+      213: -4693324234007454101
+    second: FLIPPED_fbas_01body_human_00_34
+  - first:
+      213: -5836737003143721242
+    second: FLIPPED_fbas_01body_human_00_35
+  - first:
+      213: -3643149268226491977
+    second: FLIPPED_fbas_01body_human_00_36
+  - first:
+      213: 5020881679337470749
+    second: FLIPPED_fbas_01body_human_00_37
+  - first:
+      213: -5548798320163920363
+    second: FLIPPED_fbas_01body_human_00_38
+  - first:
+      213: -4663789468307973775
+    second: FLIPPED_fbas_01body_human_00_39
+  - first:
+      213: 639122702743707579
+    second: FLIPPED_fbas_01body_human_00_40
+  - first:
+      213: 3692104453528867607
+    second: FLIPPED_fbas_01body_human_00_41
+  - first:
+      213: -4126537677440435986
+    second: FLIPPED_fbas_01body_human_00_42
+  - first:
+      213: -428633411854834588
+    second: FLIPPED_fbas_01body_human_00_43
+  - first:
+      213: -4111326525475900331
+    second: FLIPPED_fbas_01body_human_00_44
+  - first:
+      213: -8198406737450736304
+    second: FLIPPED_fbas_01body_human_00_45
+  - first:
+      213: -6025535448744457815
+    second: FLIPPED_fbas_01body_human_00_46
+  - first:
+      213: 4940982102343337223
+    second: FLIPPED_fbas_01body_human_00_47
+  - first:
+      213: 6156361769444828765
+    second: FLIPPED_fbas_01body_human_00_48
+  - first:
+      213: 4254392346354978869
+    second: FLIPPED_fbas_01body_human_00_49
+  - first:
+      213: -3299795664046193183
+    second: FLIPPED_fbas_01body_human_00_50
+  - first:
+      213: -4981626986909467736
+    second: FLIPPED_fbas_01body_human_00_51
+  - first:
+      213: 8677497709513963020
+    second: FLIPPED_fbas_01body_human_00_52
+  - first:
+      213: -9189194453642714178
+    second: FLIPPED_fbas_01body_human_00_53
+  - first:
+      213: 3265917837493817246
+    second: FLIPPED_fbas_01body_human_00_54
+  - first:
+      213: 2083213602785107664
+    second: FLIPPED_fbas_01body_human_00_55
+  - first:
+      213: -2814967946140550596
+    second: FLIPPED_fbas_01body_human_00_56
+  - first:
+      213: 5221187257514326558
+    second: FLIPPED_fbas_01body_human_00_57
+  - first:
+      213: -1671608114698694286
+    second: FLIPPED_fbas_01body_human_00_58
+  - first:
+      213: -989987468155412594
+    second: FLIPPED_fbas_01body_human_00_59
+  - first:
+      213: -7859797345326832539
+    second: FLIPPED_fbas_01body_human_00_60
+  - first:
+      213: 5766864543393266782
+    second: FLIPPED_fbas_01body_human_00_61
+  - first:
+      213: 7550981535278849236
+    second: FLIPPED_fbas_01body_human_00_62
+  - first:
+      213: 7129930951415088305
+    second: FLIPPED_fbas_01body_human_00_63
+  - first:
+      213: 3610231266264902080
+    second: FLIPPED_fbas_01body_human_00_64
+  - first:
+      213: -8868403039923872067
+    second: FLIPPED_fbas_01body_human_00_65
+  - first:
+      213: 4858003931880478662
+    second: FLIPPED_fbas_01body_human_00_66
+  - first:
+      213: -5625828164306762244
+    second: FLIPPED_fbas_01body_human_00_67
+  - first:
+      213: -3989912117878625649
+    second: FLIPPED_fbas_01body_human_00_68
+  - first:
+      213: -4684577836468276003
+    second: FLIPPED_fbas_01body_human_00_69
+  - first:
+      213: -3781282648612845318
+    second: FLIPPED_fbas_01body_human_00_70
+  - first:
+      213: 1102927974948735166
+    second: FLIPPED_fbas_01body_human_00_71
+  - first:
+      213: -6991778428460849337
+    second: FLIPPED_fbas_01body_human_00_72
+  - first:
+      213: 8283859645327989592
+    second: FLIPPED_fbas_01body_human_00_73
+  - first:
+      213: 1381737880958161730
+    second: FLIPPED_fbas_01body_human_00_74
+  - first:
+      213: -5571741452872195655
+    second: FLIPPED_fbas_01body_human_00_75
+  - first:
+      213: 2427701128733997192
+    second: FLIPPED_fbas_01body_human_00_76
+  - first:
+      213: 9222418719338134221
+    second: FLIPPED_fbas_01body_human_00_77
+  - first:
+      213: 1759569312996431553
+    second: FLIPPED_fbas_01body_human_00_78
+  - first:
+      213: -940520574475839608
+    second: FLIPPED_fbas_01body_human_00_79
+  - first:
+      213: 846174405661009804
+    second: FLIPPED_fbas_01body_human_00_80
+  - first:
+      213: -9096351974389097741
+    second: FLIPPED_fbas_01body_human_00_81
+  - first:
+      213: 4819009711493631139
+    second: FLIPPED_fbas_01body_human_00_82
+  - first:
+      213: -6057260829256612157
+    second: FLIPPED_fbas_01body_human_00_83
+  - first:
+      213: -622747122702944037
+    second: FLIPPED_fbas_01body_human_00_84
+  - first:
+      213: 7928591340650032890
+    second: FLIPPED_fbas_01body_human_00_85
+  - first:
+      213: 9175214384642483689
+    second: FLIPPED_fbas_01body_human_00_86
+  - first:
+      213: -5381539662128193865
+    second: FLIPPED_fbas_01body_human_00_87
+  - first:
+      213: -4072005354897980118
+    second: FLIPPED_fbas_01body_human_00_88
+  - first:
+      213: -8983575235940859130
+    second: FLIPPED_fbas_01body_human_00_89
+  - first:
+      213: -913566656752593226
+    second: FLIPPED_fbas_01body_human_00_90
+  - first:
+      213: -5105314241935942994
+    second: FLIPPED_fbas_01body_human_00_91
+  - first:
+      213: -2704500731225343725
+    second: FLIPPED_fbas_01body_human_00_92
+  - first:
+      213: 5601935011178920476
+    second: FLIPPED_fbas_01body_human_00_93
+  - first:
+      213: 2854782941167413154
+    second: FLIPPED_fbas_01body_human_00_94
+  - first:
+      213: 63725025502228863
+    second: FLIPPED_fbas_01body_human_00_95
+  - first:
+      213: -4248155459523963585
+    second: FLIPPED_fbas_01body_human_00_96
+  - first:
+      213: -9162610543125783530
+    second: FLIPPED_fbas_01body_human_00_97
+  - first:
+      213: 4403332718341249837
+    second: FLIPPED_fbas_01body_human_00_98
+  - first:
+      213: 2201465278513535095
+    second: FLIPPED_fbas_01body_human_00_99
+  - first:
+      213: -1744543996302309909
+    second: FLIPPED_fbas_01body_human_00_100
+  - first:
+      213: -679189534232158692
+    second: FLIPPED_fbas_01body_human_00_101
+  - first:
+      213: 7940908269162155392
+    second: FLIPPED_fbas_01body_human_00_102
+  - first:
+      213: -2095404102126032285
+    second: FLIPPED_fbas_01body_human_00_103
+  - first:
+      213: -4565446642763864545
+    second: FLIPPED_fbas_01body_human_00_104
+  - first:
+      213: 2123658280844161454
+    second: FLIPPED_fbas_01body_human_00_105
+  - first:
+      213: 7118935246130344600
+    second: FLIPPED_fbas_01body_human_00_106
+  - first:
+      213: -4521767385616324556
+    second: FLIPPED_fbas_01body_human_00_107
+  - first:
+      213: 7522342817109213485
+    second: FLIPPED_fbas_01body_human_00_108
+  - first:
+      213: -4529027949073064910
+    second: FLIPPED_fbas_01body_human_00_109
+  - first:
+      213: -3310777403408840665
+    second: FLIPPED_fbas_01body_human_00_110
+  - first:
+      213: -3274256430517857357
+    second: FLIPPED_fbas_01body_human_00_111
+  - first:
+      213: -6702148993996929441
+    second: FLIPPED_fbas_01body_human_00_112
+  - first:
+      213: 1360807563783982875
+    second: FLIPPED_fbas_01body_human_00_113
+  - first:
+      213: 7657213990257761880
+    second: FLIPPED_fbas_01body_human_00_114
+  - first:
+      213: -2112284000172759500
+    second: FLIPPED_fbas_01body_human_00_115
+  - first:
+      213: 3010299722933940918
+    second: FLIPPED_fbas_01body_human_00_116
+  - first:
+      213: -1942039507766538585
+    second: FLIPPED_fbas_01body_human_00_117
+  - first:
+      213: -3251830583551097459
+    second: FLIPPED_fbas_01body_human_00_118
+  - first:
+      213: 3742932161441965590
+    second: FLIPPED_fbas_01body_human_00_119
+  - first:
+      213: 4540430848117383298
+    second: FLIPPED_fbas_01body_human_00_120
+  - first:
+      213: 8641588663668782689
+    second: FLIPPED_fbas_01body_human_00_121
+  - first:
+      213: -4750206906808187137
+    second: FLIPPED_fbas_01body_human_00_122
+  - first:
+      213: -2274237660018255368
+    second: FLIPPED_fbas_01body_human_00_123
+  - first:
+      213: 761741966556295114
+    second: FLIPPED_fbas_01body_human_00_124
+  - first:
+      213: 6218964454417019717
+    second: FLIPPED_fbas_01body_human_00_125
+  - first:
+      213: -4351415356502024698
+    second: FLIPPED_fbas_01body_human_00_126
+  - first:
+      213: 1988226792423644764
+    second: FLIPPED_fbas_01body_human_00_127
+  - first:
+      213: -1261644934719091025
+    second: FLIPPED_fbas_01body_human_00_128
+  - first:
+      213: 8815102331058093434
+    second: FLIPPED_fbas_01body_human_00_129
+  - first:
+      213: -2517996554723423282
+    second: FLIPPED_fbas_01body_human_00_130
+  - first:
+      213: 4601202263140801752
+    second: FLIPPED_fbas_01body_human_00_131
+  - first:
+      213: 1449113599597662535
+    second: FLIPPED_fbas_01body_human_00_132
+  - first:
+      213: 4628245737164777509
+    second: FLIPPED_fbas_01body_human_00_133
+  - first:
+      213: -696605868358335894
+    second: FLIPPED_fbas_01body_human_00_134
+  - first:
+      213: -4480284830416291401
+    second: FLIPPED_fbas_01body_human_00_135
+  - first:
+      213: -8883543492678932352
+    second: FLIPPED_fbas_01body_human_00_136
+  - first:
+      213: 603839679390070989
+    second: FLIPPED_fbas_01body_human_00_137
+  - first:
+      213: -7878088348992770170
+    second: FLIPPED_fbas_01body_human_00_138
+  - first:
+      213: -2420845783488556483
+    second: FLIPPED_fbas_01body_human_00_139
+  - first:
+      213: -2496867729934752704
+    second: FLIPPED_fbas_01body_human_00_140
+  - first:
+      213: 2832033681944448622
+    second: FLIPPED_fbas_01body_human_00_141
+  - first:
+      213: 6081797824020807353
+    second: FLIPPED_fbas_01body_human_00_142
+  - first:
+      213: -7539859874735545343
+    second: FLIPPED_fbas_01body_human_00_143
+  - first:
+      213: 6436324434948170224
+    second: FLIPPED_fbas_01body_human_00_144
+  - first:
+      213: -4676866481747361467
+    second: FLIPPED_fbas_01body_human_00_145
+  - first:
+      213: 3097163919699572840
+    second: FLIPPED_fbas_01body_human_00_146
+  - first:
+      213: 2110629705534375303
+    second: FLIPPED_fbas_01body_human_00_147
+  - first:
+      213: 5318573756132707160
+    second: FLIPPED_fbas_01body_human_00_148
+  - first:
+      213: 6094302431093673776
+    second: FLIPPED_fbas_01body_human_00_149
+  - first:
+      213: -3488695394815230260
+    second: FLIPPED_fbas_01body_human_00_150
+  - first:
+      213: -2718925546707933916
+    second: FLIPPED_fbas_01body_human_00_151
+  - first:
+      213: -3883545593951715812
+    second: FLIPPED_fbas_01body_human_00_152
+  - first:
+      213: -6701014794961825911
+    second: FLIPPED_fbas_01body_human_00_153
+  - first:
+      213: 5515465871790767670
+    second: FLIPPED_fbas_01body_human_00_154
+  - first:
+      213: 2763321838118068812
+    second: FLIPPED_fbas_01body_human_00_155
+  - first:
+      213: 7984178715627338277
+    second: FLIPPED_fbas_01body_human_00_156
+  - first:
+      213: -5059007194340754329
+    second: FLIPPED_fbas_01body_human_00_157
+  - first:
+      213: -7617299147781915649
+    second: FLIPPED_fbas_01body_human_00_158
+  - first:
+      213: -6748283168504022452
+    second: FLIPPED_fbas_01body_human_00_159
+  - first:
+      213: -7605130026608291690
+    second: FLIPPED_fbas_01body_human_00_160
+  - first:
+      213: 7527178843042467978
+    second: FLIPPED_fbas_01body_human_00_161
+  - first:
+      213: -8361688972842327932
+    second: FLIPPED_fbas_01body_human_00_162
+  - first:
+      213: 1625703395020063655
+    second: FLIPPED_fbas_01body_human_00_163
+  - first:
+      213: 4661709422005322392
+    second: FLIPPED_fbas_01body_human_00_164
+  - first:
+      213: 4229551054201238200
+    second: FLIPPED_fbas_01body_human_00_165
+  - first:
+      213: -4965869900501314281
+    second: FLIPPED_fbas_01body_human_00_166
+  - first:
+      213: -7553353843718569481
+    second: FLIPPED_fbas_01body_human_00_167
+  - first:
+      213: -3241796805605451687
+    second: FLIPPED_fbas_01body_human_00_168
+  - first:
+      213: -6553475574502851387
+    second: FLIPPED_fbas_01body_human_00_169
+  - first:
+      213: 1087830357682756000
+    second: FLIPPED_fbas_01body_human_00_170
+  - first:
+      213: -2859533006709112306
+    second: FLIPPED_fbas_01body_human_00_171
+  - first:
+      213: -2222488894002264263
+    second: FLIPPED_fbas_01body_human_00_172
+  - first:
+      213: 6968446421215765230
+    second: FLIPPED_fbas_01body_human_00_173
+  - first:
+      213: 2500893728915520447
+    second: FLIPPED_fbas_01body_human_00_174
+  - first:
+      213: 5515635204275228710
+    second: FLIPPED_fbas_01body_human_00_175
+  - first:
+      213: -3266675942789943499
+    second: FLIPPED_fbas_01body_human_00_176
+  - first:
+      213: 6374494067925838981
+    second: FLIPPED_fbas_01body_human_00_177
+  - first:
+      213: -8125217560664086806
+    second: FLIPPED_fbas_01body_human_00_178
+  - first:
+      213: -6145979223127882063
+    second: FLIPPED_fbas_01body_human_00_179
+  - first:
+      213: -4916150332988991374
+    second: FLIPPED_fbas_01body_human_00_180
+  - first:
+      213: -6531267032382277979
+    second: FLIPPED_fbas_01body_human_00_181
+  - first:
+      213: 710550937777148427
+    second: FLIPPED_fbas_01body_human_00_182
+  - first:
+      213: 258156615069081565
+    second: FLIPPED_fbas_01body_human_00_183
+  - first:
+      213: -8154395745769947838
+    second: FLIPPED_fbas_01body_human_00_184
+  - first:
+      213: 5264438431574000842
+    second: FLIPPED_fbas_01body_human_00_185
+  - first:
+      213: -6763492219612789688
+    second: FLIPPED_fbas_01body_human_00_186
+  - first:
+      213: -7107024825181258348
+    second: FLIPPED_fbas_01body_human_00_187
+  - first:
+      213: 3784598433249260969
+    second: FLIPPED_fbas_01body_human_00_188
+  - first:
+      213: 4925213643054101499
+    second: FLIPPED_fbas_01body_human_00_189
+  - first:
+      213: -2310031756860880910
+    second: FLIPPED_fbas_01body_human_00_190
+  - first:
+      213: 4993543816645161131
+    second: FLIPPED_fbas_01body_human_00_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 977
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75579ff80a13ac040800000000000000
+      internalID: 4668598529402959191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 980
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab38caa71aba9170800000000000000
+      internalID: 8186059883511561125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_2
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 980
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8465f0bf51d42a030800000000000000
+      internalID: 3504448216849405512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_3
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 980
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d747217f243a4a260800000000000000
+      internalID: 7107985619905836157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_4
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 981
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278496188f678a4f0800000000000000
+      internalID: -817272522672617358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_5
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 978
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313a4db31ebc941b0800000000000000
+      internalID: -5671778087464557805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_6
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 979
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed67be4976b5e7bb0800000000000000
+      internalID: -4936407641113266466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_7
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 978
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f5d32f9f59cfec0800000000000000
+      internalID: -3531783107021807790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_8
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 978
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d20c255f9e69b30800000000000000
+      internalID: 4293876534608932192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_9
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 980
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea3743b3dcd13e20800000000000000
+      internalID: 3328684401407507168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_10
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 985
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4191b9db2a7b17af0800000000000000
+      internalID: -400336982265620204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_11
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 980
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c820ab0bbc79700800000000000000
+      internalID: 547129839644216437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_12
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 980
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674a34b51b6dff170800000000000000
+      internalID: 8214520302575789174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_13
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 985
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028c7cecff10995c0800000000000000
+      internalID: -4208330178603530208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_14
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 980
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52218890172c8ab70800000000000000
+      internalID: 8910585653499531813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_15
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 980
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6be296f4bbdcc8e0800000000000000
+      internalID: -1671719791383876758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_16
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 915
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c5fa18748ea3bf0800000000000000
+      internalID: -343707027724346366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_17
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 915
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2b72097aa9ffe20800000000000000
+      internalID: 3386595489274639067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_18
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 916
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf71571c7afdeff30800000000000000
+      internalID: 4611368980072175612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_19
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 915
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb372187743805450800000000000000
+      internalID: 6075500240303190972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_20
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 915
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5590a1278b5f51770800000000000000
+      internalID: 8581034837561444693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_21
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 916
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cba50aa2fd705b0800000000000000
+      internalID: -5402103853835699182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_22
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 916
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b781d1ae57d4eb0800000000000000
+      internalID: -4733997984925582578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_23
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 915
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef82379a6660567e0800000000000000
+      internalID: -1773003840301094658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_24
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 916
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335414047d5633bb0800000000000000
+      internalID: -4957506789634390733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_25
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 916
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f330f40948574180800000000000000
+      internalID: -9131232648831683594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_26
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 921
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0928df9ed490f750800000000000000
+      internalID: 6336728359595682058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_27
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 916
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af169bcc4c885dc0800000000000000
+      internalID: -3650013236522770519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_28
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 916
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6a3c3dc92ca2c20800000000000000
+      internalID: 3182570065514178283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_29
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 921
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4184181919d958dd0800000000000000
+      internalID: -2484406370887972844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_30
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 916
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ceac2d4d4f2ddaa0800000000000000
+      internalID: -6134695108354986299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_31
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 916
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e92b9e4d0a6a2080800000000000000
+      internalID: -9211433482447017495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_32
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 850
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93430918424f0e160800000000000000
+      internalID: 7052905454091908153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_33
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 852
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88c2a29069ac839e0800000000000000
+      internalID: -1641339318428881784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_34
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 852
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ed048b976fddeb0800000000000000
+      internalID: -4693324234007454101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_35
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 852
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee8d38be9ebffea0800000000000000
+      internalID: -5836737003143721242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_36
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 852
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9b2a3fa0fe07dc0800000000000000
+      internalID: -3643149268226491977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_37
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 852
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b3d2c1941cda540800000000000000
+      internalID: 5020881679337470749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_38
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 852
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516685c9355bef2b0800000000000000
+      internalID: -5548798320163920363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_39
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 852
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1799b4a3034e64fb0800000000000000
+      internalID: -4663789468307973775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_40
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 852
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf1de046be9ed800800000000000000
+      internalID: 639122702743707579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_41
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 852
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713d93a507dfc3330800000000000000
+      internalID: 3692104453528867607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_42
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 857
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8b5ef78d79bb6c0800000000000000
+      internalID: -4126537677440435986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_43
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 852
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4646783de203d0af0800000000000000
+      internalID: -428633411854834588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_44
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 852
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5543e5dce42a1f6c0800000000000000
+      internalID: -4111326525475900331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_45
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 857
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05564126288693e80800000000000000
+      internalID: -8198406737450736304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_46
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 852
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9001c1f6ff06ca0800000000000000
+      internalID: -6025535448744457815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_47
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 852
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705ccbb2b05e19440800000000000000
+      internalID: 4940982102343337223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_48
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 788
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56ed88596acf6550800000000000000
+      internalID: 6156361769444828765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_49
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 788
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53011ab5c43aa0b30800000000000000
+      internalID: 4254392346354978869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_50
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 788
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5072d9355c432d0800000000000000
+      internalID: -3299795664046193183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_51
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 788
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abf2c136a4bddab0800000000000000
+      internalID: -4981626986909467736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_52
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 794
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0678d2013aac6870800000000000000
+      internalID: 8677497709513963020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_53
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 795
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3e2a2b45c697080800000000000000
+      internalID: -9189194453642714178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_54
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 798
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f4e6938fed25d20800000000000000
+      internalID: 3265917837493817246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_55
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 795
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de94410cbf09ec10800000000000000
+      internalID: 2083213602785107664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_56
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 792
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a7e2c31993fe8d0800000000000000
+      internalID: -2814967946140550596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_57
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 788
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1affedc522657840800000000000000
+      internalID: 5221187257514326558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_58
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 788
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27159b7b6414dc8e0800000000000000
+      internalID: -1671608114698694286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_59
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 787
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f128494abd242f0800000000000000
+      internalID: -989987468155412594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_60
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 793
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5646c3915f36ce290800000000000000
+      internalID: -7859797345326832539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_61
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 788
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c30c08fb4080050800000000000000
+      internalID: 5766864543393266782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_62
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 787
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc54d313b97ac860800000000000000
+      internalID: 7550981535278849236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_63
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 787
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4c820ac6a92f260800000000000000
+      internalID: 7129930951415088305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_64
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 721
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c96ab6753e1a1230800000000000000
+      internalID: 3610231266264902080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_65
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 721
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbed7580c6a1de480800000000000000
+      internalID: -8868403039923872067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_66
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 724
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7df2556d81b6340800000000000000
+      internalID: 4858003931880478662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_67
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 724
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf58b1b671b0de1b0800000000000000
+      internalID: -5625828164306762244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_68
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 729
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a61d8711cf0a8c0800000000000000
+      internalID: -3989912117878625649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_69
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 730
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4f3a617490dfeb0800000000000000
+      internalID: -4684577836468276003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_70
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 734
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af84516177f268bc0800000000000000
+      internalID: -3781282648612845318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_71
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 731
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb809af46236e4f00800000000000000
+      internalID: 1102927974948735166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_72
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 730
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7472a57309638fe90800000000000000
+      internalID: -6991778428460849337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_73
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 731
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bd7f8257e26f270800000000000000
+      internalID: 8283859645327989592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_74
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 724
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243563f284bec2310800000000000000
+      internalID: 1381737880958161730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_75
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 724
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1eb314ba23da2b0800000000000000
+      internalID: -5571741452872195655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_76
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 724
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8883107605de0b120800000000000000
+      internalID: 2427701128733997192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_77
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 724
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaff0876fc9cff70800000000000000
+      internalID: 9222418719338134221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_78
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 724
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c694d2b7fe3b6810800000000000000
+      internalID: 1759569312996431553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_79
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 724
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887db66458992f2f0800000000000000
+      internalID: -940520574475839608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_80
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 656
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87a37383273ebb00800000000000000
+      internalID: 846174405661009804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_81
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 656
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa5d96e21443c180800000000000000
+      internalID: -9096351974389097741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_82
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 660
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac4cb6eccf80e240800000000000000
+      internalID: 4819009711493631139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_83
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 660
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c685485e5940fba0800000000000000
+      internalID: -6057260829256612157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_84
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 665
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8f4669ace8b57f0800000000000000
+      internalID: -622747122702944037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_85
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 665
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afeeeac11d3080e60800000000000000
+      internalID: 7928591340650032890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_86
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 667
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e56ba6ded8e45f70800000000000000
+      internalID: 9175214384642483689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_87
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 665
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be5c2e903ee055b0800000000000000
+      internalID: -5381539662128193865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_88
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 664
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2541d144b45d77c0800000000000000
+      internalID: -4072005354897980118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_89
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 660
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603cfb08bede35380800000000000000
+      internalID: -8983575235940859130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_90
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 660
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6de9947fb5253f0800000000000000
+      internalID: -913566656752593226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_91
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 659
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa5aaefeb74629b0800000000000000
+      internalID: -5105314241935942994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_92
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 665
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319778cf9eea77ad0800000000000000
+      internalID: -2704500731225343725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_93
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 660
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ab42c56321ebd40800000000000000
+      internalID: 5601935011178920476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_94
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 659
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7e02fa5f93e9720800000000000000
+      internalID: 2854782941167413154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_95
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 659
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71fc54b29562e000800000000000000
+      internalID: 63725025502228863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_96
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 596
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3510740e158b05c0800000000000000
+      internalID: -4248155459523963585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_97
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 596
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c1db1b14ed7d080800000000000000
+      internalID: -9162610543125783530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_98
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 596
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bd59807c7cb1d30800000000000000
+      internalID: 4403332718341249837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_99
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 596
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778d727c10d2d8e10800000000000000
+      internalID: 2201465278513535095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_100
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 596
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be54c557a722ac7e0800000000000000
+      internalID: -1744543996302309909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_101
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 596
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1edde497b80396f0800000000000000
+      internalID: -679189534232158692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_102
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 596
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d4f518ff5c33e60800000000000000
+      internalID: 7940908269162155392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_103
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 587
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36aa1ef2211abe2e0800000000000000
+      internalID: -2095404102126032285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_104
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 602
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f166f09977644a0c0800000000000000
+      internalID: -4565446642763864545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_105
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 603
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1780e64ffb87d10800000000000000
+      internalID: 2123658280844161454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_106
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 596
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8927b9c73e98bc260800000000000000
+      internalID: 7118935246130344600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_107
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 596
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438646725847f31c0800000000000000
+      internalID: -4521767385616324556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_108
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 596
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d218184efeab46860800000000000000
+      internalID: 7522342817109213485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_109
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 596
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c1fad7319a521c0800000000000000
+      internalID: -4529027949073064910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_110
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 596
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7280d6b2e71cd02d0800000000000000
+      internalID: -3310777403408840665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_111
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 596
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3d17bcf118f82d0800000000000000
+      internalID: -3274256430517857357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_112
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 532
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56421ddffe2df2a0800000000000000
+      internalID: -6702148993996929441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_113
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 532
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f4207f44f82e210800000000000000
+      internalID: 1360807563783982875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_114
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 532
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e1772fd83e34a60800000000000000
+      internalID: 7657213990257761880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_115
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 532
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43626f8a4e8afa2e0800000000000000
+      internalID: -2112284000172759500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_116
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 532
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b23fe416abb6c920800000000000000
+      internalID: 3010299722933940918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_117
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 532
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae0dc76b5d7c05e0800000000000000
+      internalID: -1942039507766538585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_118
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 534
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d858fad205d2fd2d0800000000000000
+      internalID: -3251830583551097459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_119
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 532
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616222d48f091f330800000000000000
+      internalID: 3742932161441965590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_120
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 532
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2802345dcc9d20f30800000000000000
+      internalID: 4540430848117383298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_121
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 533
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1663501ca171de770800000000000000
+      internalID: 8641588663668782689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_122
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 532
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff647166cffd31eb0800000000000000
+      internalID: -4750206906808187137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_123
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 529
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9dbcbc5e84070e0800000000000000
+      internalID: -2274237660018255368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_124
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 532
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf681f5840429a00800000000000000
+      internalID: 761741966556295114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_125
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 532
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543be48c8333e4650800000000000000
+      internalID: 6218964454417019717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_126
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 532
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e548db9caac93c0800000000000000
+      internalID: -4351415356502024698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_127
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 532
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e535fcbb9979b10800000000000000
+      internalID: 1988226792423644764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_128
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 468
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faec569cd9cbd7ee0800000000000000
+      internalID: -1261644934719091025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_129
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 468
+        width: 14
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d7f6d9dd8855a70800000000000000
+      internalID: 8815102331058093434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_130
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 468
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb8d0279774e0dd0800000000000000
+      internalID: -2517996554723423282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_131
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 468
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc1b328411cadf30800000000000000
+      internalID: 4601202263140801752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_132
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 468
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741d43f14294c1410800000000000000
+      internalID: 1449113599597662535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_133
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 466
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5282ce8f9f4da3040800000000000000
+      internalID: 4628245737164777509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_134
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 469
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a628c0c47a82556f0800000000000000
+      internalID: -696605868358335894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_135
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 469
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b9377e2fa4d2d1c0800000000000000
+      internalID: -4480284830416291401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_136
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 402
+        width: 12
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088a32ca24057b480800000000000000
+      internalID: -8883543492678932352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_137
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 403
+        width: 13
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8b4573df4416800800000000000000
+      internalID: 603839679390070989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_138
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 403
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f6421f2686ba290800000000000000
+      internalID: -7878088348992770170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_139
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 403
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32992b069d676ed0800000000000000
+      internalID: -2420845783488556483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_140
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 403
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0446a125708595dd0800000000000000
+      internalID: -2496867729934752704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_141
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 404
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e8d3401a76d4720800000000000000
+      internalID: 2832033681944448622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_142
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 404
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bef080f5e2e66450800000000000000
+      internalID: 6081797824020807353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_143
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 404
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104aa2e44690d5790800000000000000
+      internalID: -7539859874735545343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_144
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 340
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1a044f8fa625950800000000000000
+      internalID: 6436324434948170224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_145
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 340
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5418485c6be681fb0800000000000000
+      internalID: -4676866481747361467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_146
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 340
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86879dcec265bfa20800000000000000
+      internalID: 3097163919699572840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_147
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 340
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78583cad8867a4d10800000000000000
+      internalID: 2110629705534375303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_148
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 340
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b4106f6ae5fc940800000000000000
+      internalID: 5318573756132707160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_149
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 340
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f4327a5cf439450800000000000000
+      internalID: 6094302431093673776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_150
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 340
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce3f76b50aa59fc0800000000000000
+      internalID: -3488695394815230260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_151
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 340
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4252db9ee9f644ad0800000000000000
+      internalID: -2718925546707933916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_152
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 272
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e7973bbdfda1ac0800000000000000
+      internalID: -3883545593951715812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_153
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 280
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fc9a72c863103a0800000000000000
+      internalID: -6701014794961825911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_154
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 276
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ef0eafcfeda8c40800000000000000
+      internalID: 5515465871790767670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_155
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 273
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c426b11329a495620800000000000000
+      internalID: 2763321838118068812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_156
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 281
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ab3386d308dce60800000000000000
+      internalID: 7984178715627338277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_157
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 277
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c7c21b2cbcac9b0800000000000000
+      internalID: -5059007194340754329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_158
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 275
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffbb29488cae94690800000000000000
+      internalID: -7617299147781915649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_159
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 275
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4af19156384952a0800000000000000
+      internalID: -6748283168504022452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_160
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 210
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6901b55d886257690800000000000000
+      internalID: -7605130026608291690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_161
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 211
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80d16ce649e57860800000000000000
+      internalID: 7527178843042467978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_162
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 210
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480ae6b6e2055fb80800000000000000
+      internalID: -8361688972842327932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_163
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 213
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3415adf98af8610800000000000000
+      internalID: 1625703395020063655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_164
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 212
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89208b04508b1b040800000000000000
+      internalID: 4661709422005322392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_165
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 212
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b23b01564262ba30800000000000000
+      internalID: 4229551054201238200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_166
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 212
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71590d3c2afa51bb0800000000000000
+      internalID: -4965869900501314281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_167
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 212
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1c252d2b81d2790800000000000000
+      internalID: -7553353843718569481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_168
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 147
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95814e72bf2d203d0800000000000000
+      internalID: -3241796805605451687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_169
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 146
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccfe81dfa06d05a0800000000000000
+      internalID: -6553475574502851387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_170
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 147
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9119d52ffb81f00800000000000000
+      internalID: 1087830357682756000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_171
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 150
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02499f71e5e058d0800000000000000
+      internalID: -2859533006709112306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_172
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 150
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9378ebb40222821e0800000000000000
+      internalID: -2222488894002264263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_173
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 148
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee268e48915e4b060800000000000000
+      internalID: 6968446421215765230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_174
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 148
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbf20d9895f4b220800000000000000
+      internalID: 2500893728915520447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_175
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 148
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620d675cef87b8c40800000000000000
+      internalID: 5515635204275228710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_176
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 81
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fe0b1a98f6aa2d0800000000000000
+      internalID: -3266675942789943499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_177
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 84
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ced8dc490c67850800000000000000
+      internalID: 6374494067925838981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_178
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 84
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6e9d58dad6d3f80800000000000000
+      internalID: -8125217560664086806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_179
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 84
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b60888957815baa0800000000000000
+      internalID: -6145979223127882063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_180
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 84
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278d5cba15356cbb0800000000000000
+      internalID: -4916150332988991374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_181
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 84
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a672a9fc374c55a0800000000000000
+      internalID: -6531267032382277979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_182
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 84
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02170130526cd900800000000000000
+      internalID: 710550937777148427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_183
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 84
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf1c99d218259300800000000000000
+      internalID: 258156615069081565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_184
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 20
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dfc67e544c5de80800000000000000
+      internalID: -8154395745769947838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_185
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 20
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac402ef7cda0f0940800000000000000
+      internalID: 5264438431574000842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_186
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 20
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8448cd829af3322a0800000000000000
+      internalID: -6763492219612789688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_187
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 24
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d303d7396ce5d90800000000000000
+      internalID: -7107024825181258348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_188
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 20
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5725f2938958430800000000000000
+      internalID: 3784598433249260969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_189
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 20
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3b525a6bfd95440800000000000000
+      internalID: 4925213643054101499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_190
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 20
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f78f603b5e11ffd0800000000000000
+      internalID: -2310031756860880910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FLIPPED_fbas_01body_human_00_191
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 20
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0bb71f4a1ac4540800000000000000
+      internalID: 4993543816645161131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 92a7489075c134141a116700a34e22e8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      FLIPPED_fbas_01body_human_00_0: 4668598529402959191
+      FLIPPED_fbas_01body_human_00_1: 8186059883511561125
+      FLIPPED_fbas_01body_human_00_10: -400336982265620204
+      FLIPPED_fbas_01body_human_00_100: -1744543996302309909
+      FLIPPED_fbas_01body_human_00_101: -679189534232158692
+      FLIPPED_fbas_01body_human_00_102: 7940908269162155392
+      FLIPPED_fbas_01body_human_00_103: -2095404102126032285
+      FLIPPED_fbas_01body_human_00_104: -4565446642763864545
+      FLIPPED_fbas_01body_human_00_105: 2123658280844161454
+      FLIPPED_fbas_01body_human_00_106: 7118935246130344600
+      FLIPPED_fbas_01body_human_00_107: -4521767385616324556
+      FLIPPED_fbas_01body_human_00_108: 7522342817109213485
+      FLIPPED_fbas_01body_human_00_109: -4529027949073064910
+      FLIPPED_fbas_01body_human_00_11: 547129839644216437
+      FLIPPED_fbas_01body_human_00_110: -3310777403408840665
+      FLIPPED_fbas_01body_human_00_111: -3274256430517857357
+      FLIPPED_fbas_01body_human_00_112: -6702148993996929441
+      FLIPPED_fbas_01body_human_00_113: 1360807563783982875
+      FLIPPED_fbas_01body_human_00_114: 7657213990257761880
+      FLIPPED_fbas_01body_human_00_115: -2112284000172759500
+      FLIPPED_fbas_01body_human_00_116: 3010299722933940918
+      FLIPPED_fbas_01body_human_00_117: -1942039507766538585
+      FLIPPED_fbas_01body_human_00_118: -3251830583551097459
+      FLIPPED_fbas_01body_human_00_119: 3742932161441965590
+      FLIPPED_fbas_01body_human_00_12: 8214520302575789174
+      FLIPPED_fbas_01body_human_00_120: 4540430848117383298
+      FLIPPED_fbas_01body_human_00_121: 8641588663668782689
+      FLIPPED_fbas_01body_human_00_122: -4750206906808187137
+      FLIPPED_fbas_01body_human_00_123: -2274237660018255368
+      FLIPPED_fbas_01body_human_00_124: 761741966556295114
+      FLIPPED_fbas_01body_human_00_125: 6218964454417019717
+      FLIPPED_fbas_01body_human_00_126: -4351415356502024698
+      FLIPPED_fbas_01body_human_00_127: 1988226792423644764
+      FLIPPED_fbas_01body_human_00_128: -1261644934719091025
+      FLIPPED_fbas_01body_human_00_129: 8815102331058093434
+      FLIPPED_fbas_01body_human_00_13: -4208330178603530208
+      FLIPPED_fbas_01body_human_00_130: -2517996554723423282
+      FLIPPED_fbas_01body_human_00_131: 4601202263140801752
+      FLIPPED_fbas_01body_human_00_132: 1449113599597662535
+      FLIPPED_fbas_01body_human_00_133: 4628245737164777509
+      FLIPPED_fbas_01body_human_00_134: -696605868358335894
+      FLIPPED_fbas_01body_human_00_135: -4480284830416291401
+      FLIPPED_fbas_01body_human_00_136: -8883543492678932352
+      FLIPPED_fbas_01body_human_00_137: 603839679390070989
+      FLIPPED_fbas_01body_human_00_138: -7878088348992770170
+      FLIPPED_fbas_01body_human_00_139: -2420845783488556483
+      FLIPPED_fbas_01body_human_00_14: 8910585653499531813
+      FLIPPED_fbas_01body_human_00_140: -2496867729934752704
+      FLIPPED_fbas_01body_human_00_141: 2832033681944448622
+      FLIPPED_fbas_01body_human_00_142: 6081797824020807353
+      FLIPPED_fbas_01body_human_00_143: -7539859874735545343
+      FLIPPED_fbas_01body_human_00_144: 6436324434948170224
+      FLIPPED_fbas_01body_human_00_145: -4676866481747361467
+      FLIPPED_fbas_01body_human_00_146: 3097163919699572840
+      FLIPPED_fbas_01body_human_00_147: 2110629705534375303
+      FLIPPED_fbas_01body_human_00_148: 5318573756132707160
+      FLIPPED_fbas_01body_human_00_149: 6094302431093673776
+      FLIPPED_fbas_01body_human_00_15: -1671719791383876758
+      FLIPPED_fbas_01body_human_00_150: -3488695394815230260
+      FLIPPED_fbas_01body_human_00_151: -2718925546707933916
+      FLIPPED_fbas_01body_human_00_152: -3883545593951715812
+      FLIPPED_fbas_01body_human_00_153: -6701014794961825911
+      FLIPPED_fbas_01body_human_00_154: 5515465871790767670
+      FLIPPED_fbas_01body_human_00_155: 2763321838118068812
+      FLIPPED_fbas_01body_human_00_156: 7984178715627338277
+      FLIPPED_fbas_01body_human_00_157: -5059007194340754329
+      FLIPPED_fbas_01body_human_00_158: -7617299147781915649
+      FLIPPED_fbas_01body_human_00_159: -6748283168504022452
+      FLIPPED_fbas_01body_human_00_16: -343707027724346366
+      FLIPPED_fbas_01body_human_00_160: -7605130026608291690
+      FLIPPED_fbas_01body_human_00_161: 7527178843042467978
+      FLIPPED_fbas_01body_human_00_162: -8361688972842327932
+      FLIPPED_fbas_01body_human_00_163: 1625703395020063655
+      FLIPPED_fbas_01body_human_00_164: 4661709422005322392
+      FLIPPED_fbas_01body_human_00_165: 4229551054201238200
+      FLIPPED_fbas_01body_human_00_166: -4965869900501314281
+      FLIPPED_fbas_01body_human_00_167: -7553353843718569481
+      FLIPPED_fbas_01body_human_00_168: -3241796805605451687
+      FLIPPED_fbas_01body_human_00_169: -6553475574502851387
+      FLIPPED_fbas_01body_human_00_17: 3386595489274639067
+      FLIPPED_fbas_01body_human_00_170: 1087830357682756000
+      FLIPPED_fbas_01body_human_00_171: -2859533006709112306
+      FLIPPED_fbas_01body_human_00_172: -2222488894002264263
+      FLIPPED_fbas_01body_human_00_173: 6968446421215765230
+      FLIPPED_fbas_01body_human_00_174: 2500893728915520447
+      FLIPPED_fbas_01body_human_00_175: 5515635204275228710
+      FLIPPED_fbas_01body_human_00_176: -3266675942789943499
+      FLIPPED_fbas_01body_human_00_177: 6374494067925838981
+      FLIPPED_fbas_01body_human_00_178: -8125217560664086806
+      FLIPPED_fbas_01body_human_00_179: -6145979223127882063
+      FLIPPED_fbas_01body_human_00_18: 4611368980072175612
+      FLIPPED_fbas_01body_human_00_180: -4916150332988991374
+      FLIPPED_fbas_01body_human_00_181: -6531267032382277979
+      FLIPPED_fbas_01body_human_00_182: 710550937777148427
+      FLIPPED_fbas_01body_human_00_183: 258156615069081565
+      FLIPPED_fbas_01body_human_00_184: -8154395745769947838
+      FLIPPED_fbas_01body_human_00_185: 5264438431574000842
+      FLIPPED_fbas_01body_human_00_186: -6763492219612789688
+      FLIPPED_fbas_01body_human_00_187: -7107024825181258348
+      FLIPPED_fbas_01body_human_00_188: 3784598433249260969
+      FLIPPED_fbas_01body_human_00_189: 4925213643054101499
+      FLIPPED_fbas_01body_human_00_19: 6075500240303190972
+      FLIPPED_fbas_01body_human_00_190: -2310031756860880910
+      FLIPPED_fbas_01body_human_00_191: 4993543816645161131
+      FLIPPED_fbas_01body_human_00_2: 3504448216849405512
+      FLIPPED_fbas_01body_human_00_20: 8581034837561444693
+      FLIPPED_fbas_01body_human_00_21: -5402103853835699182
+      FLIPPED_fbas_01body_human_00_22: -4733997984925582578
+      FLIPPED_fbas_01body_human_00_23: -1773003840301094658
+      FLIPPED_fbas_01body_human_00_24: -4957506789634390733
+      FLIPPED_fbas_01body_human_00_25: -9131232648831683594
+      FLIPPED_fbas_01body_human_00_26: 6336728359595682058
+      FLIPPED_fbas_01body_human_00_27: -3650013236522770519
+      FLIPPED_fbas_01body_human_00_28: 3182570065514178283
+      FLIPPED_fbas_01body_human_00_29: -2484406370887972844
+      FLIPPED_fbas_01body_human_00_3: 7107985619905836157
+      FLIPPED_fbas_01body_human_00_30: -6134695108354986299
+      FLIPPED_fbas_01body_human_00_31: -9211433482447017495
+      FLIPPED_fbas_01body_human_00_32: 7052905454091908153
+      FLIPPED_fbas_01body_human_00_33: -1641339318428881784
+      FLIPPED_fbas_01body_human_00_34: -4693324234007454101
+      FLIPPED_fbas_01body_human_00_35: -5836737003143721242
+      FLIPPED_fbas_01body_human_00_36: -3643149268226491977
+      FLIPPED_fbas_01body_human_00_37: 5020881679337470749
+      FLIPPED_fbas_01body_human_00_38: -5548798320163920363
+      FLIPPED_fbas_01body_human_00_39: -4663789468307973775
+      FLIPPED_fbas_01body_human_00_4: -817272522672617358
+      FLIPPED_fbas_01body_human_00_40: 639122702743707579
+      FLIPPED_fbas_01body_human_00_41: 3692104453528867607
+      FLIPPED_fbas_01body_human_00_42: -4126537677440435986
+      FLIPPED_fbas_01body_human_00_43: -428633411854834588
+      FLIPPED_fbas_01body_human_00_44: -4111326525475900331
+      FLIPPED_fbas_01body_human_00_45: -8198406737450736304
+      FLIPPED_fbas_01body_human_00_46: -6025535448744457815
+      FLIPPED_fbas_01body_human_00_47: 4940982102343337223
+      FLIPPED_fbas_01body_human_00_48: 6156361769444828765
+      FLIPPED_fbas_01body_human_00_49: 4254392346354978869
+      FLIPPED_fbas_01body_human_00_5: -5671778087464557805
+      FLIPPED_fbas_01body_human_00_50: -3299795664046193183
+      FLIPPED_fbas_01body_human_00_51: -4981626986909467736
+      FLIPPED_fbas_01body_human_00_52: 8677497709513963020
+      FLIPPED_fbas_01body_human_00_53: -9189194453642714178
+      FLIPPED_fbas_01body_human_00_54: 3265917837493817246
+      FLIPPED_fbas_01body_human_00_55: 2083213602785107664
+      FLIPPED_fbas_01body_human_00_56: -2814967946140550596
+      FLIPPED_fbas_01body_human_00_57: 5221187257514326558
+      FLIPPED_fbas_01body_human_00_58: -1671608114698694286
+      FLIPPED_fbas_01body_human_00_59: -989987468155412594
+      FLIPPED_fbas_01body_human_00_6: -4936407641113266466
+      FLIPPED_fbas_01body_human_00_60: -7859797345326832539
+      FLIPPED_fbas_01body_human_00_61: 5766864543393266782
+      FLIPPED_fbas_01body_human_00_62: 7550981535278849236
+      FLIPPED_fbas_01body_human_00_63: 7129930951415088305
+      FLIPPED_fbas_01body_human_00_64: 3610231266264902080
+      FLIPPED_fbas_01body_human_00_65: -8868403039923872067
+      FLIPPED_fbas_01body_human_00_66: 4858003931880478662
+      FLIPPED_fbas_01body_human_00_67: -5625828164306762244
+      FLIPPED_fbas_01body_human_00_68: -3989912117878625649
+      FLIPPED_fbas_01body_human_00_69: -4684577836468276003
+      FLIPPED_fbas_01body_human_00_7: -3531783107021807790
+      FLIPPED_fbas_01body_human_00_70: -3781282648612845318
+      FLIPPED_fbas_01body_human_00_71: 1102927974948735166
+      FLIPPED_fbas_01body_human_00_72: -6991778428460849337
+      FLIPPED_fbas_01body_human_00_73: 8283859645327989592
+      FLIPPED_fbas_01body_human_00_74: 1381737880958161730
+      FLIPPED_fbas_01body_human_00_75: -5571741452872195655
+      FLIPPED_fbas_01body_human_00_76: 2427701128733997192
+      FLIPPED_fbas_01body_human_00_77: 9222418719338134221
+      FLIPPED_fbas_01body_human_00_78: 1759569312996431553
+      FLIPPED_fbas_01body_human_00_79: -940520574475839608
+      FLIPPED_fbas_01body_human_00_8: 4293876534608932192
+      FLIPPED_fbas_01body_human_00_80: 846174405661009804
+      FLIPPED_fbas_01body_human_00_81: -9096351974389097741
+      FLIPPED_fbas_01body_human_00_82: 4819009711493631139
+      FLIPPED_fbas_01body_human_00_83: -6057260829256612157
+      FLIPPED_fbas_01body_human_00_84: -622747122702944037
+      FLIPPED_fbas_01body_human_00_85: 7928591340650032890
+      FLIPPED_fbas_01body_human_00_86: 9175214384642483689
+      FLIPPED_fbas_01body_human_00_87: -5381539662128193865
+      FLIPPED_fbas_01body_human_00_88: -4072005354897980118
+      FLIPPED_fbas_01body_human_00_89: -8983575235940859130
+      FLIPPED_fbas_01body_human_00_9: 3328684401407507168
+      FLIPPED_fbas_01body_human_00_90: -913566656752593226
+      FLIPPED_fbas_01body_human_00_91: -5105314241935942994
+      FLIPPED_fbas_01body_human_00_92: -2704500731225343725
+      FLIPPED_fbas_01body_human_00_93: 5601935011178920476
+      FLIPPED_fbas_01body_human_00_94: 2854782941167413154
+      FLIPPED_fbas_01body_human_00_95: 63725025502228863
+      FLIPPED_fbas_01body_human_00_96: -4248155459523963585
+      FLIPPED_fbas_01body_human_00_97: -9162610543125783530
+      FLIPPED_fbas_01body_human_00_98: 4403332718341249837
+      FLIPPED_fbas_01body_human_00_99: 2201465278513535095
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

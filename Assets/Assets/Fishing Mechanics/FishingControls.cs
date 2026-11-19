@@ -30,6 +30,7 @@ public class FishingControls : MonoBehaviour
     public FishingMinigame minigameScript; //to read whether the minigame was won or lost
     bool waitForRelease; //true right after the minigame, until right-click is let go
     Dictionary<string, Sprite> spriteLookup;
+    int currentFishId = -1;
 
     void Start()
     {
@@ -118,10 +119,22 @@ public class FishingControls : MonoBehaviour
                 Debug.LogWarning($"No sprite found for name: {spriteName}");
                 Debug.LogWarning($"Current scene: {sceneName}, Sprite name: {spriteName}");
             }
+            if (!int.TryParse(spriteName.Substring(spriteName.LastIndexOf('_') + 1), out currentFishId))
+            {
+                currentFishId = -1;
+            }
             bobberSprite.color = Color.white; //removes transparency for the bobber
             rod.SetActive(fishing); //appear when casting, disappear when reeling in
             bobber.SetActive(fishing); //appear when casting, disappear when reeling in
-            hookedFish.SetActive(!fishing && timer <= 0); //only occurs when reeling in
+            bool caught = true;
+            hookedFish.SetActive(caught);
+            if (caught && currentFishId >= 0)
+            {
+                Player_Inventory.Items.Add(currentFishId);
+            } else
+            {
+                Debug.Log($"No fish added to inventory. caught status: {caught}, currentFishID: {currentFishId}");
+            }
             alertIndication.SetActive(false); //clears the indicator
         }
 

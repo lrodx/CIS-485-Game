@@ -20,6 +20,10 @@ public class Inventory_Controller : MonoBehaviour
             else
                 StartCoroutine(PauseGame());
         }
+        if (Keyboard.current != null && Keyboard.current.cKey.wasPressedThisFrame)
+        {
+            Player_Inventory.Items.Clear();
+        }
     }
 
     IEnumerator PauseGame()

@@ -5,6 +5,7 @@ using System.Collections.Generic;
 
 public class QuestManager : MonoBehaviour
 {
+    public static QuestManager Instance { get; private set; }
     private bool showJournal = false;
     private int selectedTab = 0;
 
@@ -63,6 +64,15 @@ public class QuestManager : MonoBehaviour
 
     void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+
         pixel = new Texture2D(1, 1);
         pixel.SetPixel(0, 0, Color.white);
         pixel.Apply();
@@ -258,6 +268,9 @@ public class QuestManager : MonoBehaviour
 
     void OnDestroy()
     {
+        if (Instance == this)
+            Instance = null;
+
         if (pixel != null)
             Destroy(pixel);
     }

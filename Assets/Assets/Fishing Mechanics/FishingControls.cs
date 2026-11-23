@@ -75,7 +75,8 @@ public class FishingControls : MonoBehaviour
             if (minigameScript.won == true)
             {
                 Player_Inventory.Items.Add(currentFishId);
-            }
+                QuestManager.Instance?.CatchFish();
+                }
         }
         return;
     }

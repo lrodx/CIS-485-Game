@@ -6,6 +6,10 @@ using System.Collections.Generic;
 public class NPCDialogue : MonoBehaviour
 {
     private Transform player;
+    private FishingSupplyShop supplyShop;
+
+    public float interactionDistance = 3.5f;
+
     private bool talking = false;
     private bool nearby = false;
     private int dialoguePage = 0;
@@ -25,26 +29,44 @@ public class NPCDialogue : MonoBehaviour
 
     void Start()
     {
-        GameObject playerObject = GameObject.FindWithTag("Player");
+        GameObject playerObject =
+            GameObject.FindWithTag("Player");
 
         if (playerObject != null)
             player = playerObject.transform;
-        else
-            Debug.LogWarning("NPCDialogue: Player tag not found.");
+
+        supplyShop =
+            FindFirstObjectByType<FishingSupplyShop>();
     }
 
     void Update()
     {
-        if (player == null || Keyboard.current == null)
+        if (player == null)
             return;
 
         nearby = Vector2.Distance(
-            transform.position, player.position) < 2.5f;
+            transform.position,
+            player.position) < interactionDistance;
 
-        if (!nearby && talking)
-            CloseDialogue();
+        if (!nearby)
+        {
+            if (talking)
+                CloseDialogue();
 
-        if (nearby && Keyboard.current.eKey.wasPressedThisFrame)
+            if (supplyShop != null && supplyShop.IsOpen)
+                supplyShop.CloseShop();
+
+            return;
+        }
+
+        // Prevent dialogue from opening over the shop
+        if (supplyShop != null && supplyShop.IsOpen)
+            return;
+
+        if (Keyboard.current == null)
+            return;
+
+        if (Keyboard.current.eKey.wasPressedThisFrame)
         {
             if (!talking)
                 OpenDialogue();
@@ -66,14 +88,32 @@ public class NPCDialogue : MonoBehaviour
         history.Clear();
 
         SetDialogue(
-            "Welcome, young angler! The waters have been " +
-            "restless lately. What brings you here?");
+            "Welcome, young angler! " +
+            "What can I do for you today?");
     }
 
     void CloseDialogue()
     {
         talking = false;
         dialoguePage = 0;
+    }
+
+    void OpenSupplyShop()
+    {
+        if (supplyShop == null)
+            supplyShop =
+                FindFirstObjectByType<FishingSupplyShop>();
+
+        if (supplyShop != null)
+        {
+            CloseDialogue();
+            supplyShop.OpenShop();
+        }
+        else
+        {
+            SetDialogue(
+                "Sorry, the supply shop is unavailable.");
+        }
     }
 
     void SetDialogue(string message)
@@ -138,7 +178,9 @@ public class NPCDialogue : MonoBehaviour
         textStyle.normal.textColor = Color.white;
 
         smallStyle = new GUIStyle(GUI.skin.label);
-        smallStyle.fontSize = 13;
+        smallStyle.fontSize = 15;
+        smallStyle.fontStyle = FontStyle.Bold;
+        smallStyle.alignment = TextAnchor.MiddleCenter;
         smallStyle.normal.textColor = gold;
 
         buttonStyle = new GUIStyle(GUI.skin.button);
@@ -149,14 +191,28 @@ public class NPCDialogue : MonoBehaviour
 
     void OnGUI()
     {
+        if (supplyShop != null && supplyShop.IsOpen)
+            return;
+
         SetupStyles();
 
         if (nearby && !talking)
         {
+            GUI.Box(
+                new Rect(
+                    Screen.width / 2 - 160,
+                    Screen.height - 100,
+                    320,
+                    45),
+                "");
+
             GUI.Label(
-                new Rect(Screen.width / 2 - 110,
-                    Screen.height - 95, 250, 35),
-                "Press E to talk to Shopkeeper",
+                new Rect(
+                    Screen.width / 2 - 150,
+                    Screen.height - 100,
+                    300,
+                    45),
+                "E - TALK TO SHOPKEEPER",
                 smallStyle);
         }
 
@@ -164,9 +220,9 @@ public class NPCDialogue : MonoBehaviour
             return;
 
         float width = Mathf.Min(680, Screen.width - 20);
-        float height = 285;
+        float height = Mathf.Min(340, Screen.height - 20);
         float x = (Screen.width - width) / 2;
-        float y = Screen.height - height - 20;
+        float y = Screen.height - height - 10;
 
         Color old = GUI.color;
 
@@ -183,16 +239,21 @@ public class NPCDialogue : MonoBehaviour
         GUI.color = old;
 
         GUILayout.BeginArea(
-            new Rect(x + 20, y + 15, width - 40, height - 25));
+            new Rect(x + 20, y + 15,
+                width - 40, height - 25));
 
-        GUILayout.Label("OLD FINN - FISHING SHOPKEEPER", titleStyle);
+        GUILayout.Label(
+            "OLD FINN - FISHING SHOPKEEPER", titleStyle);
+
         GUILayout.Space(10);
 
         int count = Mathf.Clamp(
             Mathf.FloorToInt(visibleCharacters),
             0, currentText.Length);
 
-        GUILayout.Label(currentText.Substring(0, count), textStyle);
+        GUILayout.Label(
+            currentText.Substring(0, count),
+            textStyle);
 
         GUILayout.Space(15);
 
@@ -203,23 +264,48 @@ public class NPCDialogue : MonoBehaviour
         }
         else if (dialoguePage == 0)
         {
-            if (GUILayout.Button("1. Where should I fish?", buttonStyle))
+            if (GUILayout.Button(
+                "1. I'd like to buy fishing supplies.",
+                buttonStyle, GUILayout.Height(30)))
+            {
+                OpenSupplyShop();
+            }
+
+            if (GUILayout.Button(
+                "2. Where should I fish?",
+                buttonStyle, GUILayout.Height(30)))
+            {
                 ChooseOption(1);
+            }
 
-            if (GUILayout.Button("2. Give me some fishing tips.", buttonStyle))
+            if (GUILayout.Button(
+                "3. Give me some fishing tips.",
+                buttonStyle, GUILayout.Height(30)))
+            {
                 ChooseOption(2);
+            }
 
-            if (GUILayout.Button("3. Tell me your story.", buttonStyle))
+            if (GUILayout.Button(
+                "4. Tell me your story.",
+                buttonStyle, GUILayout.Height(30)))
+            {
                 ChooseOption(3);
+            }
         }
         else
         {
-            if (GUILayout.Button("Ask something else", buttonStyle))
+            if (GUILayout.Button(
+                "Ask something else", buttonStyle))
+            {
                 ChooseOption(0);
+            }
         }
 
-        if (GUILayout.Button("Goodbye", buttonStyle))
+        if (GUILayout.Button(
+            "Goodbye", buttonStyle, GUILayout.Height(30)))
+        {
             CloseDialogue();
+        }
 
         GUILayout.EndArea();
     }

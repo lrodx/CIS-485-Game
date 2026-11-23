@@ -4,10 +4,10 @@ using UnityEngine.InputSystem;
 
 public class FishingSupplyShop : MonoBehaviour
 {
-    private bool playerNearby = false;
     private bool shopOpen = false;
 
-    private QuestManager questManager;
+    public bool IsOpen => shopOpen;
+
     private Vector2 scrollPosition;
 
     private string[] itemNames =
@@ -38,9 +38,15 @@ public class FishingSupplyShop : MonoBehaviour
     private Color background = new Color(0.10f, 0.14f, 0.17f);
     private Color gold = new Color(0.94f, 0.77f, 0.47f);
 
-    void Start()
+    public void OpenShop()
     {
-        questManager = FindFirstObjectByType<QuestManager>();
+        shopOpen = true;
+        scrollPosition = Vector2.zero;
+    }
+
+    public void CloseShop()
+    {
+        shopOpen = false;
     }
 
     void Update()
@@ -48,33 +54,10 @@ public class FishingSupplyShop : MonoBehaviour
         if (Keyboard.current == null)
             return;
 
-        if (playerNearby &&
-            Keyboard.current.tKey.wasPressedThisFrame)
-        {
-            shopOpen = !shopOpen;
-        }
-
         if (shopOpen &&
             Keyboard.current.escapeKey.wasPressedThisFrame)
         {
-            shopOpen = false;
-        }
-    }
-
-    void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.CompareTag("Player"))
-        {
-            playerNearby = true;
-        }
-    }
-
-    void OnTriggerExit2D(Collider2D other)
-    {
-        if (other.CompareTag("Player"))
-        {
-            playerNearby = false;
-            shopOpen = false;
+            CloseShop();
         }
     }
 
@@ -100,15 +83,12 @@ public class FishingSupplyShop : MonoBehaviour
 
     void OnGUI()
     {
-        SetupStyles();
-
-        if (playerNearby && !shopOpen)
-        {
-            DrawPrompt();
-        }
-
         if (!shopOpen)
             return;
+
+        SetupStyles();
+
+        QuestManager questManager = QuestManager.Instance;
 
         float width = Mathf.Min(600, Screen.width - 20);
         float height = Mathf.Min(500, Screen.height - 20);
@@ -141,7 +121,7 @@ public class FishingSupplyShop : MonoBehaviour
         ));
 
         GUILayout.Label("FISHING SUPPLY SHOP", titleStyle);
-        GUILayout.Label("West Town Fishing Guild", smallStyle);
+        GUILayout.Label("Old Finn's Fishing Supplies", smallStyle);
 
         GUILayout.Space(10);
 
@@ -177,15 +157,20 @@ public class FishingSupplyShop : MonoBehaviour
             }
             else
             {
+                bool oldEnabled = GUI.enabled;
+
                 GUI.enabled = questManager != null
                     && coins >= prices[i];
 
                 if (GUILayout.Button("BUY", GUILayout.Width(85)))
                 {
                     BuyItem(i);
+
+                    if (questManager != null)
+                        coins = questManager.GetCoins();
                 }
 
-                GUI.enabled = true;
+                GUI.enabled = oldEnabled;
             }
 
             GUILayout.EndHorizontal();
@@ -197,13 +182,19 @@ public class FishingSupplyShop : MonoBehaviour
         GUILayout.EndScrollView();
 
         GUILayout.Space(10);
-        GUILayout.Label("Press T or ESC to close the shop", smallStyle);
+
+        if (GUILayout.Button("Close Shop", GUILayout.Height(35)))
+            CloseShop();
+
+        GUILayout.Label("Press ESC to close the shop", smallStyle);
 
         GUILayout.EndArea();
     }
 
     void BuyItem(int index)
     {
+        QuestManager questManager = QuestManager.Instance;
+
         if (purchased[index] || questManager == null)
             return;
 
@@ -219,42 +210,5 @@ public class FishingSupplyShop : MonoBehaviour
 
             Debug.Log("Purchased: " + itemNames[index]);
         }
-    }
-
-    void DrawPrompt()
-    {
-        float width = 340;
-        float height = 75;
-
-        float x = (Screen.width - width) / 2;
-        float y = Screen.height - height - 35;
-
-        Color oldColor = GUI.color;
-
-        GUI.color = gold;
-        GUI.DrawTexture(
-            new Rect(x, y, width, height),
-            Texture2D.whiteTexture
-        );
-
-        GUI.color = new Color(0.23f, 0.12f, 0.07f);
-        GUI.DrawTexture(
-            new Rect(x + 4, y + 4, width - 8, height - 8),
-            Texture2D.whiteTexture
-        );
-
-        GUI.color = oldColor;
-
-        GUIStyle promptStyle = new GUIStyle(GUI.skin.label);
-        promptStyle.alignment = TextAnchor.MiddleCenter;
-        promptStyle.fontSize = 17;
-        promptStyle.fontStyle = FontStyle.Bold;
-        promptStyle.normal.textColor = gold;
-
-        GUI.Label(
-            new Rect(x + 10, y + 12, width - 20, 50),
-            "T - BROWSE FISHING SUPPLIES",
-            promptStyle
-        );
     }
 }

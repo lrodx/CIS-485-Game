@@ -5,12 +5,6 @@ using UnityEngine.InputSystem;
 public class QuestChestInteraction : MonoBehaviour
 {
     private bool playerNearby = false;
-    private QuestManager questManager;
-
-    void Start()
-    {
-        questManager = FindFirstObjectByType<QuestManager>();
-    }
 
     void Update()
     {
@@ -18,10 +12,10 @@ public class QuestChestInteraction : MonoBehaviour
             Keyboard.current != null &&
             Keyboard.current.eKey.wasPressedThisFrame)
         {
-            if (questManager != null)
+            if (QuestManager.Instance != null)
             {
-                questManager.ToggleJournal();
-                Debug.Log("Quest Chest Opened!");
+                QuestManager.Instance.ToggleJournal();
+                Debug.Log("Quest Board Opened!");
             }
         }
     }
@@ -31,7 +25,7 @@ public class QuestChestInteraction : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             playerNearby = true;
-            Debug.Log("Player is near Quest Chest");
+            Debug.Log("Player is near Quest Board");
         }
     }
 
@@ -42,7 +36,6 @@ public class QuestChestInteraction : MonoBehaviour
             playerNearby = false;
         }
     }
-
 
     void OnGUI()
     {
@@ -55,7 +48,9 @@ public class QuestChestInteraction : MonoBehaviour
         float x = (Screen.width - width) / 2f;
         float y = Screen.height - height - 35f;
 
-        // Dark shadow behind the wooden sign
+        Color oldColor = GUI.color;
+
+        // Dark shadow
         GUI.color = new Color(0.05f, 0.03f, 0.02f, 0.8f);
         GUI.DrawTexture(
             new Rect(x + 5, y + 5, width, height),
@@ -69,14 +64,13 @@ public class QuestChestInteraction : MonoBehaviour
             Texture2D.whiteTexture
         );
 
-        // Dark wooden background
+        // Wooden background
         GUI.color = new Color(0.23f, 0.12f, 0.07f);
         GUI.DrawTexture(
             new Rect(x + 4, y + 4, width - 8, height - 8),
             Texture2D.whiteTexture
         );
 
-        // Restore normal color
         GUI.color = Color.white;
 
         // Title
@@ -88,7 +82,7 @@ public class QuestChestInteraction : MonoBehaviour
 
         GUI.Label(
             new Rect(x + 10, y + 8, width - 20, 28),
-            "FISHERMAN'S QUEST CHEST",
+            "FISHERMAN'S QUEST BOARD",
             titleStyle
         );
 
@@ -113,9 +107,10 @@ public class QuestChestInteraction : MonoBehaviour
 
         GUI.Label(
             new Rect(x + 110, y + 44, 230, 30),
-            "OPEN QUEST CHEST",
+            "VIEW QUESTS",
             messageStyle
         );
-    }
 
+        GUI.color = oldColor;
+    }
 }

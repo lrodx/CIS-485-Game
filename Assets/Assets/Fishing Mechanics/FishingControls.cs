@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using System.Collections;
 using UnityEngine.SceneManagement;
 using System.Collections.Generic;
 
@@ -29,7 +30,22 @@ public class FishingControls : MonoBehaviour
     public GameObject minigame; //minigame panel
     public FishingMinigame minigameScript; //to read whether the minigame was won or lost
     bool waitForRelease; //true right after the minigame, until right-click is let go
+
     Dictionary<string, Sprite> spriteLookup; //teammate's code: finds fish sprites by name for the scene's fish pool
+
+    Dictionary<string, Sprite> spriteLookup;
+    int currentFishId = -1;
+
+    public float fishDisplayTime = 3f; // seconds the caught fish stays on screen
+    Coroutine hideFishRoutine;
+
+    IEnumerator HideFishAfterDelay()
+    {
+        yield return new WaitForSeconds(fishDisplayTime);
+        hookedFish.SetActive(false);
+        hideFishRoutine = null;
+    }
+
 
     void Start()
     {
@@ -45,6 +61,7 @@ public class FishingControls : MonoBehaviour
     {
         if (minigame.activeSelf) //checks if the minigame is active
         {
+
             if (minigameScript.won || minigameScript.lost)
             {
                 minigame.SetActive(false);
@@ -55,6 +72,24 @@ public class FishingControls : MonoBehaviour
                 waitForRelease = true;
             }
             return; //nothing else runs while the minigame is open
+
+            minigame.SetActive(false);
+            rod.SetActive(false);
+            bobber.SetActive(false);
+            hookedFish.SetActive(minigameScript.won); //fish only shows if they won
+            if (minigameScript.won)
+            {
+                if (hideFishRoutine != null) StopCoroutine(hideFishRoutine);
+                hideFishRoutine = StartCoroutine(HideFishAfterDelay());
+            }
+            audioSource.PlayOneShot(reelSound, 0.4f);
+            waitForRelease = true;
+            if (minigameScript.won == true)
+            {
+                Player_Inventory.Items.Add(currentFishId);
+                QuestManager.Instance?.CatchFish();
+                }
+
         }
 
         if (waitForRelease) //waits for right click to be released so the player doesn't instantly recast
@@ -124,6 +159,13 @@ public class FishingControls : MonoBehaviour
             rod.SetActive(fishing); //appear when casting, disappear when reeling in
             bobber.SetActive(fishing); //appear when casting, disappear when reeling in
             hookedFish.SetActive(false); //hides the fish that got caught on next recast
+            if (!int.TryParse(spriteName.Substring(spriteName.LastIndexOf('_') + 1), out currentFishId))
+            {
+                currentFishId = -1;
+            }
+            bobberSprite.color = Color.white; //removes transparency for the bobber
+            rod.SetActive(fishing); //appear when casting, disappear when reeling in
+            bobber.SetActive(fishing); //appear when casting, disappear when reeling in
             alertIndication.SetActive(false); //clears the indicator
         }
 

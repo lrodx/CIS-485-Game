@@ -7,6 +7,7 @@ public class Pause_Controller : MonoBehaviour
 {
     private bool isPaused = false;
     private bool isLoading = false;
+    public static bool menuOpen = false;
 
     void Update()
     {
@@ -17,11 +18,25 @@ public class Pause_Controller : MonoBehaviour
     Keyboard.current.escapeKey.wasPressedThisFrame)
 
         {
-            if (isPaused)
-                StartCoroutine(ResumeGame());
-            else
-                StartCoroutine(PauseGame());
+            if (menuOpen) {
+                StartCoroutine(Block_Input(0.2f));
+                return;
+            }
+            else 
+            {
+                if (isPaused)
+                    StartCoroutine(ResumeGame());
+                else
+                    StartCoroutine(PauseGame());
+            }
         }
+    }
+
+    IEnumerator Block_Input(float duration)
+    {
+        isLoading = true;
+        yield return new WaitForSecondsRealtime(duration);
+        isLoading = false;
     }
 
     IEnumerator PauseGame()

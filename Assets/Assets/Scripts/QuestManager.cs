@@ -5,6 +5,7 @@ using System.Collections.Generic;
 
 public class QuestManager : MonoBehaviour
 {
+    public static QuestManager Instance { get; private set; }
     private bool showJournal = false;
     private int selectedTab = 0;
 
@@ -63,6 +64,15 @@ public class QuestManager : MonoBehaviour
 
     void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+
         pixel = new Texture2D(1, 1);
         pixel.SetPixel(0, 0, Color.white);
         pixel.Apply();
@@ -73,12 +83,8 @@ public class QuestManager : MonoBehaviour
         if (Keyboard.current == null)
             return;
 
-        if (Keyboard.current.qKey.wasPressedThisFrame)
-            showJournal = !showJournal;
-
-        // Temporary test key until fishing is implemented
-        if (Keyboard.current.pKey.wasPressedThisFrame)
-            CatchFish();
+        //if (Keyboard.current.qKey.wasPressedThisFrame)
+        //    showJournal = !showJournal;
     }
 
     public void CatchFish()
@@ -251,13 +257,16 @@ public class QuestManager : MonoBehaviour
         GUILayout.EndScrollView();
 
         GUILayout.Space(8);
-        GUILayout.Label("Q = Close Journal   |   P = Test Fishing", smallStyle);
+        GUILayout.Label("E or ESC = Close Journal", smallStyle);
 
         GUILayout.EndArea();
     }
 
     void OnDestroy()
     {
+        if (Instance == this)
+            Instance = null;
+
         if (pixel != null)
             Destroy(pixel);
     }
@@ -271,6 +280,12 @@ public class QuestManager : MonoBehaviour
     {
         return coins;
     }
+
+    public void AddCoins(int amount)
+{
+    if (amount > 0)
+        coins += amount;
+}
 
     public bool SpendCoins(int amount)
     {

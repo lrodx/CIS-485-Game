@@ -285,6 +285,12 @@ public class QuestManager : MonoBehaviour
         return coins;
     }
 
+    public void AddCoins(int amount)
+    {
+        if (amount > 0)
+            coins += amount;
+    }
+
     public bool SpendCoins(int amount)
     {
         if (amount < 0 || coins < amount)

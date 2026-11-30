@@ -5,6 +5,7 @@ using UnityEngine.InputSystem;
 public class QuestChestInteraction : MonoBehaviour
 {
     private bool playerNearby = false;
+    private bool isQuestBoardOpen = false;
 
     void Update()
     {
@@ -16,6 +17,7 @@ public class QuestChestInteraction : MonoBehaviour
             {
                 QuestManager.Instance.ToggleJournal();
                 Debug.Log("Quest Board Opened!");
+                isQuestBoardOpen = !isQuestBoardOpen;
             }
         }
     }
@@ -39,7 +41,7 @@ public class QuestChestInteraction : MonoBehaviour
 
     void OnGUI()
     {
-        if (!playerNearby)
+        if (!playerNearby || isQuestBoardOpen)
             return;
 
         float width = 360f;

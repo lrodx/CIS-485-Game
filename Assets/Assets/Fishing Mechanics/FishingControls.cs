@@ -32,20 +32,17 @@ public class FishingControls : MonoBehaviour
     bool waitForRelease; //true right after the minigame, until right-click is let go
 
     Dictionary<string, Sprite> spriteLookup; //teammate's code: finds fish sprites by name for the scene's fish pool
+    int currentFishId = -1; //teammate's code: id of the fish on the line, added to the inventory when caught
 
-    Dictionary<string, Sprite> spriteLookup;
-    int currentFishId = -1;
-
-    public float fishDisplayTime = 3f; // seconds the caught fish stays on screen
+    public float fishDisplayTime = 3f; //seconds the caught fish stays on screen
     Coroutine hideFishRoutine;
 
-    IEnumerator HideFishAfterDelay()
+    IEnumerator HideFishAfterDelay() //teammate's code: hides the caught fish after a few seconds
     {
         yield return new WaitForSeconds(fishDisplayTime);
         hookedFish.SetActive(false);
         hideFishRoutine = null;
     }
-
 
     void Start()
     {
@@ -61,7 +58,6 @@ public class FishingControls : MonoBehaviour
     {
         if (minigame.activeSelf) //checks if the minigame is active
         {
-
             if (minigameScript.won || minigameScript.lost)
             {
                 minigame.SetActive(false);
@@ -70,26 +66,16 @@ public class FishingControls : MonoBehaviour
                 hookedFish.SetActive(minigameScript.won); //fish only shows if they won
                 audioSource.PlayOneShot(reelSound, 0.4f);
                 waitForRelease = true;
+
+                if (minigameScript.won) //teammate's code: hide the fish after a delay, add it to the inventory, update quests
+                {
+                    if (hideFishRoutine != null) StopCoroutine(hideFishRoutine);
+                    hideFishRoutine = StartCoroutine(HideFishAfterDelay());
+                    Player_Inventory.Items.Add(currentFishId);
+                    QuestManager.Instance?.CatchFish();
+                }
             }
             return; //nothing else runs while the minigame is open
-
-            minigame.SetActive(false);
-            rod.SetActive(false);
-            bobber.SetActive(false);
-            hookedFish.SetActive(minigameScript.won); //fish only shows if they won
-            if (minigameScript.won)
-            {
-                if (hideFishRoutine != null) StopCoroutine(hideFishRoutine);
-                hideFishRoutine = StartCoroutine(HideFishAfterDelay());
-            }
-            audioSource.PlayOneShot(reelSound, 0.4f);
-            waitForRelease = true;
-            if (minigameScript.won == true)
-            {
-                Player_Inventory.Items.Add(currentFishId);
-                QuestManager.Instance?.CatchFish();
-                }
-
         }
 
         if (waitForRelease) //waits for right click to be released so the player doesn't instantly recast
@@ -154,18 +140,15 @@ public class FishingControls : MonoBehaviour
                 Debug.LogWarning($"No sprite found for name: {spriteName}");
                 Debug.LogWarning($"Current scene: {sceneName}, Sprite name: {spriteName}");
             }
+            if (!int.TryParse(spriteName.Substring(spriteName.LastIndexOf('_') + 1), out currentFishId)) //teammate's code: gets the fish's id from its sprite name
+            {
+                currentFishId = -1;
+            }
 
             bobberSprite.color = Color.white; //removes transparency for the bobber
             rod.SetActive(fishing); //appear when casting, disappear when reeling in
             bobber.SetActive(fishing); //appear when casting, disappear when reeling in
             hookedFish.SetActive(false); //hides the fish that got caught on next recast
-            if (!int.TryParse(spriteName.Substring(spriteName.LastIndexOf('_') + 1), out currentFishId))
-            {
-                currentFishId = -1;
-            }
-            bobberSprite.color = Color.white; //removes transparency for the bobber
-            rod.SetActive(fishing); //appear when casting, disappear when reeling in
-            bobber.SetActive(fishing); //appear when casting, disappear when reeling in
             alertIndication.SetActive(false); //clears the indicator
         }
 

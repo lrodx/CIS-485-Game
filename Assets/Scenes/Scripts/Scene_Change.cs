@@ -27,7 +27,7 @@ public class Scene_Change : MonoBehaviour
             {
                 Scene_Change_Data.is_night = false;
             }
-            SceneManager.LoadScene(sceneToLoad);
+            Scene_Fader.Instance.LoadScene(sceneToLoad);
         }
     }
 

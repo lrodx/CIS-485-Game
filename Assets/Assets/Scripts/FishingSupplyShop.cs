@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 using UnityEngine.InputSystem;
 
 public class FishingSupplyShop : MonoBehaviour
@@ -9,6 +10,11 @@ public class FishingSupplyShop : MonoBehaviour
     private int selectedTab = 0; // 0 = Buy, 1 = Sell
     private const float SellRatio = 0.5f;
     private Vector2 scrollPosition;
+
+    // Set during layout, applied after layout (same pattern as buyIndex/sellIndex)
+    private int pendingFishId = -1;
+    private bool pendingFishAll = false;
+    private bool pendingSellEverything = false;
 
     private string[] itemNames =
     {
@@ -184,7 +190,10 @@ public class FishingSupplyShop : MonoBehaviour
         if (selectedTab == 0)
             buyIndex = DrawBuyList(questManager, coins);
         else
+        {
+            DrawFishSellList();
             sellIndex = DrawSellList();
+        }
 
         GUILayout.EndScrollView();
 
@@ -200,6 +209,15 @@ public class FishingSupplyShop : MonoBehaviour
 
         if (sellIndex >= 0)
             SellItem(sellIndex);
+
+        if (pendingSellEverything)
+            SellEverything();
+        else if (pendingFishId >= 0)
+            SellFish(pendingFishId, pendingFishAll);
+
+        pendingFishId = -1;
+        pendingFishAll = false;
+        pendingSellEverything = false;
     }
 
     // Returns the index of the item whose BUY button was clicked, or -1
@@ -273,7 +291,7 @@ public class FishingSupplyShop : MonoBehaviour
             GUILayout.Space(8);
         }
 
-        if (!anything)
+        if (!anything && Player_Inventory.Items.Count == 0)
             GUILayout.Label("You have nothing to sell.", smallStyle);
 
         return clicked;
@@ -311,5 +329,112 @@ public class FishingSupplyShop : MonoBehaviour
         questManager.AddCoins(GetSellPrice(index));
 
         Debug.Log("Sold: " + itemNames[index]);
+    }
+
+    void DrawFishSellList()
+    {
+        if (Player_Inventory.Items.Count == 0)
+            return;
+
+        // Group the inventory by fish ID
+        SortedDictionary<int, int> counts = new SortedDictionary<int, int>();
+        int totalValue = 0;
+        foreach (int id in Player_Inventory.Items)
+        {
+            counts.TryGetValue(id, out int c);
+            counts[id] = c + 1;
+            totalValue += FishDatabase.GetPrice(id);
+        }
+
+        GUILayout.Label("FISH", textStyle);
+
+        if (GUILayout.Button("SELL ALL FISH (" + totalValue + " coins)", buttonStyle, GUILayout.Height(32)))
+            pendingSellEverything = true;
+
+        GUILayout.Space(8);
+
+        foreach (KeyValuePair<int, int> kv in counts)
+        {
+            int id = kv.Key;
+            int count = kv.Value;
+            int price = FishDatabase.GetPrice(id);
+
+            GUILayout.BeginVertical(GUI.skin.box);
+            GUILayout.BeginHorizontal();
+
+            Sprite sprite = FishDatabase.GetSprite(id);
+            if (sprite != null)
+            {
+                Rect iconRect = GUILayoutUtility.GetRect(32, 32, GUILayout.Width(32), GUILayout.Height(32));
+                DrawSprite(iconRect, sprite);
+            }
+
+            GUILayout.BeginVertical();
+            GUILayout.Label(FishDatabase.Names[id] + "  x" + count, textStyle);
+            GUILayout.Label("Sell for: " + price + " coins each", smallStyle);
+            GUILayout.EndVertical();
+
+            GUILayout.FlexibleSpace();
+
+            if (GUILayout.Button("SELL 1", buttonStyle, GUILayout.Width(80), GUILayout.Height(30)))
+            {
+                pendingFishId = id;
+                pendingFishAll = false;
+            }
+
+            if (count > 1 && GUILayout.Button("SELL ALL", buttonStyle, GUILayout.Width(80), GUILayout.Height(30)))
+            {
+                pendingFishId = id;
+                pendingFishAll = true;
+            }
+
+            GUILayout.EndHorizontal();
+            GUILayout.EndVertical();
+            GUILayout.Space(8);
+        }
+
+        GUILayout.Space(10);
+        GUILayout.Label("GEAR", textStyle);
+    }
+
+    void DrawSprite(Rect rect, Sprite sprite)
+    {
+        Texture2D tex = sprite.texture;
+        Rect r = sprite.textureRect;
+        Rect uv = new Rect(r.x / tex.width, r.y / tex.height, r.width / tex.width, r.height / tex.height);
+        GUI.DrawTextureWithTexCoords(rect, tex, uv);
+    }
+
+    void SellFish(int id, bool all)
+    {
+        QuestManager questManager = QuestManager.Instance;
+        if (questManager == null) return;
+
+        int removed = 0;
+        for (int i = Player_Inventory.Items.Count - 1; i >= 0; i--)
+        {
+            if (Player_Inventory.Items[i] != id) continue;
+
+            Player_Inventory.Items.RemoveAt(i);
+            removed++;
+            if (!all) break;
+        }
+
+        if (removed > 0)
+            questManager.AddCoins(removed * FishDatabase.GetPrice(id));
+    }
+
+    void SellEverything()
+    {
+        QuestManager questManager = QuestManager.Instance;
+        if (questManager == null) return;
+
+        int total = 0;
+        foreach (int id in Player_Inventory.Items)
+            total += FishDatabase.GetPrice(id);
+
+        Player_Inventory.Items.Clear();
+        if (total > 0)
+            questManager.AddCoins(total);
     }
 }

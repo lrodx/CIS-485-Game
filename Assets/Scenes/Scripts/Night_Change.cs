@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering.Universal;
 
@@ -29,13 +30,29 @@ public class Night_Change : MonoBehaviour
     {
         if (Keyboard.current[interactKey].wasPressedThisFrame && (inBed == true) && (isNight == false))
         {
-            light2D.enabled = true;
-            isNight = true;
+            StartCoroutine(SetNight());
         }
         else if (Keyboard.current[interactKey].wasPressedThisFrame && (inBed == true) && (isNight == true))
         {
-            light2D.enabled = false;
-            isNight = false;
+            StartCoroutine(SetDay());
         }
+    }
+
+    private IEnumerator SetNight()
+    {
+        Scene_Fader.Instance.FadeOut();
+        yield return new WaitForSeconds(0.5f);
+        light2D.enabled = true;
+        isNight = true;
+        Scene_Fader.Instance.FadeIn();
+    }
+
+    private IEnumerator SetDay()
+    {
+        Scene_Fader.Instance.FadeOut();
+        yield return new WaitForSeconds(0.5f);
+        light2D.enabled = false;
+        isNight = false;
+        Scene_Fader.Instance.FadeIn();
     }
 }

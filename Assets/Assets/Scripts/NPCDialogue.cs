@@ -84,6 +84,7 @@ public class NPCDialogue : MonoBehaviour
     void OpenDialogue()
     {
         talking = true;
+        Pause_Controller.menuOpen = true;
         dialoguePage = 0;
         history.Clear();
 
@@ -96,6 +97,7 @@ public class NPCDialogue : MonoBehaviour
     {
         talking = false;
         dialoguePage = 0;
+        Pause_Controller.menuOpen = false;
     }
 
     void OpenSupplyShop()

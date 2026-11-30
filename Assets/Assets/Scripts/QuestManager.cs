@@ -83,12 +83,8 @@ public class QuestManager : MonoBehaviour
         if (Keyboard.current == null)
             return;
 
-        if (Keyboard.current.qKey.wasPressedThisFrame)
-            showJournal = !showJournal;
-
-        // Temporary test key until fishing is implemented
-        if (Keyboard.current.pKey.wasPressedThisFrame)
-            CatchFish();
+        //if (Keyboard.current.qKey.wasPressedThisFrame)
+        //    showJournal = !showJournal;
     }
 
     public void CatchFish()
@@ -261,7 +257,7 @@ public class QuestManager : MonoBehaviour
         GUILayout.EndScrollView();
 
         GUILayout.Space(8);
-        GUILayout.Label("Q = Close Journal   |   P = Test Fishing", smallStyle);
+        GUILayout.Label("E or ESC = Close Journal", smallStyle);
 
         GUILayout.EndArea();
     }
@@ -286,10 +282,10 @@ public class QuestManager : MonoBehaviour
     }
 
     public void AddCoins(int amount)
-    {
-        if (amount > 0)
-            coins += amount;
-    }
+{
+    if (amount > 0)
+        coins += amount;
+}
 
     public bool SpendCoins(int amount)
     {

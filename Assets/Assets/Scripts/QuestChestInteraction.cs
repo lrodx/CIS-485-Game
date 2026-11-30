@@ -15,9 +15,20 @@ public class QuestChestInteraction : MonoBehaviour
         {
             if (QuestManager.Instance != null)
             {
+                Pause_Controller.menuOpen = !Pause_Controller.menuOpen;
                 QuestManager.Instance.ToggleJournal();
                 Debug.Log("Quest Board Opened!");
                 isQuestBoardOpen = !isQuestBoardOpen;
+            }
+        }
+        else if (Keyboard.current.escapeKey.wasPressedThisFrame && isQuestBoardOpen)
+        {
+            if (QuestManager.Instance != null)
+            {
+                Pause_Controller.menuOpen = false;
+                QuestManager.Instance.ToggleJournal();
+                Debug.Log("Quest Board Closed!");
+                isQuestBoardOpen = false;
             }
         }
     }

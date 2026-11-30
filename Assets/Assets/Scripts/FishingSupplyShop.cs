@@ -12,24 +12,28 @@ public class FishingSupplyShop : MonoBehaviour
 
     private string[] itemNames =
     {
-        "Basic Bait",
-        "Fishing Hook",
-        "Fishing Line",
-        "Improved Fishing Rod",
-        "Tackle Box"
+        "Worms (Bait)",
+        "Leeches (Bait)",
+        "Minnows (Bait)",
+        "New Fishing Rod",
+        "Deluxe Fishing Rod",
+        "Elite Fishing Rod",
+        "Bigger Tackle Box"
     };
 
     private string[] descriptions =
     {
         "Starter bait for catching fish",
-        "A basic hook for fishing",
-        "A stronger fishing line",
-        "An upgraded fishing rod",
-        "A box for storing fishing equipment"
+        "Enhanced bait for catching fish",
+        "Specialty bait for catching fish",
+        "A new fishing rod, much better than the old one",
+        "This specialty rod is enhanced with *carbon fiber*",
+        "I'm not even sure what this rod is made of, but it looks expensive",
+        "A box that lets you carry more bait with you"
     };
 
-    private int[] prices = { 50, 75, 100, 200, 300 };
-    private bool[] purchased = new bool[5];
+    private int[] prices = { 0, 25, 50,  200, 500, 1500, 300 };
+    private bool[] purchased = new bool[7];
 
     // Same palette and styles as QuestManager
     private GUIStyle titleStyle;
@@ -43,6 +47,7 @@ public class FishingSupplyShop : MonoBehaviour
     public void OpenShop()
     {
         shopOpen = true;
+        Pause_Controller.menuOpen = true;
         selectedTab = 0;
         scrollPosition = Vector2.zero;
     }
@@ -50,6 +55,7 @@ public class FishingSupplyShop : MonoBehaviour
     public void CloseShop()
     {
         shopOpen = false;
+        Pause_Controller.menuOpen = false;
     }
 
     void Update()

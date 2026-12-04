@@ -102,9 +102,9 @@ public class FishingControls : MonoBehaviour
         {
             if (rod.activeSelf && timer <= 0 && onWater) //the player reacted in time so the minigame can open
             {
-                alertIndication.SetActive(false); //turn off the indicator
-                minigame.SetActive(true); //turn on the minigame
-                return; //stop here so this click opens the minigame instead of also reeling in
+                alertIndication.SetActive(false);
+                minigame.SetActive(true);
+                return;
             }
 
             bool fishing = !rod.activeSelf;
@@ -145,11 +145,11 @@ public class FishingControls : MonoBehaviour
                 currentFishId = -1;
             }
 
-            bobberSprite.color = Color.white; //removes transparency for the bobber
+            bobberSprite.color = Color.white;
             rod.SetActive(fishing); //appear when casting, disappear when reeling in
             bobber.SetActive(fishing); //appear when casting, disappear when reeling in
             hookedFish.SetActive(false); //hides the fish that got caught on next recast
-            alertIndication.SetActive(false); //clears the indicator
+            alertIndication.SetActive(false);
         }
 
         if (rod.activeSelf && timer > 0 && onWater) //timer until the fish bites AND if the bobber is in water (FISH SPAWN TIMER)

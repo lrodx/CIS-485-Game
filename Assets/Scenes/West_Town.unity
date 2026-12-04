@@ -60317,7 +60317,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7015078753627542795, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8160554386333433752, guid: 9a2a0d0d23aa503429bf87ad0f257c8f, type: 3}
       propertyPath: water

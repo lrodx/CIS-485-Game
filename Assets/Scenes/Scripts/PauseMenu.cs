@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEditor.SceneManagement;
 using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
@@ -26,18 +25,34 @@ public class PauseMenu : MonoBehaviour
 
     public void OpenSettings()
     {
-        Debug.Log("Settings button clicked!");
+        if (!SceneManager.GetSceneByName("Settings_Scene").isLoaded)
+        {
+            SceneManager.LoadSceneAsync(
+                "Settings_Scene",
+                LoadSceneMode.Additive
+            );
+        }
     }
 
     public void QuitGame()
     {
         Time.timeScale = 1f;
         Player_Stats.scene = SceneManager.GetActiveScene().name;
+
         player = GameObject.Find("Player");
-        Player_Stats.location = new Vector2 (player.GetComponent<Transform>().position.x, player.GetComponent<Transform>().position.y);
-        Scene_Change_Data.new_position = new Vector2(player.GetComponent<Transform>().position.x, player.GetComponent<Transform>().position.y);
+
+        Player_Stats.location = new Vector2(
+            player.GetComponent<Transform>().position.x,
+            player.GetComponent<Transform>().position.y
+        );
+
+        Scene_Change_Data.new_position = new Vector2(
+            player.GetComponent<Transform>().position.x,
+            player.GetComponent<Transform>().position.y
+        );
+
         Scene_Change_Data.has_position = true;
+
         SceneManager.LoadScene("Title_Screen");
     }
 }
-

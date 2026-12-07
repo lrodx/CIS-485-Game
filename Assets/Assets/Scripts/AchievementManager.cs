@@ -46,7 +46,7 @@ public class AchievementManager : MonoBehaviour
         1, 3
     };
 
-    private bool[] unlocked = new bool[10];
+    private bool[] unlocked = Player_Inventory.Achievements;
 
     private string[] rankNames =
     {

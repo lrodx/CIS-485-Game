@@ -39,7 +39,7 @@ public class FishingSupplyShop : MonoBehaviour
     };
 
     private int[] prices = { 0, 25, 50,  200, 500, 1500, 300 };
-    private bool[] purchased = new bool[7];
+    private bool[] purchased = Player_Inventory.PurchasedGear;
 
     // Same palette and styles as QuestManager
     private GUIStyle titleStyle;

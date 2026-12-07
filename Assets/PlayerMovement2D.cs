@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.InputSystem; // Required namespace for Unity 6 Input APIs
 
 public class PlayerMovement2D : MonoBehaviour
@@ -11,7 +12,10 @@ public class PlayerMovement2D : MonoBehaviour
     private Animator animator;
     private PlayerInput playerInput;
     private InputAction clickAction;
+    private InputAction sprintAction;
     private bool clicked;
+    private bool sprinting;
+    private FishingControls fishingControls;
 
     private void Start()
     {
@@ -20,21 +24,32 @@ public class PlayerMovement2D : MonoBehaviour
         animator = GetComponent<Animator>();
         playerInput = GetComponent<PlayerInput>();
         clickAction = playerInput.actions["Click"];
+        sprintAction = playerInput.actions["Sprint"];
+        fishingControls = GetComponent<FishingControls>();
     }
 
     private void FixedUpdate()
     {
         // Apply directional velocity change based on fixed physics cycles
         clicked = clickAction.IsPressed();
-        if (clicked)
+        if (clicked || fishingControls.IsFishing)
         {
             rb.linearVelocity = new Vector2(0, 0);
-            Debug.Log("Clicked");
+            AnimController();
         }
         else
         {
             rb.linearVelocity = moveInput * moveSpeed;
             AnimController();
+        }
+        sprinting = sprintAction.IsPressed();
+        if (sprinting)
+        {
+            moveSpeed = 10f;
+        }
+        else
+        {
+            moveSpeed = 5f;
         }
     }
 

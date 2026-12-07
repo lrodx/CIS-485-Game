@@ -1,5 +1,5 @@
-using System.Collections;
 using UnityEngine;
+using UnityEditor.SceneManagement;
 using UnityEngine.SceneManagement;
 
 public class PauseMenu : MonoBehaviour
@@ -24,28 +24,10 @@ public class PauseMenu : MonoBehaviour
         }
     }
 
-    
     public void OpenSettings()
     {
-        StartCoroutine(OpenSettingsCoroutine());
+        Debug.Log("Settings button clicked!");
     }
-
-    private IEnumerator OpenSettingsCoroutine()
-    {
-        // Prevent opening Settings twice.
-        if (SceneManager.GetSceneByName("Settings_Scene").isLoaded)
-            yield break;
-
-        // Load settings while keeping Pond and Pause loaded.
-        AsyncOperation operation = SceneManager.LoadSceneAsync(
-            "Settings_Scene",
-            LoadSceneMode.Additive
-        );
-
-        if (operation != null)
-            yield return operation;
-    }
-
 
     public void QuitGame()
     {
@@ -58,5 +40,4 @@ public class PauseMenu : MonoBehaviour
         SceneManager.LoadScene("Title_Screen");
     }
 }
-
 

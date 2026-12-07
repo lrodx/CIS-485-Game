@@ -3,12 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class TitleScreen : MonoBehaviour
 {
-    public void OnPlay() => SceneManager.LoadScene(Player_Stats.scene);
-
-    //public void OnSettings()
-    //{
-
-    //}
+    public void OnPlay() {
+        if (Player_Stats.scene != null)
+        {
+            Scene_Fader.Instance.LoadScene(Player_Stats.scene);
+        }
+        else
+        {
+            Scene_Fader.Instance.LoadScene("Inn_Floor_2");
+        }
+    }
 
     public void OnQuit()
     {

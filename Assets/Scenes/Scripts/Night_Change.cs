@@ -7,7 +7,7 @@ public class Night_Change : MonoBehaviour
 {
     public GameObject filter;
     private Light2D light2D;
-    private Key interactKey = Key.F;
+    private Key interactKey = Key.E;
     private bool inBed = false;
     private bool isNight = false;
 

@@ -6,18 +6,13 @@ public class TitleScreen : MonoBehaviour
     public void OnPlay() {
         if (Player_Stats.scene != null)
         {
-            SceneManager.LoadScene(Player_Stats.scene);
+            Scene_Fader.Instance.LoadScene(Player_Stats.scene);
         }
         else
         {
-            SceneManager.LoadScene("Pond");
+            Scene_Fader.Instance.LoadScene("Inn_Floor_2");
         }
     }
-
-    //public void OnSettings()
-    //{
-
-    //}
 
     public void OnQuit()
     {
